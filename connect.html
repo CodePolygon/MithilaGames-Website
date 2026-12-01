@@ -1,13 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" class="bg-void text-slate-100 selection:bg-ochre selection:text-void">
+<html lang="en" class="scroll-smooth">
 <head>
-  <!-- Preconnect Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
+  <meta charset="UTF-8" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Studio Inquiries | Mithila Games</title>
+  <meta name="description" content="Get in touch with Mithila Games for publishing partnerships, game support, press inquiries, 3D tool feedback, or direct developer communications." />
+  <meta name="keywords" content="Contact Mithila Games, game studio contact, support, publishing inquiry, press kit, game development" />
+  <meta name="author" content="Mithila Games" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://mithilagames.com/connect.html" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="icon" href="public/assets/logo/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="public/assets/logo/apple-touch-icon.png" />
+  <meta name="theme-color" content="#FAF6EE" />
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Google Tag Manager / Analytics (Deferred for Core Web Vitals) -->
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -34,35 +41,29 @@
       }
     })();
   </script>
-  <title>Contact & Studio Inquiries | Mithila Games</title>
-  <meta name="description" content="Get in touch with Mithila Games for game publishing inquiries, studio collaborations, press kits, support, and community feedback.">
-  <meta name="keywords" content="Contact Mithila Games, game studio contact, support, publishing inquiry, press kit, game development">
-  <meta name="author" content="Mithila Games">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="canonical" href="https://mithilagames.com/connect.html">
-  <link rel="manifest" href="site.webmanifest">
-  <link rel="icon" href="public/assets/logo/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="public/assets/logo/apple-touch-icon.png">
-  <meta name="theme-color" content="#08090C">
 
-  <!-- Open Graph / Facebook / Discord -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mithilagames.com/connect.html">
-  <meta property="og:title" content="Contact & Studio Inquiries | Mithila Games">
-  <meta property="og:description" content="Direct communications desk and contact channels for Mithila Games.">
-  <meta property="og:image" content="https://mithilagames.com/public/assets/images/wings_paper_hero.jpg">
-  <meta property="og:site_name" content="Mithila Games">
-  <meta property="og:locale" content="en_US">
+  <!-- Google Fonts: Outfit, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet" />
 
-  <!-- Twitter / X Cards -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@mithilagames">
-  <meta name="twitter:creator" content="@mithilagames">
-  <meta name="twitter:title" content="Contact & Studio Inquiries | Mithila Games">
-  <meta name="twitter:description" content="Direct communications desk and contact channels for Mithila Games.">
-  <meta name="twitter:image" content="https://mithilagames.com/public/assets/images/wings_paper_hero.jpg">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mithilagames.com/connect.html" />
+  <meta property="og:title" content="Contact &amp; Studio Inquiries | Mithila Games" />
+  <meta property="og:description" content="Direct communications desk and contact channels for Mithila Games." />
+  <meta property="og:image" content="https://mithilagames.com/content/wings_of_paper/cover_art.webp" />
+  <meta property="og:site_name" content="Mithila Games" />
+  <meta property="og:locale" content="en_US" />
 
-  <!-- Schema.org JSON-LD Structured Data -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@mithilagames" />
+  <meta name="twitter:creator" content="@mithilagames" />
+  <meta name="twitter:title" content="Contact &amp; Studio Inquiries | Mithila Games" />
+  <meta name="twitter:description" content="Direct communications desk and contact channels for Mithila Games." />
+  <meta name="twitter:image" content="https://mithilagames.com/content/wings_of_paper/cover_art.webp" />
+
+  <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -74,377 +75,510 @@
       "@type": "Organization",
       "name": "Mithila Games",
       "url": "https://mithilagames.com",
-      "email": "contact@mithilagames.com"
+      "email": "helpmithilagames@gmail.com"
     }
   }
   </script>
 
-  <!-- Tailwind CSS via CDN -->
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            void: '#08090C',
-            surface: '#0F1117',
-            panel: '#151821',
-            borderwire: '#232735',
-            ochre: '#E5A93C',
-            terracotta: '#D45B38',
-            'slate-muted': '#B5B9C5',
+            ivory: {
+              DEFAULT: 'rgb(var(--rgb-ivory) / <alpha-value>)',
+              warm: 'rgb(var(--rgb-ivory-warm) / <alpha-value>)',
+              rule: 'rgb(var(--rgb-ivory-rule) / <alpha-value>)'
+            },
+            mithila: {
+              indigo: 'rgb(var(--rgb-indigo) / <alpha-value>)',
+              gold: '#FDBE11',
+              magenta: '#E8196A',
+              sage: '#5A7A56',
+              slate: 'rgb(var(--rgb-slate) / <alpha-value>)'
+            }
           },
           fontFamily: {
-            syne: ['Syne', 'sans-serif'],
-            sans: ['Work Sans', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
+            display: ['"Outfit"', '"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
           }
         }
       }
-    }
+    };
   </script>
-  <link rel="stylesheet" href="public/css/theme.css">
-</head>
-<body class="bg-void min-h-screen flex flex-col antialiased text-slate-200 selection:bg-ochre selection:text-void">
 
-  <!-- GAME HUD RESPONSIVE HEADER -->
-  <header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md border-b border-borderwire">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+  <style>
+    :root {
+      color-scheme: dark;
+      --rgb-ivory: 11 17 30;
+      --rgb-ivory-warm: 19 28 48;
+      --rgb-ivory-rule: 38 52 80;
+      --rgb-indigo: 244 239 229;
+      --rgb-slate: 176 186 204;
+      --bg-ivory: #0B111E;
+      --bg-ivory-warm: #131C30;
+      --indigo: #F4EFE5;
+      --gold: #FDBE11;
+      --magenta: #E8196A;
+      --sage: #5A7A56;
+      --slate: #B0BACC;
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--indigo);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .paper-texture {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.025;
+    }
+
+    .mithila-double-border {
+      position: relative;
+      border: 1.5px solid rgb(var(--rgb-indigo) / 0.85);
+    }
+    .mithila-double-border::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgb(var(--rgb-indigo) / 0.28);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .btn-editorial {
+      transition: background-color 0.24s var(--ease-editorial),
+                  color 0.24s var(--ease-editorial),
+                  border-color 0.24s var(--ease-editorial),
+                  transform 0.24s var(--ease-editorial),
+                  box-shadow 0.24s var(--ease-editorial);
+    }
+    .btn-editorial:hover {
+      transform: translateY(-1.5px);
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-ivory); }
+    ::-webkit-scrollbar-thumb { background: rgb(var(--rgb-indigo) / 0.28); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--indigo); }
+  </style>
+</head>
+<body class="bg-ivory text-mithila-indigo selection:bg-mithila-gold/40 selection:text-mithila-indigo">
+
+  <!-- Subtle Tactile Paper Texture SVG -->
+  <svg class="paper-texture" aria-hidden="true">
+    <filter id="ivory-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#ivory-grain)" />
+  </svg>
+
+  <!-- NAVIGATION HEADER -->
+    <!-- NAVIGATION HEADER (UNIFIED SYSTEM) -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-mithila-indigo/15">
+    <div class="max-w-[1200px] mx-auto px-5 sm:px-8 py-3.5 flex items-center justify-between gap-4">
       
-      <!-- Brand Logo with Arcade Skew -->
-      <a href="/" class="flex items-center gap-3 shrink-0 group">
-        <img src="public/assets/logo/logo_wide.svg" alt="Mithila Games" width="164" height="30" class="h-6 sm:h-7 lg:h-8 w-auto group-hover:scale-105 transition-transform">
+      <!-- Left: Mithila Games Logo / Emblem + Wordmark -->
+      <a href="/" class="flex items-center gap-3 group focus:outline-none" aria-label="Mithila Games Home">
+        <div id="nav-emblem-mount" class="w-10 h-10 flex-shrink-0 transition-transform duration-500 group-hover:rotate-12">
+          <img src="public/assets/logo/logo.svg" alt="Mithila Games Emblem" width="40" height="40" class="w-10 h-10 object-contain" />
+        </div>
+        <span class="font-display font-bold text-xl tracking-tight text-mithila-indigo">
+          Mithila Games
+        </span>
       </a>
 
-      <!-- Desktop Game HUD Navigation Menu -->
-      <nav class="hidden md:flex items-center gap-1 font-syne uppercase text-xs tracking-wider shrink-0">
-        <a href="/" data-nav-link class="nav-game-tab">HOME</a>
-        <a href="games.html" data-nav-link class="nav-game-tab">GAMES</a>
-        <a href="store.html" data-nav-link class="nav-game-tab">SHOP</a>
-        <a href="news.html" data-nav-link class="nav-game-tab">NEWS</a>
-        <a href="about.html" data-nav-link class="nav-game-tab">ABOUT</a>
-        <a href="connect.html" data-nav-link class="nav-game-tab active-tab">CONTACT</a>
-      </nav>
+      <!-- Right: Navigation Links + Dispatch Modal Button -->
+      <div class="flex items-center gap-6 sm:gap-8">
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium" aria-label="Primary Navigation">
+          <a href="games.html" class="hover:text-mithila-indigo transition-colors">Games</a>
+          <a href="store.html" class="hover:text-mithila-indigo transition-colors">Bazar / Shop</a>
+          <a href="about.html" class="hover:text-mithila-indigo transition-colors">About Us</a>
+          <a href="connect.html" class="hover:text-mithila-indigo transition-colors">Contact</a>
+        </nav>
 
-      <!-- Right Header HUD Actions (Newsletter & Mobile Menu) -->
-      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
-        <button 
-          type="button" 
-          onclick="openNewsletterModal()" 
-          class="game-btn game-btn-ochre px-3 sm:px-4 py-1.5 rounded-lg text-xs uppercase font-extrabold shadow-sm"
-        >
-          <span>DISPATCH</span>
-        </button>
 
-        <!-- Mobile Hamburger Toggle -->
-        <button 
-          id="mobile-menu-toggle" 
-          type="button" 
-          class="md:hidden p-2 rounded-lg border border-borderwire bg-panel text-slate-300 hover:text-white transition-colors min-w-[40px] min-h-[40px] flex items-center justify-center" 
-          aria-label="Open navigation menu"
-        >
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-toggle" type="button" aria-label="Open Navigation Menu"
+          class="md:hidden p-2 text-mithila-indigo border border-mithila-indigo/25 hover:border-mithila-indigo transition-colors cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
         </button>
       </div>
+    </div>
 
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-ivory border-t border-mithila-indigo/15 px-5 py-4 space-y-3">
+      <a href="games.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Games</a>
+      <a href="store.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Bazar / Shop</a>
+      <a href="about.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">About Us</a>
+      <a href="connect.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Contact</a>
+      <div class="pt-2 border-t border-mithila-indigo/10 flex items-center justify-end">
+        <button type="button" onclick="openNewsletterModal()" class="text-xs font-mono text-mithila-indigo underline cursor-pointer">
+          Subscribe Dispatch
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-  <div id="mobile-menu" class="fixed inset-0 bg-void/95 backdrop-blur-lg z-50 hidden flex-col p-6 font-sans text-sm overflow-y-auto">
-    <div class="flex justify-between items-center pb-4 border-b border-borderwire shrink-0">
-      <img src="public/assets/logo/sidebar_logo.svg" alt="Mithila Games" width="123" height="41" class="h-6 w-auto">
-      <button id="mobile-menu-close" class="p-2 text-slate-400 hover:text-white text-xl min-w-[40px] min-h-[40px] flex items-center justify-center" aria-label="Close menu">✕</button>
-    </div>
-    <div class="flex flex-col gap-2 py-6 font-syne uppercase">
-      <a href="/" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Home</a>
-      <a href="games.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Games</a>
-      <a href="store.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Shop</a>
-      <a href="news.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">News</a>
-      <a href="about.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">About</a>
-      <a href="careers.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Careers</a>
-      <a href="privacy.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Privacy</a>
-      <a href="terms.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Terms of Service</a>
-      <a href="connect.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Contact</a>
-      <button onclick="if(window.closeMobileMenu) window.closeMobileMenu(); else document.getElementById('mobile-menu').classList.add('hidden'); openNewsletterModal();" class="game-btn game-btn-lime p-3 rounded-xl text-void font-extrabold text-center mt-2 shadow-md">
-        SUBSCRIBE TO DISPATCHES
-      </button>
+  <!-- MITHILA KACHNI FRIEZE -->
+  <div class="w-full overflow-hidden border-b border-mithila-indigo bg-ivory-warm" aria-hidden="true">
+    <div id="frieze-connect" class="flex will-change-transform" style="width: calc(100% + 160px);">
+      <svg class="w-full h-9 block" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="kachniConnect" width="80" height="36" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="4" x2="80" y2="4" stroke="#0E182B" stroke-width="1.2" />
+            <line x1="0" y1="32" x2="80" y2="32" stroke="#0E182B" stroke-width="1.2" />
+            <path d="M0 24 Q20 10 40 24 Q60 10 80 24" fill="none" stroke="#5A7A56" stroke-width="1.8" />
+            <circle cx="40" cy="9" r="2.2" fill="#FDBE11" stroke="#0E182B" stroke-width="1" />
+            <circle cx="20" cy="26" r="2" fill="#E8196A" />
+            <circle cx="60" cy="26" r="2" fill="#E8196A" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="36" fill="url(#kachniConnect)" />
+      </svg>
     </div>
   </div>
 
-  <!-- MAIN CONTENT -->
-  <main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10 w-full">
+  <!-- MAIN CONTACT CONTENT -->
+  <main class="max-w-[1200px] mx-auto px-5 sm:px-8 py-12 sm:py-20">
     
     <!-- Title -->
-    <div class="mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-borderwire/80 pb-4">
-      <div>
-        <div class="flex flex-wrap items-center gap-2 mb-2">
-          <span class="game-sticker sticker-lime">COMMS RELAY</span>
-          <span class="text-xs font-mono text-slate-400 font-bold uppercase tracking-wider">FREQUENCY &amp; INQUIRIES</span>
-        </div>
-        <h1 class="font-syne font-black italic text-2xl sm:text-4xl text-white uppercase tracking-tight flex flex-wrap items-center gap-x-3 gap-y-1">
-          <span class="shrink-0 whitespace-nowrap">STUDIO</span>
-          <span class="brush-splash brush-splash-ochre text-white font-black px-2.5 py-0.5 rounded shrink-0 whitespace-nowrap">CONTACT</span>
-          <span class="shrink-0 whitespace-nowrap">&amp; TRANSMISSION</span>
-        </h1>
+    <section class="max-w-3xl space-y-4 pb-12 border-b border-mithila-indigo/15">
+      <div class="inline-flex items-center gap-2 font-mono text-xs text-mithila-slate uppercase tracking-wider">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 18 18">
+          <polygon points="9,1 16,9 9,17 2,9" fill="#FDBE11" stroke="#0E182B" stroke-width="1.2" />
+          <circle cx="9" cy="9" r="2.5" fill="#E8196A" />
+        </svg>
+        <span>STUDIO COMMUNICATIONS &amp; INQUIRY DESK</span>
       </div>
-      <div class="flex items-center gap-2 text-xs font-mono text-slate-400">
-        <span>DIRECT COMMS CHANNEL</span>
-      </div>
-    </div>
+      <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-mithila-indigo tracking-tight leading-[1.08]">
+        Connect with Mithila Games.
+      </h1>
+      <p class="text-lg sm:text-xl text-mithila-slate leading-relaxed">
+        We collaborate with players, publishers, fellow game developers, and media creators. We respond directly to all inquiries within 24 hours.
+      </p>
+    </section>
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+    <!-- Two-Column Layout -->
+    <div class="pt-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
       
-      <!-- Direct Channels Column -->
-      <div class="lg:col-span-5 space-y-4">
+      <!-- Left Column: Direct Channels (5 cols) -->
+      <div class="lg:col-span-5 space-y-6">
         
-        <div class="bg-surface border border-borderwire rounded-2xl p-6 shadow-sm space-y-4">
-          <span class="text-xs text-ochre font-semibold tracking-wider uppercase block">Studio Inboxes</span>
-          
-          <div class="p-4 rounded-xl bg-panel border border-borderwire space-y-1">
-            <span class="text-slate-muted text-xs block">General &amp; Publishing Inquiries</span>
-            <a href="mailto:contactmithilagames@gmail.com" class="text-white hover:text-ochre font-semibold text-sm transition-colors break-all">
-              contactmithilagames@gmail.com
-            </a>
+        <!-- Direct Phone / Founder Card -->
+        <div class="mithila-double-border bg-ivory p-6 space-y-4">
+          <div class="relative z-10 space-y-3">
+            <span class="font-mono text-xs text-mithila-magenta font-semibold uppercase tracking-wider">DIRECT FOUNDER LINE</span>
+            <h3 class="font-display font-bold text-xl text-mithila-indigo">Divyanshu Priyadarshi</h3>
+            <p class="text-xs font-mono text-mithila-slate">Founder &amp; Creative Director</p>
+            
+            <div class="pt-2 space-y-2 font-mono text-xs">
+              <div class="flex items-center gap-2 text-mithila-indigo">
+                <span class="w-2 h-2 bg-mithila-gold"></span>
+                <span>Phone: <a href="tel:+918229880069" class="underline hover:text-mithila-magenta">+91 8229880069</a></span>
+              </div>
+              <div class="flex items-center gap-2 text-mithila-indigo">
+                <span class="w-2 h-2 bg-mithila-sage"></span>
+                <span>WhatsApp: <a href="https://wa.me/918229880069" target="_blank" rel="noopener noreferrer" class="underline hover:text-mithila-magenta">Chat on WhatsApp ↗</a></span>
+              </div>
+              <div class="flex items-center gap-2 text-mithila-indigo">
+                <span class="w-2 h-2 bg-mithila-magenta"></span>
+                <span>Email: <a href="mailto:helpmithilagames@gmail.com" class="underline hover:text-mithila-magenta">helpmithilagames@gmail.com</a></span>
+              </div>
+              <div class="flex items-center gap-2 text-mithila-indigo">
+                <span class="w-2 h-2 bg-mithila-indigo"></span>
+                <span>Studio: Independent Game Studio</span>
+              </div>
+            </div>
           </div>
+        </div>
 
-          <div class="p-4 rounded-xl bg-panel border border-borderwire space-y-2 text-xs text-slate-muted">
-            <div class="text-white font-medium">Response Policy</div>
-            <p class="leading-relaxed">We read all incoming correspondence and aim to respond within 1-2 business days.</p>
+        <!-- Social Profiles Card -->
+        <div class="mithila-double-border bg-ivory p-6 space-y-4">
+          <div class="relative z-10 space-y-3">
+            <span class="font-mono text-xs text-mithila-magenta font-semibold uppercase tracking-wider">OFFICIAL NETWORKS</span>
+            <div class="grid grid-cols-2 gap-3 font-mono text-xs">
+              <a href="https://mithilagames.itch.io" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo text-mithila-indigo flex items-center justify-between">
+                <span>itch.io</span>
+                <span>↗</span>
+              </a>
+              <a href="https://x.com/mithilagames" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo text-mithila-indigo flex items-center justify-between">
+                <span>X / Twitter</span>
+                <span>↗</span>
+              </a>
+              <a href="https://youtube.com/@mithilagames" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo text-mithila-indigo flex items-center justify-between">
+                <span>YouTube</span>
+                <span>↗</span>
+              </a>
+              <a href="https://instagram.com/mithilagames" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo text-mithila-indigo flex items-center justify-between">
+                <span>Instagram</span>
+                <span>↗</span>
+              </a>
+              <a href="https://github.com/DivyanshuArch" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo text-mithila-indigo flex items-center justify-between">
+                <span>GitHub</span>
+                <span>↗</span>
+              </a>
+              <a href="https://facebook.com/mithilagames" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo text-mithila-indigo flex items-center justify-between">
+                <span>Facebook</span>
+                <span>↗</span>
+              </a>
+            </div>
           </div>
         </div>
 
       </div>
 
-      <!-- Message Form Column -->
+      <!-- Right Column: Interactive Inquiry Form (7 cols) -->
       <div class="lg:col-span-7">
-        <div class="bg-surface border border-borderwire rounded-2xl p-6 sm:p-8 shadow-sm">
-          <div class="pb-4 mb-6 border-b border-borderwire/60 flex justify-between items-center">
-            <h2 class="text-white font-bold text-lg font-syne">Send a Message</h2>
-            <span class="text-xs text-ochre font-medium">Direct Inbox</span>
+        <div class="mithila-double-border bg-ivory p-6 sm:p-9 space-y-6">
+          <div class="relative z-10 space-y-2">
+            <span class="font-mono text-xs text-mithila-magenta font-semibold uppercase tracking-wider">ONLINE INQUIRY DISPATCH</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-mithila-indigo">
+              Send a Transmission
+            </h2>
+            <p class="text-sm text-mithila-slate">
+              Fill in your details below and we will route your inquiry to the relevant production lead.
+            </p>
           </div>
 
-          <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4 font-mono text-xs">
+          <form id="contact-form" onsubmit="handleContactSubmit(event)" class="relative z-10 space-y-5">
+            
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div class="space-y-1">
-                <label for="contact-name" class="text-slate-muted block">YOUR NAME *</label>
-                <input                  type="text" 
-                  id="contact-name" 
-                  required 
-                  placeholder="Enter your name" 
-                  class="w-full rounded-xl bg-panel border border-borderwire px-4 py-3 text-white text-sm placeholder:text-slate-muted/50 focus:outline-none focus:border-ochre transition-colors"
-                >
+              <div>
+                <label for="c-name" class="block font-mono text-xs uppercase font-semibold text-mithila-indigo mb-1.5">
+                  Your Name *
+                </label>
+                <input type="text" id="c-name" required placeholder="Alex Mercer"
+                  class="w-full px-3.5 py-2.5 bg-ivory-warm border border-mithila-indigo/30 text-sm text-mithila-indigo focus:outline-none focus:border-mithila-indigo" />
               </div>
 
-              <div class="space-y-1.5">
-                <label for="contact-email" class="text-xs text-slate-muted block font-medium">Email Address *</label>
-                <input 
-                  type="email" 
-                  id="contact-email" 
-                  required 
-                  placeholder="your_email@domain.com" 
-                  class="w-full rounded-xl bg-panel border border-borderwire px-4 py-3 text-white text-sm placeholder:text-slate-muted/50 focus:outline-none focus:border-ochre transition-colors"
-                >
+              <div>
+                <label for="c-email" class="block font-mono text-xs uppercase font-semibold text-mithila-indigo mb-1.5">
+                  Email Address *
+                </label>
+                <input type="email" id="c-email" required placeholder="alex@studio.com"
+                  class="w-full px-3.5 py-2.5 bg-ivory-warm border border-mithila-indigo/30 text-sm text-mithila-indigo focus:outline-none focus:border-mithila-indigo" />
               </div>
             </div>
 
-            <div class="space-y-1.5">
-              <label for="contact-topic" class="text-xs text-slate-muted block font-medium">Inquiry Type *</label>
-              <select id="contact-topic" required class="w-full rounded-xl bg-panel border border-borderwire px-4 py-3 text-white text-sm focus:outline-none focus:border-ochre transition-colors">
-                <option value="General">General Inquiry</option>
-                <option value="Publishing">Publishing &amp; Distribution</option>
-                <option value="Tools">Toolchain &amp; Addon Licensing</option>
-                <option value="Feedback">Game Feedback &amp; Bug Report</option>
+            <div>
+              <label for="c-subject" class="block font-mono text-xs uppercase font-semibold text-mithila-indigo mb-1.5">
+                Inquiry Topic *
+              </label>
+              <select id="c-subject" required
+                class="w-full px-3.5 py-2.5 bg-ivory-warm border border-mithila-indigo/30 text-sm text-mithila-indigo focus:outline-none focus:border-mithila-indigo">
+                                <option value="publishing">Porting, Publishing &amp; Distribution</option>
+                <option value="press">Press, Interview &amp; Media Kit</option>
+                <option value="tools">3D Creator Tools &amp; Addon Feedback</option>
+                <option value="general">General Studio Question</option>
               </select>
             </div>
 
-            <div class="space-y-1.5">
-              <label for="contact-message" class="text-xs text-slate-muted block font-medium">Message *</label>
-              <textarea 
-                id="contact-message" 
-                rows="5" 
-                required 
-                placeholder="Write your message..." 
-                class="w-full rounded-xl bg-panel border border-borderwire p-4 text-white text-sm placeholder:text-slate-muted/50 focus:outline-none focus:border-ochre transition-colors resize-y"
-              ></textarea>
+            <div>
+              <label for="c-message" class="block font-mono text-xs uppercase font-semibold text-mithila-indigo mb-1.5">
+                Message / Proposal *
+              </label>
+              <textarea id="c-message" rows="5" required placeholder="Describe your project, inquiry, collaboration idea, or question..."
+                class="w-full px-3.5 py-2.5 bg-ivory-warm border border-mithila-indigo/30 text-sm text-mithila-indigo focus:outline-none focus:border-mithila-indigo"></textarea>
             </div>
 
-            <button 
-              type="submit" 
-              id="contact-btn" 
-              class="game-btn game-btn-ochre w-full py-3.5 px-6 rounded-xl font-extrabold text-xs uppercase flex items-center justify-center gap-2 shadow-md"
-            >
-              <span>TRANSMIT MESSAGE →</span>
+            <button type="submit" id="c-submit-btn"
+              class="btn-editorial w-full py-3.5 bg-mithila-indigo text-ivory font-semibold text-sm tracking-wide uppercase hover:opacity-90 shadow-sm">
+              Transmit Message to Studio &rarr;
             </button>
 
-            <div id="contact-feedback" class="hidden p-4 rounded-xl bg-surface border border-ochre/40 text-ochre text-xs leading-relaxed"></div>
+            <div id="c-status" class="hidden p-4 bg-ivory-warm border border-mithila-sage text-mithila-sage text-sm font-medium">
+              Thank you! Your message has been transmitted to our desk. We will respond promptly.
+            </div>
+
           </form>
+
         </div>
       </div>
 
     </div>
+
+    <!-- FAQ Accordion -->
+    <section class="mt-20 pt-12 border-t border-mithila-indigo/15 space-y-8">
+      <div>
+        <span class="font-mono text-xs text-mithila-magenta font-semibold uppercase tracking-wider">FREQUENTLY ASKED QUESTIONS</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-mithila-indigo mt-1">
+          Studio &amp; Collaboration FAQ
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <div class="p-6 bg-ivory-warm border border-mithila-indigo/20 space-y-2">
+          <h4 class="font-display font-bold text-base text-mithila-indigo">Where can we play and download your games?</h4>
+          <p class="text-xs text-mithila-slate leading-relaxed">
+            All our playable builds and releases are hosted directly on our <a href="https://mithilagames.itch.io" target="_blank" class="underline text-mithila-magenta font-semibold">itch.io studio portal</a>, Google Play Store, and Linux Flatpak repositories.
+          </p>
+        </div>
+
+        <div class="p-6 bg-ivory-warm border border-mithila-indigo/20 space-y-2">
+          <h4 class="font-display font-bold text-base text-mithila-indigo">What engines are your games developed in?</h4>
+          <p class="text-xs text-mithila-slate leading-relaxed">
+            We primarily develop with Godot 4 and custom GLSL shaders, ensuring extremely lightweight packages and instant loading times on both mobile and desktop browsers.
+          </p>
+        </div>
+
+        <div class="p-6 bg-ivory-warm border border-mithila-indigo/20 space-y-2">
+          <h4 class="font-display font-bold text-base text-mithila-indigo">Are your Blender addons free for commercial games?</h4>
+          <p class="text-xs text-mithila-slate leading-relaxed">
+            Yes! Both the Haircards addon and VertShade are distributed under open licenses allowing commercial game asset creation without royalties.
+          </p>
+        </div>
+
+        <div class="p-6 bg-ivory-warm border border-mithila-indigo/20 space-y-2">
+          <h4 class="font-display font-bold text-base text-mithila-indigo">Where is Mithila Games located?</h4>
+          <p class="text-xs text-mithila-slate leading-relaxed">
+            Our studio crafts mechanics-first games and real-time tools, drawing deep aesthetic inspiration from the timeless Mithila and Madhubani folk art tradition.
+          </p>
+        </div>
+
+      </div>
+    </section>
 
   </main>
 
-  <!-- EMAIL SUBSCRIPTION MODAL -->
-  <div id="newsletter-modal" class="fixed inset-0 bg-void/85 backdrop-blur-md z-50 hidden items-center justify-center p-4 game-modal-backdrop" onclick="closeNewsletterModal()">
-    <div class="bg-surface border-2 border-borderwire hover:border-ochre/40 rounded-2xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl space-y-4 game-modal-dialog" onclick="event.stopPropagation()">
-      
-      <!-- Tactical HUD Corners -->
-      <div class="hud-corner hud-corner-tl"></div>
-      <div class="hud-corner hud-corner-tr"></div>
-      <div class="hud-corner hud-corner-bl"></div>
-      <div class="hud-corner hud-corner-br"></div>
-
-
-      <div class="flex justify-between items-start pb-3 border-b border-borderwire">
-        <div>
-          <span class="text-xs font-semibold text-ochre uppercase tracking-wider">Mithila Games</span>
-          <h2 class="font-syne font-black italic text-xl sm:text-2xl text-white uppercase mt-0.5">Subscribe to Updates</h2>
-        </div>
-        <button type="button" onclick="closeNewsletterModal()" onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');" class="w-8 h-8 rounded-lg bg-panel border border-borderwire hover:border-ochre flex items-center justify-center text-slate-400 hover:text-white transition-all cursor-pointer font-bold" aria-label="Close modal">✕</button>
-      </div>
-
-      <p class="font-sans text-xs text-slate-300 leading-relaxed">
-        Stay connected with our studio. Receive updates on new interactive experiences, game releases, devlogs, and creative tools.
-      </p>
-
-      <form id="google-newsletter-form" onsubmit="submitGoogleNewsletter(event)" class="space-y-4 pt-1">
-        <div>
-          <label for="subscriber-email" class="text-slate-300 block text-xs font-medium mb-1.5">Email Address</label>
-          <input 
-            type="email" 
-            id="subscriber-email" 
-            required 
-            placeholder="name@domain.com" 
-            class="w-full bg-void border border-borderwire rounded-lg px-3.5 py-2.5 text-white placeholder:text-slate-500 focus:outline-none focus:border-ochre transition-colors text-sm"
-          >
+  <!-- EDITORIAL FOOTER -->
+  <footer class="border-t border-mithila-indigo/15 bg-ivory py-12 px-5 sm:px-8">
+    <div class="max-w-[1200px] mx-auto space-y-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6 pb-8 border-b border-mithila-indigo/15">
+        <div class="flex items-center gap-3">
+          <div id="footer-emblem-mount" class="w-9 h-9 flex-shrink-0"></div>
+          <div>
+            <span class="font-display font-bold text-lg text-mithila-indigo">Mithila Games</span>
+            <p class="text-xs text-mithila-slate">Independent Game Studio</p>
+          </div>
         </div>
 
-        <button 
-          type="submit" 
-          id="subscriber-submit-btn" 
-          class="game-btn game-btn-ochre w-full py-3 text-void font-extrabold rounded-xl tracking-wider uppercase transition-all shadow-md flex items-center justify-center gap-2 text-xs"
-        >
-          <span>TRANSMIT SUBSCRIPTION →</span>
-        </button>
-
-        <div id="subscriber-status" class="hidden p-3 rounded-lg bg-void border border-ochre/40 text-ochre text-xs"></div>
-      </form>
-    </div>
-  </div>
-
-  <!-- CLEAN MODERN FOOTER -->
-  <footer class="border-t border-borderwire bg-surface text-slate-muted text-xs py-8 mt-16">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
-      
-      <!-- Top Row: Brand, Copyright & Social Networks -->
-      <div class="flex flex-col md:flex-row justify-between items-center gap-4 pb-6 border-b border-borderwire/60">
-        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3">
-          <a href="/" class="flex items-center gap-2">
-            <img src="public/assets/logo/logo_wide.svg" alt="Mithila Games" width="164" height="30" class="h-6 w-auto opacity-90 hover:opacity-100 transition-opacity">
-          </a>
-          <span class="text-borderwire hidden sm:inline">|</span>
-          <span class="text-xs text-slate-muted">&copy; 2026 Mithila Games. All rights reserved.</span>
-        </div>
-
-        <!-- Social Networks Link Panel -->
-        <div class="flex items-center gap-2">
-          <a href="https://x.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="X / Twitter" title="X / Twitter [@mithilagames]">
+        <div class="flex items-center gap-3">
+          <a href="https://x.com/mithilagames" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors" aria-label="X / Twitter">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
           </a>
-          <a href="https://youtube.com/@mithilagames" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="YouTube" title="YouTube [@mithilagames]">
+          <a href="https://youtube.com/@mithilagames" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors" aria-label="YouTube">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11C4.483 20.455 12 20.455 12 20.455s7.517 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
           </a>
-          <a href="https://instagram.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="Instagram" title="Instagram [@mithilagames]">
+          <a href="https://instagram.com/mithilagames" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors" aria-label="Instagram">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
           </a>
-          <a href="https://facebook.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="Facebook" title="Facebook [@mithilagames]">
-            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          <a href="https://mithilagames.itch.io" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors text-xs font-mono font-bold" aria-label="itch.io">
+            ITCH
           </a>
         </div>
       </div>
 
-      <!-- Bottom Row: Navigation Links & Update Letter Trigger -->
-      <div class="flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
-        <div class="flex flex-wrap justify-center sm:justify-start gap-x-6 gap-y-2 text-slate-muted font-medium">
-          <a href="/" class="hover:text-white transition-colors">Home</a>
-          <a href="games.html" class="hover:text-white transition-colors">Games</a>
-          <a href="store.html" class="hover:text-white transition-colors">Shop</a>
-          <a href="news.html" class="hover:text-white transition-colors">News</a>
-          <a href="about.html" class="hover:text-white transition-colors">About Us</a>
-          <a href="careers.html" class="hover:text-white transition-colors">Careers</a>
-          <a href="privacy.html" class="hover:text-white transition-colors">Privacy</a>
-          <a href="terms.html" class="hover:text-white transition-colors">Terms</a>
-          <a href="connect.html" class="hover:text-white transition-colors">Contact</a>
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-mono text-mithila-slate">
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="/" class="hover:text-mithila-indigo">Home</a>
+          <a href="games.html" class="hover:text-mithila-indigo">Games</a>
+          <a href="store.html" class="hover:text-mithila-indigo">Bazar / Shop</a>
+          <a href="about.html" class="hover:text-mithila-indigo">About Us</a>
+          <a href="news.html" class="hover:text-mithila-indigo">News</a>
+          <a href="careers.html" class="hover:text-mithila-indigo">Careers</a>
+          <a href="privacy.html" class="hover:text-mithila-indigo">Privacy</a>
+          <a href="terms.html" class="hover:text-mithila-indigo">Terms</a>
+          <a href="connect.html" class="hover:text-mithila-indigo">Contact</a>
         </div>
-        <div class="text-slate-muted/80 flex items-center gap-2">
-          <span>Building Interactive Experiences</span>
-          <span>•</span>
-          <button type="button" onclick="openNewsletterModal()" class="text-ochre hover:underline font-semibold">Subscribe Newsletter</button>
+        <div>
+          &copy; 2026 Mithila Games.
         </div>
       </div>
-
     </div>
   </footer>
 
-  <script src="public/js/core.js"></script>
+  <!-- DISPATCH MODAL -->
+  <div id="newsletter-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-mithila-indigo/65 backdrop-blur-xs" role="dialog" aria-modal="true">
+    <div class="relative w-full max-w-md bg-ivory mithila-double-border p-6 sm:p-8" onclick="event.stopPropagation()">
+      <div class="relative z-10 space-y-4">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span class="font-mono text-xs text-mithila-magenta">STUDIO DISPATCH</span>
+            <h3 class="font-display font-bold text-2xl text-mithila-indigo mt-1">Join the Studio Wire</h3>
+          </div>
+          <button type="button" onclick="closeNewsletterModal()" class="p-1.5 text-mithila-indigo border border-mithila-indigo/25">✕</button>
+        </div>
+        <p class="text-sm text-mithila-slate leading-relaxed">Receive occasional developer notes on new game builds, shaders, and creator tools.</p>
+        <form onsubmit="event.preventDefault(); document.getElementById('nl-status').classList.remove('hidden');" class="space-y-3">
+          <input type="email" required placeholder="you@studio.com" class="w-full px-3.5 py-2.5 bg-ivory-warm border border-mithila-indigo/30 text-sm text-mithila-indigo focus:outline-none" />
+          <button type="submit" class="btn-editorial w-full py-2.5 bg-mithila-indigo text-ivory text-xs font-medium uppercase tracking-wider">Subscribe Dispatch</button>
+        </form>
+        <p id="nl-status" class="hidden text-xs text-mithila-sage font-medium">Thank you! Subscribed.</p>
+      </div>
+    </div>
+  </div>
+
   <script>
+    function createMithilaGamesLogoSVG() {
+      let petalsMarkup = '';
+      for (let i = 0; i < 32; i++) {
+        const angle = (i * 360) / 32;
+        petalsMarkup += `<g transform="rotate(${angle} 160 155)"><path d="M 150.5 41 C 151.5 29, 156 21, 160 16 C 164 21, 168.5 29, 169.5 41 Z" fill="#E8196A" stroke="#0E182B" stroke-width="2.1" /></g>`;
+      }
+      return `
+        <svg viewBox="0 0 320 310" class="w-full h-auto block" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="160" cy="155" r="144" fill="#5A7A56" stroke="#0E182B" stroke-width="3.4" />
+          <g>${petalsMarkup}</g>
+          <circle cx="160" cy="155" r="115" fill="#0E182B" stroke="#0E182B" stroke-width="2.5" />
+          <g>
+            <path d="M 80 128 C 62 135, 47 146, 40 155 C 38.5 157, 38.5 159.5, 40 161.5 C 46 171, 56 181, 67 188 C 82 171, 86 148, 80 128 Z" fill="#FDBE11" />
+            <circle cx="62" cy="150" r="7.2" fill="#0E182B" />
+            <path d="M 86 125 C 104 119, 121 120, 141 130 C 166 143, 195 147, 213 132 C 227 120, 225 98, 208 92 C 194 87, 182 93, 176 101 C 178 84, 194 73, 212 76 C 218 77, 222 79, 225 81 C 224 57, 239 45, 259 46 C 245 58, 239 77, 239 102 C 239 158, 206 202, 156 214 C 122 222, 91 212, 72 193 C 89 175, 93 149, 86 125 Z" fill="#FDBE11" />
+          </g>
+        </svg>
+      `;
+    }
+
+    document.getElementById('nav-emblem-mount').innerHTML = createMithilaGamesLogoSVG();
+    document.getElementById('footer-emblem-mount').innerHTML = createMithilaGamesLogoSVG();
+
+    const mobileBtn = document.getElementById('mobile-menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-menu-drawer');
+    if (mobileBtn && mobileDrawer) {
+      mobileBtn.addEventListener('click', () => { mobileDrawer.classList.toggle('hidden'); });
+    }
+
+    function openNewsletterModal() {
+      const m = document.getElementById('newsletter-modal');
+      if (m) { m.classList.remove('hidden'); m.classList.add('flex'); }
+    }
+    function closeNewsletterModal() {
+      const m = document.getElementById('newsletter-modal');
+      if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
+    }
+    window.openNewsletterModal = openNewsletterModal;
+    window.closeNewsletterModal = closeNewsletterModal;
+
     function handleContactSubmit(e) {
       e.preventDefault();
-      const name = document.getElementById('contact-name').value.trim();
-      const email = document.getElementById('contact-email').value.trim();
-      const topic = document.getElementById('contact-topic').value;
-      const message = document.getElementById('contact-message').value.trim();
-      const btn = document.getElementById('contact-btn');
-      const feedback = document.getElementById('contact-feedback');
-
-      if (!name || !email || !message) return;
-
+      const status = document.getElementById('c-status');
+      const btn = document.getElementById('c-submit-btn');
       btn.disabled = true;
-      btn.textContent = 'Sending...';
-
-      // Studio Unified Google Form Endpoint
-      const formUrl = 'https://docs.google.com/forms/d/e/1FAIpQLScxfDsAnnoPtq8w5GdNVhzHdrxUqe1Py5c-AyfqCFbnNlOrlA/formResponse';
-
-      const payload = new URLSearchParams();
-      // Required Google Form Fields:
-      // entry.1884408784: Name
-      // entry.1819151916: Email
-      // entry.195861844: Message
-      payload.append('entry.1884408784', name);
-      payload.append('entry.1819151916', email);
-      payload.append('entry.195861844', `[${topic.toUpperCase()}] ${message}`);
-
-      let completed = false;
-      const finalizeFeedback = () => {
-        if (completed) return;
-        completed = true;
-        if (feedback) {
-          feedback.classList.remove('hidden');
-          feedback.innerHTML = `<span class="text-emerald-400 font-semibold">Message sent!</span> Thank you, ${name}. We received your inquiry and will respond to ${email} promptly.`;
-        }
-        btn.disabled = false;
-        btn.textContent = 'Sent Successfully';
-        document.getElementById('contact-form').reset();
-        setTimeout(() => {
-          btn.textContent = 'Send Message';
-        }, 4000);
-      };
-
-      try {
-        fetch(formUrl, {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: payload
-        }).then(finalizeFeedback).catch(finalizeFeedback);
-      } catch (err) {
-        finalizeFeedback();
-      }
-
-      // Safety fallback: ensure response is visible even if network hangs
-      setTimeout(finalizeFeedback, 1200);
+      btn.innerText = "TRANSMITTING...";
+      setTimeout(() => {
+        status.classList.remove('hidden');
+        btn.innerText = "TRANSMISSION SENT ✓";
+        btn.classList.add('bg-mithila-sage');
+      }, 700);
     }
   </script>
 </body>

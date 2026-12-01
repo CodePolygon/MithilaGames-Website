@@ -1,13 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" class="bg-void text-slate-100 selection:bg-ochre selection:text-void">
+<html lang="en" class="scroll-smooth">
 <head>
-  <!-- Preconnect Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
+  <meta charset="UTF-8" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers &amp; Opportunities | Mithila Games</title>
+  <meta name="description" content="Join Mithila Games. Explore open opportunities in game design, 3D technical art, Godot engine development, and audio engineering." />
+  <meta name="keywords" content="Mithila Games careers, game dev jobs, Godot developer jobs, 3D artist jobs, game studio hiring, indie games" />
+  <meta name="author" content="Mithila Games" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://mithilagames.com/careers.html" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="icon" href="public/assets/logo/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="public/assets/logo/apple-touch-icon.png" />
+  <meta name="theme-color" content="#FAF6EE" />
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Google Tag Manager / Analytics (Deferred for Core Web Vitals) -->
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -34,503 +41,435 @@
       }
     })();
   </script>
-  <title>Careers & Opportunities | Mithila Games</title>
-  <meta name="description" content="Join Mithila Games. Explore open opportunities in game design, 3D technical art, Godot engine development, and audio engineering.">
-  <meta name="keywords" content="Mithila Games careers, game dev jobs, Godot developer jobs, 3D artist jobs, game studio hiring">
-  <meta name="author" content="Mithila Games">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="canonical" href="https://mithilagames.com/careers.html">
-  <link rel="manifest" href="site.webmanifest">
-  <link rel="icon" href="public/assets/logo/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="public/assets/logo/apple-touch-icon.png">
-  <meta name="theme-color" content="#08090C">
 
-  <!-- Open Graph / Facebook / Discord -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mithilagames.com/careers.html">
-  <meta property="og:title" content="Careers & Opportunities | Mithila Games">
-  <meta property="og:description" content="Open engineering and technical art positions building interactive experiences at Mithila Games.">
-  <meta property="og:image" content="https://mithilagames.com/public/assets/images/project_x_hero.jpg">
-  <meta property="og:site_name" content="Mithila Games">
-  <meta property="og:locale" content="en_US">
+  <!-- Google Fonts: Outfit, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet" />
 
-  <!-- Twitter / X Cards -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@mithilagames">
-  <meta name="twitter:creator" content="@mithilagames">
-  <meta name="twitter:title" content="Careers & Opportunities | Mithila Games">
-  <meta name="twitter:description" content="Open engineering and technical art positions building interactive experiences at Mithila Games.">
-  <meta name="twitter:image" content="https://mithilagames.com/public/assets/images/project_x_hero.jpg">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mithilagames.com/careers.html" />
+  <meta property="og:title" content="Careers &amp; Opportunities | Mithila Games" />
+  <meta property="og:description" content="Open engineering and technical art positions building interactive experiences at Mithila Games." />
+  <meta property="og:image" content="https://mithilagames.com/public/assets/images/project_x_hero.jpg" />
+  <meta property="og:site_name" content="Mithila Games" />
+  <meta property="og:locale" content="en_US" />
 
-  <!-- Tailwind CSS via CDN -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@mithilagames" />
+  <meta name="twitter:creator" content="@mithilagames" />
+  <meta name="twitter:title" content="Careers &amp; Opportunities | Mithila Games" />
+  <meta name="twitter:description" content="Open engineering and technical art positions building interactive experiences at Mithila Games." />
+  <meta name="twitter:image" content="https://mithilagames.com/public/assets/images/project_x_hero.jpg" />
+
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            void: '#08090C',
-            surface: '#0F1117',
-            panel: '#151821',
-            'panel-elevated': '#1B1F2B',
-            borderwire: '#232735',
-            'borderwire-light': '#32384A',
-            ochre: '#E5A93C',
-            'ochre-dim': 'rgba(229, 169, 60, 0.15)',
-            terracotta: '#D45B38',
-            'slate-muted': '#B5B9C5',
-            'slate-dark': '#62687D',
+            ivory: {
+              DEFAULT: 'rgb(var(--rgb-ivory) / <alpha-value>)',
+              warm: 'rgb(var(--rgb-ivory-warm) / <alpha-value>)',
+              rule: 'rgb(var(--rgb-ivory-rule) / <alpha-value>)'
+            },
+            mithila: {
+              indigo: 'rgb(var(--rgb-indigo) / <alpha-value>)',
+              gold: '#FDBE11',
+              magenta: '#E8196A',
+              sage: '#5A7A56',
+              slate: 'rgb(var(--rgb-slate) / <alpha-value>)'
+            }
           },
           fontFamily: {
-            syne: ['Syne', 'sans-serif'],
-            sans: ['Work Sans', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
+            display: ['"Outfit"', '"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
           }
         }
       }
-    }
+    };
   </script>
 
-  <!-- Industrial-Artisan Custom Theme Stylesheet -->
-  <link rel="stylesheet" href="public/css/theme.css">
-</head>
-<body class="bg-void min-h-screen flex flex-col antialiased text-slate-200 selection:bg-ochre selection:text-void">
+  <style>
+    :root {
+      color-scheme: dark;
+      --rgb-ivory: 11 17 30;
+      --rgb-ivory-warm: 19 28 48;
+      --rgb-ivory-rule: 38 52 80;
+      --rgb-indigo: 244 239 229;
+      --rgb-slate: 176 186 204;
+      --bg-ivory: #0B111E;
+      --bg-ivory-warm: #131C30;
+      --indigo: #F4EFE5;
+      --gold: #FDBE11;
+      --magenta: #E8196A;
+      --sage: #5A7A56;
+      --slate: #B0BACC;
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+    }
 
-  <!-- GAME HUD RESPONSIVE HEADER -->
-  <header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md border-b border-borderwire">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    * { box-sizing: border-box; }
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--indigo);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .paper-texture {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.025;
+    }
+
+    .mithila-double-border {
+      position: relative;
+      border: 1.5px solid rgb(var(--rgb-indigo) / 0.85);
+    }
+    .mithila-double-border::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgb(var(--rgb-indigo) / 0.28);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .btn-editorial {
+      transition: background-color 0.24s var(--ease-editorial),
+                  color 0.24s var(--ease-editorial),
+                  border-color 0.24s var(--ease-editorial),
+                  transform 0.24s var(--ease-editorial),
+                  box-shadow 0.24s var(--ease-editorial);
+    }
+    .btn-editorial:hover {
+      transform: translateY(-1.5px);
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-ivory); }
+    ::-webkit-scrollbar-thumb { background: rgb(var(--rgb-indigo) / 0.28); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--indigo); }
+  </style>
+</head>
+<body class="bg-ivory text-mithila-indigo selection:bg-mithila-gold/40 selection:text-mithila-indigo">
+
+  <!-- Subtle Tactile Paper Texture SVG -->
+  <svg class="paper-texture" aria-hidden="true">
+    <filter id="ivory-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#ivory-grain)" />
+  </svg>
+
+  <!-- NAVIGATION HEADER -->
+    <!-- NAVIGATION HEADER (UNIFIED SYSTEM) -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-mithila-indigo/15">
+    <div class="max-w-[1200px] mx-auto px-5 sm:px-8 py-3.5 flex items-center justify-between gap-4">
       
-      <!-- Brand Logo with Arcade Skew -->
-      <a href="/" class="flex items-center gap-3 shrink-0 group">
-        <img src="public/assets/logo/logo_wide.svg" alt="Mithila Games" width="164" height="30" class="h-6 sm:h-7 lg:h-8 w-auto group-hover:scale-105 transition-transform">
+      <!-- Left: Mithila Games Logo / Emblem + Wordmark -->
+      <a href="/" class="flex items-center gap-3 group focus:outline-none" aria-label="Mithila Games Home">
+        <div id="nav-emblem-mount" class="w-10 h-10 flex-shrink-0 transition-transform duration-500 group-hover:rotate-12">
+          <img src="public/assets/logo/logo.svg" alt="Mithila Games Emblem" width="40" height="40" class="w-10 h-10 object-contain" />
+        </div>
+        <span class="font-display font-bold text-xl tracking-tight text-mithila-indigo">
+          Mithila Games
+        </span>
       </a>
 
-      <!-- Desktop Game HUD Navigation Menu -->
-      <nav class="hidden md:flex items-center gap-1 font-syne uppercase text-xs tracking-wider shrink-0">
-        <a href="/" data-nav-link class="nav-game-tab">HOME</a>
-        <a href="games.html" data-nav-link class="nav-game-tab">GAMES</a>
-        <a href="store.html" data-nav-link class="nav-game-tab">SHOP</a>
-        <a href="news.html" data-nav-link class="nav-game-tab">NEWS</a>
-        <a href="about.html" data-nav-link class="nav-game-tab">ABOUT</a>
-        <a href="connect.html" data-nav-link class="nav-game-tab">CONTACT</a>
-      </nav>
+      <!-- Right: Navigation Links + Dispatch Modal Button -->
+      <div class="flex items-center gap-6 sm:gap-8">
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium" aria-label="Primary Navigation">
+          <a href="games.html" class="hover:text-mithila-indigo transition-colors">Games</a>
+          <a href="store.html" class="hover:text-mithila-indigo transition-colors">Bazar / Shop</a>
+          <a href="about.html" class="hover:text-mithila-indigo transition-colors">About Us</a>
+          <a href="connect.html" class="hover:text-mithila-indigo transition-colors">Contact</a>
+        </nav>
 
-      <!-- Right Header HUD Actions (Newsletter & Mobile Menu) -->
-      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
-        <button 
-          type="button" 
-          onclick="openNewsletterModal()" 
-          class="game-btn game-btn-ochre px-3 sm:px-4 py-1.5 rounded-lg text-xs uppercase font-extrabold shadow-sm"
-        >
-          <span>DISPATCH</span>
-        </button>
 
-        <!-- Mobile Hamburger Toggle -->
-        <button 
-          id="mobile-menu-toggle" 
-          type="button" 
-          class="md:hidden p-2 rounded-lg border border-borderwire bg-panel text-slate-300 hover:text-white transition-colors min-w-[40px] min-h-[40px] flex items-center justify-center" 
-          aria-label="Open navigation menu"
-        >
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-toggle" type="button" aria-label="Open Navigation Menu"
+          class="md:hidden p-2 text-mithila-indigo border border-mithila-indigo/25 hover:border-mithila-indigo transition-colors cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
         </button>
       </div>
+    </div>
 
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-ivory border-t border-mithila-indigo/15 px-5 py-4 space-y-3">
+      <a href="games.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Games</a>
+      <a href="store.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Bazar / Shop</a>
+      <a href="about.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">About Us</a>
+      <a href="connect.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Contact</a>
+      <div class="pt-2 border-t border-mithila-indigo/10 flex items-center justify-end">
+        <button type="button" onclick="openNewsletterModal()" class="text-xs font-mono text-mithila-indigo underline cursor-pointer">
+          Subscribe Dispatch
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-  <div id="mobile-menu" class="fixed inset-0 bg-void/95 backdrop-blur-lg z-50 hidden flex-col p-6 font-sans text-sm overflow-y-auto">
-    <div class="flex justify-between items-center pb-4 border-b border-borderwire shrink-0">
-      <img src="public/assets/logo/sidebar_logo.svg" alt="Mithila Games" width="123" height="41" class="h-6 w-auto">
-      <button id="mobile-menu-close" class="p-2 text-slate-400 hover:text-white text-xl min-w-[40px] min-h-[40px] flex items-center justify-center" aria-label="Close menu">✕</button>
-    </div>
-    <div class="flex flex-col gap-2 py-6 font-syne uppercase">
-      <a href="/" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Home</a>
-      <a href="games.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Games</a>
-      <a href="store.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Shop</a>
-      <a href="news.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">News</a>
-      <a href="about.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">About</a>
-      <a href="careers.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Careers</a>
-      <a href="privacy.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Privacy</a>
-      <a href="terms.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Terms of Service</a>
-      <a href="connect.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Contact</a>
-      <button onclick="if(window.closeMobileMenu) window.closeMobileMenu(); else document.getElementById('mobile-menu').classList.add('hidden'); openNewsletterModal();" class="game-btn game-btn-lime p-3 rounded-xl text-void font-extrabold text-center mt-2 shadow-md">
-        SUBSCRIBE TO DISPATCHES
-      </button>
+  <!-- MITHILA KACHNI FRIEZE -->
+  <div class="w-full overflow-hidden border-b border-mithila-indigo bg-ivory-warm" aria-hidden="true">
+    <div id="frieze-careers" class="flex will-change-transform" style="width: calc(100% + 160px);">
+      <svg class="w-full h-9 block" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="kachniCareers" width="80" height="36" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="4" x2="80" y2="4" stroke="#0E182B" stroke-width="1.2" />
+            <line x1="0" y1="32" x2="80" y2="32" stroke="#0E182B" stroke-width="1.2" />
+            <path d="M0 24 Q20 10 40 24 Q60 10 80 24" fill="none" stroke="#5A7A56" stroke-width="1.8" />
+            <circle cx="40" cy="9" r="2.2" fill="#FDBE11" stroke="#0E182B" stroke-width="1" />
+            <circle cx="20" cy="26" r="2" fill="#E8196A" />
+            <circle cx="60" cy="26" r="2" fill="#E8196A" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="36" fill="url(#kachniCareers)" />
+      </svg>
     </div>
   </div>
 
-  <!-- MAIN CONTENT -->
-  <main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10 w-full">
+  <!-- MAIN CAREERS CONTENT -->
+  <main class="max-w-[1200px] mx-auto px-5 sm:px-8 py-12 sm:py-20">
     
-    <!-- Section Header -->
-    <div class="mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-borderwire/80 pb-4">
+    <!-- Title -->
+    <section class="max-w-3xl space-y-4 pb-12 border-b border-mithila-indigo/15">
+      <div class="inline-flex items-center gap-2 font-mono text-xs text-mithila-slate uppercase tracking-wider">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 18 18">
+          <polygon points="9,1 16,9 9,17 2,9" fill="#FDBE11" stroke="#0E182B" stroke-width="1.2" />
+          <circle cx="9" cy="9" r="2.5" fill="#E8196A" />
+        </svg>
+        <span>STUDIO TALENT &amp; COLLABORATION</span>
+      </div>
+      <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-mithila-indigo tracking-tight leading-[1.08]">
+        Build tactile worlds with us.
+      </h1>
+      <p class="text-lg sm:text-xl text-mithila-slate leading-relaxed">
+        We are an independent game collective committed to artistic distinction, high-performance engines, and sustainable developer ownership.
+      </p>
+    </section>
+
+    <!-- Studio Perks & Culture -->
+    <section class="py-12 border-b border-mithila-indigo/15 space-y-8">
       <div>
-        <div class="flex flex-wrap items-center gap-2 mb-2">
-          <span class="game-sticker sticker-lime">CREW RECRUITMENT</span>
-          <span class="text-xs font-mono text-slate-400 font-bold uppercase tracking-wider">OPEN POSITIONS</span>
+        <span class="font-mono text-xs text-mithila-magenta uppercase font-semibold">01 // CULTURE</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-mithila-indigo mt-1">
+          Why Build at Mithila Games
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <div class="mithila-double-border bg-ivory p-6 space-y-2.5">
+          <h3 class="font-display font-bold text-lg text-mithila-indigo">Creative Ownership</h3>
+          <p class="text-xs sm:text-sm text-mithila-slate leading-relaxed">
+            Every team member contributes directly to core gameplay design, mechanics tuning, and art direction without publisher gatekeeping.
+          </p>
         </div>
-        <h1 class="font-syne font-black italic text-2xl sm:text-4xl text-white uppercase tracking-tight flex flex-wrap items-center gap-x-3 gap-y-1">
-          <span class="shrink-0 whitespace-nowrap">JOIN</span>
-          <span class="brush-splash brush-splash-lime text-black font-black px-2.5 py-0.5 rounded shrink-0 whitespace-nowrap">MITHILA GAMES</span>
-        </h1>
-      </div>
-      <div class="flex items-center gap-2 text-xs font-mono text-slate-400">
-        <span class="game-sticker sticker-purple text-[10px]">CAREERS</span>
-        <span>REMOTE-FIRST INDIE STUDIO</span>
-      </div>
-    </div>
 
-    <!-- Studio Ethos Cards (3D Tilt & Diegetic Game Badges) -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-      <div class="game-tilt-card group">
-        <div class="game-tilt-inner rounded-2xl bg-surface border-2 border-borderwire hover:border-lime p-6 space-y-2.5 shadow-xl hover:shadow-[0_0_25px_rgba(187,244,81,0.25)] tape-top h-full transition-all duration-300 relative">
-          <!-- Tactical HUD Corners -->
-          <div class="hud-corner hud-corner-tl"></div>
-          <div class="hud-corner hud-corner-tr"></div>
-          <div class="hud-corner hud-corner-bl"></div>
-          <div class="hud-corner hud-corner-br"></div>
+        <div class="mithila-double-border bg-ivory p-6 space-y-2.5">
+          <h3 class="font-display font-bold text-lg text-mithila-indigo">Lightweight Stacks</h3>
+          <p class="text-xs sm:text-sm text-mithila-slate leading-relaxed">
+            We work with Godot 4, Blender, and clean shader code — zero bloated engines, fast compilation, and friction-free iteration.
+          </p>
+        </div>
 
-          <span class="game-sticker sticker-lime text-[10px]">PHILOSOPHY 01</span>
-          <h2 class="font-syne font-black italic text-lg text-white uppercase">Sustainable Cycles</h2>
-          <p class="text-slate-200 text-xs sm:text-sm leading-relaxed">We schedule sane release targets. No crunch, no death marches. Sustainable, craft-driven game development.</p>
+        <div class="mithila-double-border bg-ivory p-6 space-y-2.5">
+          <h3 class="font-display font-bold text-lg text-mithila-indigo">Revenue Participation</h3>
+          <p class="text-xs sm:text-sm text-mithila-slate leading-relaxed">
+            We offer transparent royalty shares and project-based bonuses on our commercial game releases and creator tool licenses.
+          </p>
         </div>
       </div>
+    </section>
 
-      <div class="game-tilt-card group">
-        <div class="game-tilt-inner rounded-2xl bg-surface border-2 border-borderwire hover:border-ochre p-6 space-y-2.5 shadow-xl hover:shadow-[0_0_25px_rgba(229,169,60,0.25)] tape-top h-full transition-all duration-300 relative">
-          <!-- Tactical HUD Corners -->
-          <div class="hud-corner hud-corner-tl"></div>
-          <div class="hud-corner hud-corner-tr"></div>
-          <div class="hud-corner hud-corner-bl"></div>
-          <div class="hud-corner hud-corner-br"></div>
-
-          <span class="game-sticker sticker-ochre text-[10px]">PHILOSOPHY 02</span>
-          <h2 class="font-syne font-black italic text-lg text-white uppercase">Remote-First Team</h2>
-          <p class="text-slate-200 text-xs sm:text-sm leading-relaxed">Work flexibly anywhere in India, or collaborate in-person with our studio creators across Bihar and NCR.</p>
-        </div>
+    <!-- Open Roles -->
+    <section class="py-12 border-b border-mithila-indigo/15 space-y-8">
+      <div>
+        <span class="font-mono text-xs text-mithila-magenta uppercase font-semibold">02 // OPPORTUNITIES</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-mithila-indigo mt-1">
+          Open Positions &amp; Fellowships
+        </h2>
       </div>
 
-      <div class="game-tilt-card group">
-        <div class="game-tilt-inner rounded-2xl bg-surface border-2 border-borderwire hover:border-purple p-6 space-y-2.5 shadow-xl hover:shadow-[0_0_25px_rgba(180,100,255,0.25)] tape-top h-full transition-all duration-300 relative">
-          <!-- Tactical HUD Corners -->
-          <div class="hud-corner hud-corner-tl"></div>
-          <div class="hud-corner hud-corner-tr"></div>
-          <div class="hud-corner hud-corner-bl"></div>
-          <div class="hud-corner hud-corner-br"></div>
-
-          <span class="game-sticker sticker-purple text-[10px]">PHILOSOPHY 03</span>
-          <h2 class="font-syne font-black italic text-lg text-white uppercase">Libre Tooling &amp; Gear</h2>
-          <p class="text-slate-200 text-xs sm:text-sm leading-relaxed">We build with Godot, Blender, and Linux native environments, providing dedicated hardware for development and testing.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- OPEN POSITIONS CARDS -->
-    <div class="space-y-8">
-      
-      <!-- ROLE 01: Gameplay Programmer -->
-      <div class="rounded-2xl bg-surface border border-borderwire p-6 sm:p-8 hover:border-ochre/40 transition-all shadow-sm studio-card">
-        <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
-          
-          <div class="space-y-4 max-w-3xl">
-            <div class="flex flex-wrap items-center gap-3">
-              <span class="px-3 py-1 bg-panel border border-borderwire rounded-full text-ochre text-xs font-medium">
-                Full-Time • Remote (India)
-              </span>
-              <span class="text-xs text-slate-muted font-mono">REQ: MG-ENG-2026-01</span>
+      <div class="space-y-5">
+        
+        <!-- Role 1 -->
+        <div class="p-6 bg-ivory-warm border border-mithila-indigo/25 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2 font-mono text-xs text-mithila-magenta font-semibold">
+              <span>REMOTE / GLOBAL</span>
+              <span>·</span>
+              <span>CONTRACT / PROJECT</span>
             </div>
-
-            <h2 class="font-syne font-bold text-2xl sm:text-3xl text-white">
-              Gameplay Programmer (Godot / C# / C++)
-            </h2>
-
-            <p class="font-sans text-sm text-slate-muted leading-relaxed">
-              You will engineer responsive player physics, interactive puzzles, and procedural combat mechanics. You will work directly with Godot 4.3 Forward+ and custom GDExtension systems.
+            <h3 class="font-display font-bold text-xl text-mithila-indigo">Gameplay Programmer (Godot 4)</h3>
+            <p class="text-xs sm:text-sm text-mithila-slate max-w-2xl leading-relaxed">
+              Architect tight character physics, state machines, input buffering, and multi-target compilation for our upcoming 3D platformers and mobile releases.
             </p>
-
-            <div class="space-y-2 pt-2">
-              <span class="text-xs text-white uppercase tracking-wider block font-semibold">Core Technical Areas:</span>
-              <ul class="space-y-1.5 text-xs text-slate-300">
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Deep experience writing deterministic 3D character controllers and state machines.</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Proficiency in C++ (GDExtension) or modern high-performance C# without garbage collector allocations in the loop.</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Profiling on Steam Deck / low-spec hardware using RenderDoc.</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Passion for mechanics-first game design and indie experimentation.</span>
-                </li>
-              </ul>
-            </div>
-
-            <!-- Tags -->
-            <div class="flex flex-wrap gap-2 pt-2 text-xs">
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">Godot 4.3</span>
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">C++ GDExtension</span>
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">Deterministic Physics</span>
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">Steam Deck</span>
-            </div>
           </div>
-
-          <!-- Direct Apply Action -->
-          <div class="lg:w-64 flex-shrink-0 p-6 rounded-xl bg-panel border border-borderwire flex flex-col justify-between space-y-4">
-            <div class="text-xs space-y-1.5 text-slate-muted">
-              <div><span class="text-white font-medium">Compensation:</span> Competitive Base + Studio Revshare</div>
-              <div><span class="text-ochre font-medium">Work Model:</span> Remote First</div>
-            </div>
-            <a 
-              href="mailto:contactmithilagames@gmail.com?subject=%5BAPPLICATION%5D%20Gameplay%20Programmer%20-%20%3CYour%20Name%3E&body=Name%3A%0APortfolio%20%2F%20GitHub%3A%0AExperience%20Summary%3A%0AWhy%20Mithila%20Games%3A" 
-              class="game-btn game-btn-ochre w-full py-3 rounded-xl text-void text-xs uppercase tracking-wider font-extrabold text-center transition-all shadow-md block flex items-center justify-center gap-1.5"
-            >
-              <span>APPLY FOR ROLE ↗</span>
-            </a>
-          </div>
-
+          <a href="connect.html?role=programmer" class="btn-editorial px-5 py-2.5 bg-mithila-indigo text-ivory font-mono text-xs font-semibold uppercase whitespace-nowrap shadow-sm">
+            Apply Now &rarr;
+          </a>
         </div>
-      </div>
 
-      <!-- ROLE 02: Technical 3D Artist -->
-      <div class="rounded-2xl bg-surface border border-borderwire p-6 sm:p-8 hover:border-ochre/40 transition-all shadow-sm studio-card">
-        <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
-          
-          <div class="space-y-4 max-w-3xl">
-            <div class="flex flex-wrap items-center gap-3">
-              <span class="px-3 py-1 bg-panel border border-borderwire rounded-full text-ochre text-xs font-medium">
-                Full-Time • Hybrid or Remote
-              </span>
-              <span class="text-xs text-slate-muted font-mono">REQ: MG-ART-2026-02</span>
+        <!-- Role 2 -->
+        <div class="p-6 bg-ivory-warm border border-mithila-indigo/25 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2 font-mono text-xs text-mithila-gold font-semibold">
+              <span>REMOTE</span>
+              <span>·</span>
+              <span>CONTRACT / TOOL DEVELOPMENT</span>
             </div>
-
-            <h2 class="font-syne font-bold text-2xl sm:text-3xl text-white">
-              Technical 3D Artist (Blender / Stylized Shaders)
-            </h2>
-
-            <p class="font-sans text-sm text-slate-muted leading-relaxed">
-              Translate intricate stylized geometry, textured relief sculptures, and atmospheric environments into performant real-time 3D assets, custom shaders, and automated Blender geometry node workflows.
+            <h3 class="font-display font-bold text-xl text-mithila-indigo">3D Technical Artist (Blender &amp; Python)</h3>
+            <p class="text-xs sm:text-sm text-mithila-slate max-w-2xl leading-relaxed">
+              Develop procedural geometry nodes, stylized shader graphs, and contribute to our suite of open-source Blender creator addons.
             </p>
-
-            <div class="space-y-2 pt-2">
-              <span class="text-xs text-white uppercase tracking-wider block font-semibold">Core Technical Areas:</span>
-              <ul class="space-y-1.5 text-xs text-slate-300">
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Mastery of Blender 4+ (geometry nodes, rigging, Python bpy automation).</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Strong command of GLSL / Godot Visual Shaders.</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Appreciation for stylized silhouettes, expressive art styles, and low-drawcall modeling.</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Experience optimizing vertex counts and UV Atlasing for handheld and mobile GPUs.</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="flex flex-wrap gap-2 pt-2 text-xs">
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">Blender Python</span>
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">GLSL Shaders</span>
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">Stylized 3D</span>
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">Optimization</span>
-            </div>
           </div>
-
-          <div class="lg:w-64 flex-shrink-0 p-6 rounded-xl bg-panel border border-borderwire flex flex-col justify-between space-y-4">
-            <div class="text-xs space-y-1.5 text-slate-muted">
-              <div><span class="text-white font-medium">Compensation:</span> Competitive Base + Studio Revshare</div>
-              <div><span class="text-ochre font-medium">Portfolio:</span> Artstation / GitHub</div>
-            </div>
-            <a 
-              href="mailto:contactmithilagames@gmail.com?subject=%5BAPPLICATION%5D%20Technical%203D%20Artist%20-%20%3CYour%20Name%3E&body=Name%3A%0APortfolio%20Link%3A%0AExperience%20Summary%3A%0AWhy%20Mithila%20Games%3A" 
-              class="game-btn game-btn-ochre w-full py-3 rounded-xl text-void text-xs uppercase tracking-wider font-extrabold text-center transition-all shadow-md block flex items-center justify-center gap-1.5"
-            >
-              <span>APPLY FOR ROLE ↗</span>
-            </a>
-          </div>
-
+          <a href="connect.html?role=tech-artist" class="btn-editorial px-5 py-2.5 bg-mithila-indigo text-ivory font-mono text-xs font-semibold uppercase whitespace-nowrap shadow-sm">
+            Apply Now &rarr;
+          </a>
         </div>
-      </div>
 
-      <!-- ROLE 03: Audio Systems Designer -->
-      <div class="rounded-2xl bg-surface border border-borderwire p-6 sm:p-8 hover:border-ochre/40 transition-all shadow-sm studio-card">
-        <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
-          
-          <div class="space-y-4 max-w-3xl">
-            <div class="flex flex-wrap items-center gap-3">
-              <span class="px-3 py-1 bg-panel border border-borderwire rounded-full text-ochre text-xs font-medium">
-                Contract / Project • Remote
-              </span>
-              <span class="text-xs text-slate-muted font-mono">REQ: MG-SND-2026-03</span>
+        <!-- Role 3 -->
+        <div class="p-6 bg-ivory-warm border border-mithila-indigo/25 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2 font-mono text-xs text-mithila-sage font-semibold">
+              <span>OPEN SPECULATIVE</span>
+              <span>·</span>
+              <span>TALENT POOL</span>
             </div>
-
-            <h2 class="font-syne font-bold text-2xl sm:text-3xl text-white">
-              Audio Systems Designer &amp; Composer
-            </h2>
-
-            <p class="font-sans text-sm text-slate-muted leading-relaxed">
-              Design procedural, reactive musical scores and atmospheric soundscapes blending traditional acoustic microtones with modular textures.
+            <h3 class="font-display font-bold text-xl text-mithila-indigo">General Collaboration / Sound / Level Design</h3>
+            <p class="text-xs sm:text-sm text-mithila-slate max-w-2xl leading-relaxed">
+              If your craft aligns with stylized 3D aesthetics, mechanical clarity, or cultural folklore games, we welcome your portfolio and demo reels.
             </p>
-
-            <div class="space-y-2 pt-2">
-              <span class="text-xs text-white uppercase tracking-wider block font-semibold">Core Technical Areas:</span>
-              <ul class="space-y-1.5 text-xs text-slate-300">
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Proficiency implementing interactive audio events in Godot 4 / FMOD Core.</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Knowledge of acoustic instruments, tonal scales, and ambient textures.</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-ochre">▹</span>
-                  <span>Field recording and binaural ambient sound design for natural environments.</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="flex flex-wrap gap-2 pt-2 text-xs">
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">Interactive Audio</span>
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">Acoustic Recording</span>
-              <span class="px-2.5 py-1 rounded-lg bg-panel border border-borderwire text-slate-300 font-mono">Sound Design</span>
-            </div>
           </div>
-
-          <div class="lg:w-64 flex-shrink-0 p-6 rounded-xl bg-panel border border-borderwire flex flex-col justify-between space-y-4">
-            <div class="text-xs space-y-1.5 text-slate-muted">
-              <div><span class="text-white font-medium">Compensation:</span> Project Fee / Retainer</div>
-              <div><span class="text-ochre font-medium">Reel:</span> Audio Demo Link</div>
-            </div>
-            <a 
-              href="mailto:contactmithilagames@gmail.com?subject=%5BAPPLICATION%5D%20Audio%20Systems%20Designer%20-%20%3CYour%20Name%3E&body=Name%3A%0AAudio%20Demo%20Link%3A%0ABackground%3A%0AWhy%20Mithila%20Games%3A" 
-              class="game-btn game-btn-ochre w-full py-3 rounded-xl text-void text-xs uppercase tracking-wider font-extrabold text-center transition-all shadow-md block flex items-center justify-center gap-1.5"
-            >
-              <span>APPLY FOR ROLE ↗</span>
-            </a>
-          </div>
-
+          <a href="connect.html?role=speculative" class="btn-editorial px-5 py-2.5 bg-mithila-indigo text-ivory font-mono text-xs font-semibold uppercase whitespace-nowrap shadow-sm">
+            Send Portfolio &rarr;
+          </a>
         </div>
-      </div>
 
-    </div>
+      </div>
+    </section>
 
   </main>
 
-  <!-- EMAIL SUBSCRIPTION MODAL -->
-  <div id="newsletter-modal" class="fixed inset-0 bg-void/85 backdrop-blur-md z-50 hidden items-center justify-center p-4 game-modal-backdrop" onclick="closeNewsletterModal()">
-    <div class="bg-surface border-2 border-borderwire hover:border-ochre/40 rounded-2xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl space-y-4 game-modal-dialog" onclick="event.stopPropagation()">
-      
-      <!-- Tactical HUD Corners -->
-      <div class="hud-corner hud-corner-tl"></div>
-      <div class="hud-corner hud-corner-tr"></div>
-      <div class="hud-corner hud-corner-bl"></div>
-      <div class="hud-corner hud-corner-br"></div>
-
-
-      <div class="flex justify-between items-start pb-3 border-b border-borderwire">
-        <div>
-          <span class="text-xs font-semibold text-ochre uppercase tracking-wider">Mithila Games</span>
-          <h2 class="font-syne font-black italic text-xl sm:text-2xl text-white uppercase mt-0.5">Subscribe to Updates</h2>
-        </div>
-        <button type="button" onclick="closeNewsletterModal()" onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');" class="w-8 h-8 rounded-lg bg-panel border border-borderwire hover:border-ochre flex items-center justify-center text-slate-400 hover:text-white transition-all cursor-pointer font-bold" aria-label="Close modal">✕</button>
-      </div>
-
-      <p class="font-sans text-xs text-slate-300 leading-relaxed">
-        Stay connected with our studio. Receive updates on new interactive experiences, game releases, devlogs, and creative tools.
-      </p>
-
-      <form id="google-newsletter-form" onsubmit="submitGoogleNewsletter(event)" class="space-y-4 pt-1">
-        <div>
-          <label for="subscriber-email" class="text-slate-300 block text-xs font-medium mb-1.5">Email Address</label>
-          <input 
-            type="email" 
-            id="subscriber-email" 
-            required 
-            placeholder="name@domain.com" 
-            class="w-full bg-void border border-borderwire rounded-lg px-3.5 py-2.5 text-white placeholder:text-slate-500 focus:outline-none focus:border-ochre transition-colors text-sm"
-          >
+  <!-- EDITORIAL FOOTER -->
+  <footer class="border-t border-mithila-indigo/15 bg-ivory py-12 px-5 sm:px-8">
+    <div class="max-w-[1200px] mx-auto space-y-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6 pb-8 border-b border-mithila-indigo/15">
+        <div class="flex items-center gap-3">
+          <div id="footer-emblem-mount" class="w-9 h-9 flex-shrink-0"></div>
+          <div>
+            <span class="font-display font-bold text-lg text-mithila-indigo">Mithila Games</span>
+            <p class="text-xs text-mithila-slate">Independent Game Studio</p>
+          </div>
         </div>
 
-        <button 
-          type="submit" 
-          id="subscriber-submit-btn" 
-          class="game-btn game-btn-ochre w-full py-3 text-void font-extrabold rounded-xl tracking-wider uppercase transition-all shadow-md flex items-center justify-center gap-2 text-xs"
-        >
-          <span>TRANSMIT SUBSCRIPTION →</span>
-        </button>
-
-        <div id="subscriber-status" class="hidden p-3 rounded-lg bg-void border border-ochre/40 text-ochre text-xs"></div>
-      </form>
-    </div>
-  </div>
-
-  <!-- CLEAN MODERN FOOTER -->
-  <footer class="border-t border-borderwire bg-surface text-slate-muted text-xs py-8 mt-16">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
-      
-      <!-- Top Row: Brand, Copyright & Social Networks -->
-      <div class="flex flex-col md:flex-row justify-between items-center gap-4 pb-6 border-b border-borderwire/60">
-        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3">
-          <a href="/" class="flex items-center gap-2">
-            <img src="public/assets/logo/logo_wide.svg" alt="Mithila Games" width="164" height="30" class="h-6 w-auto opacity-90 hover:opacity-100 transition-opacity">
-          </a>
-          <span class="text-borderwire hidden sm:inline">|</span>
-          <span class="text-xs text-slate-muted">&copy; 2026 Mithila Games. All rights reserved.</span>
-        </div>
-
-        <!-- Social Networks Link Panel -->
-        <div class="flex items-center gap-2">
-          <a href="https://x.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="X / Twitter" title="X / Twitter [@mithilagames]">
+        <div class="flex items-center gap-3">
+          <a href="https://x.com/mithilagames" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors" aria-label="X / Twitter">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
           </a>
-          <a href="https://youtube.com/@mithilagames" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="YouTube" title="YouTube [@mithilagames]">
+          <a href="https://youtube.com/@mithilagames" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors" aria-label="YouTube">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11C4.483 20.455 12 20.455 12 20.455s7.517 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
           </a>
-          <a href="https://instagram.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="Instagram" title="Instagram [@mithilagames]">
+          <a href="https://instagram.com/mithilagames" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors" aria-label="Instagram">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
           </a>
-          <a href="https://facebook.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="Facebook" title="Facebook [@mithilagames]">
-            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          <a href="https://mithilagames.itch.io" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors text-xs font-mono font-bold" aria-label="itch.io">
+            ITCH
           </a>
         </div>
       </div>
 
-      <!-- Bottom Row: Navigation Links & Update Letter Trigger -->
-      <div class="flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
-        <div class="flex flex-wrap justify-center sm:justify-start gap-x-6 gap-y-2 text-slate-muted font-medium">
-          <a href="/" class="hover:text-white transition-colors">Home</a>
-          <a href="games.html" class="hover:text-white transition-colors">Games</a>
-          <a href="store.html" class="hover:text-white transition-colors">Shop</a>
-          <a href="news.html" class="hover:text-white transition-colors">News</a>
-          <a href="about.html" class="hover:text-white transition-colors">About Us</a>
-          <a href="careers.html" class="hover:text-white transition-colors">Careers</a>
-          <a href="privacy.html" class="hover:text-white transition-colors">Privacy</a>
-          <a href="terms.html" class="hover:text-white transition-colors">Terms</a>
-          <a href="connect.html" class="hover:text-white transition-colors">Contact</a>
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-mono text-mithila-slate">
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="/" class="hover:text-mithila-indigo">Home</a>
+          <a href="games.html" class="hover:text-mithila-indigo">Games</a>
+          <a href="store.html" class="hover:text-mithila-indigo">Bazar / Shop</a>
+          <a href="about.html" class="hover:text-mithila-indigo">About Us</a>
+          <a href="news.html" class="hover:text-mithila-indigo">News</a>
+          <a href="careers.html" class="hover:text-mithila-indigo">Careers</a>
+          <a href="privacy.html" class="hover:text-mithila-indigo">Privacy</a>
+          <a href="terms.html" class="hover:text-mithila-indigo">Terms</a>
+          <a href="connect.html" class="hover:text-mithila-indigo">Contact</a>
         </div>
-        <div class="text-slate-muted/80 flex items-center gap-2">
-          <span>Building Interactive Experiences</span>
-          <span>•</span>
-          <button type="button" onclick="openNewsletterModal()" class="text-ochre hover:underline font-semibold">Subscribe Newsletter</button>
+        <div>
+          &copy; 2026 Mithila Games.
         </div>
       </div>
-
     </div>
   </footer>
 
-  <script src="public/js/core.js"></script>
+  <!-- DISPATCH MODAL -->
+  <div id="newsletter-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-mithila-indigo/65 backdrop-blur-xs" role="dialog" aria-modal="true">
+    <div class="relative w-full max-w-md bg-ivory mithila-double-border p-6 sm:p-8" onclick="event.stopPropagation()">
+      <div class="relative z-10 space-y-4">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span class="font-mono text-xs text-mithila-magenta">STUDIO DISPATCH</span>
+            <h3 class="font-display font-bold text-2xl text-mithila-indigo mt-1">Join the Studio Wire</h3>
+          </div>
+          <button type="button" onclick="closeNewsletterModal()" class="p-1.5 text-mithila-indigo border border-mithila-indigo/25">✕</button>
+        </div>
+        <p class="text-sm text-mithila-slate leading-relaxed">Receive occasional developer notes on new game builds, shaders, and creator tools.</p>
+        <form onsubmit="event.preventDefault(); document.getElementById('nl-status').classList.remove('hidden');" class="space-y-3">
+          <input type="email" required placeholder="you@studio.com" class="w-full px-3.5 py-2.5 bg-ivory-warm border border-mithila-indigo/30 text-sm text-mithila-indigo focus:outline-none" />
+          <button type="submit" class="btn-editorial w-full py-2.5 bg-mithila-indigo text-ivory text-xs font-medium uppercase tracking-wider">Subscribe Dispatch</button>
+        </form>
+        <p id="nl-status" class="hidden text-xs text-mithila-sage font-medium">Thank you! Subscribed.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function createMithilaGamesLogoSVG() {
+      let petalsMarkup = '';
+      for (let i = 0; i < 32; i++) {
+        const angle = (i * 360) / 32;
+        petalsMarkup += `<g transform="rotate(${angle} 160 155)"><path d="M 150.5 41 C 151.5 29, 156 21, 160 16 C 164 21, 168.5 29, 169.5 41 Z" fill="#E8196A" stroke="#0E182B" stroke-width="2.1" /></g>`;
+      }
+      return `
+        <svg viewBox="0 0 320 310" class="w-full h-auto block" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="160" cy="155" r="144" fill="#5A7A56" stroke="#0E182B" stroke-width="3.4" />
+          <g>${petalsMarkup}</g>
+          <circle cx="160" cy="155" r="115" fill="#0E182B" stroke="#0E182B" stroke-width="2.5" />
+          <g>
+            <path d="M 80 128 C 62 135, 47 146, 40 155 C 38.5 157, 38.5 159.5, 40 161.5 C 46 171, 56 181, 67 188 C 82 171, 86 148, 80 128 Z" fill="#FDBE11" />
+            <circle cx="62" cy="150" r="7.2" fill="#0E182B" />
+            <path d="M 86 125 C 104 119, 121 120, 141 130 C 166 143, 195 147, 213 132 C 227 120, 225 98, 208 92 C 194 87, 182 93, 176 101 C 178 84, 194 73, 212 76 C 218 77, 222 79, 225 81 C 224 57, 239 45, 259 46 C 245 58, 239 77, 239 102 C 239 158, 206 202, 156 214 C 122 222, 91 212, 72 193 C 89 175, 93 149, 86 125 Z" fill="#FDBE11" />
+          </g>
+        </svg>
+      `;
+    }
+
+    document.getElementById('nav-emblem-mount').innerHTML = createMithilaGamesLogoSVG();
+    document.getElementById('footer-emblem-mount').innerHTML = createMithilaGamesLogoSVG();
+
+    const mobileBtn = document.getElementById('mobile-menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-menu-drawer');
+    if (mobileBtn && mobileDrawer) {
+      mobileBtn.addEventListener('click', () => { mobileDrawer.classList.toggle('hidden'); });
+    }
+
+    function openNewsletterModal() {
+      const m = document.getElementById('newsletter-modal');
+      if (m) { m.classList.remove('hidden'); m.classList.add('flex'); }
+    }
+    function closeNewsletterModal() {
+      const m = document.getElementById('newsletter-modal');
+      if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
+    }
+    window.openNewsletterModal = openNewsletterModal;
+    window.closeNewsletterModal = closeNewsletterModal;
+  </script>
 </body>
 </html>

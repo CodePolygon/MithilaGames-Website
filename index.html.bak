@@ -1,0 +1,1702 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-void text-slate-100 selection:bg-ochre selection:text-void scroll-smooth">
+<head>
+  <!-- Fonts: Preconnect & Non-Render-Blocking Stylesheet Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
+  </noscript>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Tag Manager / Analytics (Deferred for Core Web Vitals) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    (function() {
+      var gtmLoaded = false;
+      function loadGTM() {
+        if (gtmLoaded) return;
+        gtmLoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-TH89W6CP';
+        document.head.appendChild(s);
+      }
+      ['scroll', 'mousemove', 'touchstart', 'click', 'keydown'].forEach(function(evt) {
+        window.addEventListener(evt, loadGTM, { once: true, passive: true });
+      });
+      if (document.readyState === 'complete') {
+        setTimeout(loadGTM, 3500);
+      } else {
+        window.addEventListener('load', function() { setTimeout(loadGTM, 3500); });
+      }
+    })();
+  </script>
+  <title>Mithila Games | Building Interactive Experiences, Games &amp; 3D Tools</title>
+  <meta name="description" content="Mithila Games is an independent studio crafting mechanics-first video games, Blender addons, and 3D tools. Creators of T R L, Wings of Paper, and Haircards.">
+  <meta name="keywords" content="Mithila Games, indie game studio, T R L, Wings of Paper, aam chor, DepthDrive, Bullet Balast, WhaDark, Haircards, VertShade, Low Poly Environment Pack, 3D parkour games, Godot games, Blender addons, game development">
+  <meta name="author" content="Mithila Games">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://mithilagames.com/">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="icon" href="public/assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="public/assets/logo/apple-touch-icon.png">
+  <meta name="theme-color" content="#090E17">
+
+  <!-- Preload Critical LCP Hero Image & Preconnect CDN -->
+  <link rel="preload" as="image" href="content/off_goal/cover.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+
+  <!-- Open Graph / Facebook / Discord -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mithilagames.com/">
+  <meta property="og:title" content="Mithila Games | Interactive Experiences, Games &amp; 3D Tools">
+  <meta property="og:description" content="Independent studio building immersive interactive experiences, mechanics-first video games, and real-time development tools. Explore all 10 games, addons, and 3D kits.">
+  <meta property="og:image" content="https://mithilagames.com/content/t-r-l/cover.webp">
+  <meta property="og:site_name" content="Mithila Games">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@mithilagames">
+  <meta name="twitter:creator" content="@mithilagames">
+  <meta name="twitter:title" content="Mithila Games | Interactive Experiences, Games &amp; 3D Tools">
+  <meta name="twitter:description" content="Independent studio building immersive interactive experiences, mechanics-first video games, and real-time development tools. Explore all 10 games, addons, and 3D kits.">
+  <meta name="twitter:image" content="https://mithilagames.com/content/t-r-l/cover.webp">
+
+  <!-- Schema.org JSON-LD Structured Data for Google Rich Results & Knowledge Graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://mithilagames.com/#organization",
+        "name": "Mithila Games",
+        "url": "https://mithilagames.com",
+        "logo": "https://mithilagames.com/public/assets/logo/logo.svg",
+        "description": "Independent studio building immersive interactive experiences, mechanics-first video games, and real-time development tools.",
+        "founder": {
+          "@type": "Person",
+          "name": "Divyanshu Priyadarshi",
+          "url": "https://mithilagames.com/Div.html"
+        },
+        "sameAs": [
+          "https://x.com/mithilagames",
+          "https://youtube.com/@mithilagames",
+          "https://instagram.com/mithilagames",
+          "https://facebook.com/mithilagames",
+          "https://mithilagames.itch.io"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://mithilagames.com/#website",
+        "url": "https://mithilagames.com",
+        "name": "Mithila Games",
+        "publisher": {
+          "@id": "https://mithilagames.com/#organization"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "name": "T R L",
+        "description": "Just a non-ordinary 3D parkour game. Fast momentum physics, precision wall-running, and acrobatic obstacle courses playable in browser.",
+        "genre": ["3D Platformer", "Parkour", "Arcade"],
+        "gamePlatform": ["Web Browser (HTML5)", "PC"],
+        "operatingSystem": "Web, Windows, Linux",
+        "applicationCategory": "Game",
+        "image": "https://mithilagames.com/content/t-r-l/cover.webp",
+        "author": {
+          "@id": "https://mithilagames.com/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://mithilagames.itch.io/t-r-l"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Wings of Paper",
+        "description": "A relaxing yet challenging endless flying game where you control an origami plane soaring through an open low-poly 3D world.",
+        "genre": ["Arcade", "Flight Simulation", "Low-Poly 3D"],
+        "gamePlatform": ["Android", "PC"],
+        "operatingSystem": "Android 10+, Windows, Linux",
+        "applicationCategory": "Game",
+        "image": "https://mithilagames.com/content/wings_of_paper/cover_art.webp",
+        "author": {
+          "@id": "https://mithilagames.com/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://play.google.com/store/apps/details?id=com.mithilagames.wingsofpaper"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            void: '#090e17',
+            surface: '#101624',
+            panel: '#161e30',
+            borderwire: 'rgba(253, 190, 17, 0.18)',
+            ochre: '#FDBE11',
+            gold: '#FDBE11',
+            lotus: '#E8196A',
+            magenta: '#E8196A',
+            sage: '#5A7A56',
+            terracotta: '#D45B38',
+            lime: '#FDBE11',
+            ivory: '#FAF6EE',
+            'slate-muted': '#8E9AB0',
+            mithila: {
+              indigo: '#0E182B',
+              gold: '#FDBE11',
+              magenta: '#E8196A',
+              sage: '#5A7A56',
+              slate: '#3E4859',
+              ivory: '#FAF6EE'
+            }
+          },
+          fontFamily: {
+            syne: ['Syne', 'sans-serif'],
+            sans: ['Work Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="public/css/theme.css">
+
+  <style>
+    /* Sleek Composited Keyframe Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.6; }
+      50% { opacity: 1; }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 4s ease-in-out infinite;
+      will-change: transform;
+    }
+    .animate-pulse-glow {
+      animation: pulseGlow 2.5s ease-in-out infinite;
+      will-change: opacity;
+    }
+
+    /* Modern Tactile Studio Card with Authentic Mithila Gold & Magenta Accents */
+    .studio-card {
+      background: rgba(16, 22, 36, 0.92);
+      backdrop-filter: blur(12px);
+      border: 1.5px solid rgba(253, 190, 17, 0.2);
+      border-radius: 4px;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+      will-change: transform;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 3px 3px 0 #0E182B;
+    }
+    .studio-card:hover {
+      transform: translateY(-4px);
+      border-color: #FDBE11;
+      box-shadow: 5px 6px 0 #0E182B, 0 15px 35px -10px rgba(253, 190, 17, 0.22);
+    }
+    .studio-card-lime:hover {
+      border-color: #FDBE11;
+      box-shadow: 5px 6px 0 #0E182B, 0 15px 35px -10px rgba(253, 190, 17, 0.22);
+    }
+    .studio-card-purple:hover {
+      border-color: #E8196A;
+      box-shadow: 5px 6px 0 #0E182B, 0 15px 35px -10px rgba(232, 25, 106, 0.25);
+    }
+    .studio-card-ochre:hover {
+      border-color: #FDBE11;
+      box-shadow: 5px 6px 0 #0E182B, 0 15px 35px -10px rgba(253, 190, 17, 0.25);
+    }
+
+    /* Image Zoom on Card Hover */
+    .studio-card img {
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .studio-card:hover img {
+      transform: scale(1.04);
+    }
+
+    /* Carousel Edge Gradient Mask */
+    .carousel-fade-mask {
+      mask-image: linear-gradient(to right, transparent 0%, black 48px, black calc(100% - 48px), transparent 100%);
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 48px, black calc(100% - 48px), transparent 100%);
+    }
+
+    /* Staggered Scroll-Triggered Fade-In Animations */
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .scroll-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+  </style>
+</head>
+<body class="bg-void min-h-screen flex flex-col antialiased text-slate-200 selection:bg-ochre selection:text-void relative">
+
+  <!-- GAME HUD RESPONSIVE HEADER -->
+  <header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md border-b border-borderwire">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo with Authentic Mithila Emblem & Sharp Wordmark -->
+      <a href="/" class="flex items-center gap-3 shrink-0 group">
+        <img src="public/assets/logo/logo.svg" alt="Mithila Games Emblem" width="36" height="36" class="h-8 sm:h-9 w-auto border border-[#13213c] shadow-sm group-hover:scale-105 transition-transform" loading="eager" decoding="async">
+        <span class="font-syne font-black tracking-wider text-base sm:text-lg text-white group-hover:text-ochre transition-colors">MITHILA GAMES</span>
+      </a>
+
+      <!-- Desktop Game HUD Navigation Menu -->
+      <nav class="hidden md:flex items-center gap-1 font-syne uppercase text-xs tracking-wider shrink-0">
+        <a href="/" data-nav-link class="nav-game-tab active-tab">HOME</a>
+        <a href="games.html" data-nav-link class="nav-game-tab">GAMES</a>
+        <a href="store.html" data-nav-link class="nav-game-tab">SHOP</a>
+        <a href="news.html" data-nav-link class="nav-game-tab">NEWS</a>
+        <a href="about.html" data-nav-link class="nav-game-tab">ABOUT</a>
+        <a href="connect.html" data-nav-link class="nav-game-tab">CONTACT</a>
+      </nav>
+
+      <!-- Right Header HUD Actions (Newsletter & Mobile Menu) -->
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <button 
+          type="button" 
+          onclick="openNewsletterModal()" 
+          class="game-btn game-btn-ochre px-3 sm:px-4 py-1.5 rounded-lg text-xs uppercase font-extrabold shadow-sm"
+        >
+          <span>DISPATCH</span>
+        </button>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button 
+          id="mobile-menu-toggle" 
+          type="button" 
+          class="md:hidden p-2 rounded-lg border border-borderwire bg-panel text-slate-300 hover:text-white transition-colors min-w-[40px] min-h-[40px] flex items-center justify-center" 
+          aria-label="Open navigation menu"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu" class="fixed inset-0 bg-void/95 backdrop-blur-lg z-50 hidden flex-col p-6 font-sans text-sm overflow-y-auto">
+    <div class="flex justify-between items-center pb-4 border-b border-borderwire shrink-0">
+      <a href="/" class="flex items-center gap-2">
+        <img src="public/assets/logo/logo.svg" alt="Mithila Games Logo" width="32" height="32" class="h-8 w-auto border border-[#13213c]">
+        <span class="font-syne font-black italic tracking-wider text-sm text-white">MITHILA GAMES</span>
+      </a>
+      <button id="mobile-menu-close" class="p-2 text-slate-400 hover:text-white text-xl min-w-[40px] min-h-[40px] flex items-center justify-center" aria-label="Close menu">✕</button>
+    </div>
+    <div class="flex flex-col gap-2 py-6 font-syne uppercase">
+      <a href="/" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Home</a>
+      <a href="games.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Games</a>
+      <a href="store.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Shop</a>
+      <a href="news.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">News</a>
+      <a href="about.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">About</a>
+      <a href="careers.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Careers</a>
+      <a href="privacy.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Privacy</a>
+      <a href="terms.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Terms of Service</a>
+      <a href="connect.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Contact</a>
+      <button onclick="if(window.closeMobileMenu) window.closeMobileMenu(); else document.getElementById('mobile-menu').classList.add('hidden'); openNewsletterModal();" class="game-btn game-btn-lime p-3 rounded-xl text-void font-extrabold text-center mt-2 shadow-md">
+        SUBSCRIBE TO DISPATCHES
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="flex-grow w-full">
+
+    <!-- ================================================================= -->
+    <!-- HERO SECTION: MITHILA GAMES & STUDIO TAGLINE                      -->
+    <!-- ================================================================= -->
+    <section class="relative w-full h-[calc(100vh-4rem)] min-h-[520px] max-h-[920px] flex flex-col justify-between overflow-hidden bg-void select-none">
+      
+      <!-- Studio Atmospheric Backdrop (Multi-Image Slideshow Driven by heroData.js) -->
+      <div id="hero-backdrop" class="absolute inset-0 z-0 overflow-hidden bg-void">
+        <img 
+          id="hero-fallback-img"
+          src="content/off_goal/cover.webp" 
+          alt="Mithila Games Studio Productions" 
+          width="1281"
+          height="1080"
+          fetchpriority="high"
+          loading="eager"
+          decoding="async"
+          class="w-full h-full object-cover object-center scale-100"
+        >
+        <!-- Gradients for High Legibility (Z-Index 2 ensures text is always crisp) -->
+        <div class="absolute inset-0 bg-gradient-to-t from-void via-void/55 to-void/30 z-[2]"></div>
+        <div class="absolute inset-0 bg-radial-vignette opacity-70 z-[2]"></div>
+      </div>
+
+      <!-- Center Billboard: Clean, Iconic, Minimal -->
+      <div class="relative z-10 max-w-4xl mx-auto px-4 text-center my-auto space-y-4">
+        
+        <!-- Overline with authentic Mithila diamond motif -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 bg-surface/80 border border-borderwire backdrop-blur-md rounded-[2px] mx-auto shadow-sm">
+          <svg class="w-3.5 h-3.5 flex-shrink-0" viewBox="0 0 18 18" aria-hidden="true">
+            <polygon points="9,1 16,9 9,17 2,9" fill="#FDBE11" stroke="#0E182B" stroke-width="1.3" />
+            <circle cx="9" cy="9" r="2.6" fill="#E8196A" />
+          </svg>
+          <span class="font-mono text-[10px] sm:text-[11px] tracking-widest uppercase text-slate-300 font-medium">
+            DARBHANGA, BIHAR · INDEPENDENT GAME STUDIO
+          </span>
+        </div>
+
+        <h1 class="font-syne font-black italic text-[clamp(1.75rem,6.8vw,7.5rem)] text-white tracking-tight sm:tracking-tighter uppercase leading-tight sm:leading-none drop-shadow-[0_12px_40px_rgba(0,0,0,0.95)] flex flex-wrap justify-center items-center gap-x-3 sm:gap-x-5">
+          <span class="whitespace-nowrap">MITHILA</span>
+          <span class="whitespace-nowrap">GAMES</span>
+        </h1>
+
+        <p class="font-syne font-bold text-xs sm:text-base md:text-lg lg:text-xl text-ochre uppercase tracking-wider sm:tracking-widest max-w-xl mx-auto drop-shadow-md mt-2 sm:mt-4">
+          BUILDING INTERACTIVE EXPERIENCES
+        </p>
+
+      </div>
+
+      <!-- Bottom Jump Indicator & Hero Slide Dots -->
+      <div class="relative z-10 pb-6 text-center space-y-3">
+        <div id="hero-indicators" class="flex items-center justify-center gap-2"></div>
+        <a href="#games" class="inline-flex flex-col items-center gap-1.5 text-xs font-mono uppercase text-slate-400 hover:text-ochre transition-colors group">
+          <span>EXPLORE PRODUCTIONS</span>
+          <span class="text-sm font-bold group-hover:translate-y-1 transition-transform">↓</span>
+        </a>
+      </div>
+
+    </section>
+
+    <!-- Mithila Kachni Geometric Border Frieze Divider -->
+    <div class="w-full overflow-hidden border-y border-borderwire bg-surface/90" aria-hidden="true">
+      <svg class="w-full h-8 sm:h-10 block" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="mithilaFriezeMain" width="80" height="40" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="4" x2="80" y2="4" stroke="#FDBE11" stroke-opacity="0.3" stroke-width="1" />
+            <line x1="0" y1="36" x2="80" y2="36" stroke="#FDBE11" stroke-opacity="0.3" stroke-width="1" />
+            <path d="M0 4 L4 0 M8 4 L12 0 M16 4 L20 0 M24 4 L28 0 M32 4 L36 0 M40 4 L44 0 M48 4 L52 0 M56 4 L60 0 M64 4 L68 0 M72 4 L76 0" stroke="#FDBE11" stroke-opacity="0.25" stroke-width="0.8" />
+            <path d="M0 40 L4 36 M8 40 L12 36 M16 40 L20 36 M24 40 L28 36 M32 40 L36 36 M40 40 L44 36 M48 40 L52 36 M56 40 L60 36 M64 40 L68 36 M72 40 L76 36" stroke="#FDBE11" stroke-opacity="0.25" stroke-width="0.8" />
+            <!-- Sage green wave -->
+            <path d="M0 26 Q20 12 40 26 Q60 12 80 26" fill="none" stroke="#5A7A56" stroke-width="1.8" />
+            <!-- Lotus magenta petals -->
+            <path d="M20 8 C23.5 13, 24.5 17, 20 22 C15.5 17, 16.5 13, 20 8 Z" fill="#E8196A" stroke="#0E182B" stroke-width="1" />
+            <path d="M60 8 C63.5 13, 64.5 17, 60 22 C55.5 17, 56.5 13, 60 8 Z" fill="#E8196A" stroke="#0E182B" stroke-width="1" />
+            <!-- Gold center dots -->
+            <circle cx="40" cy="18" r="2.5" fill="#FDBE11" />
+            <circle cx="20" cy="28" r="2" fill="#FDBE11" />
+            <circle cx="60" cy="28" r="2" fill="#FDBE11" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="40" fill="url(#mithilaFriezeMain)" />
+      </svg>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- SECTION 1: GAMES CATALOG - PLAYABLE BUILDS                        -->
+    <!-- ================================================================= -->
+    <section id="games" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 space-y-8 scroll-reveal">
+      
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 sm:pb-6 border-b border-borderwire">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span class="game-sticker sticker-lime text-[10px] shrink-0">PRODUCTION HANGAR</span>
+            <span class="text-[11px] sm:text-xs font-mono text-slate-400 font-bold uppercase tracking-wider shrink-0">PLAYABLE BUILDS</span>
+          </div>
+          <h2 class="font-syne font-black italic text-2xl sm:text-4xl text-white tracking-tight uppercase flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span class="brush-splash brush-splash-ochre px-2.5 py-0.5 rounded text-white font-black shrink-0">GAMES</span>
+            <span class="shrink-0 whitespace-nowrap">CATALOG</span>
+          </h2>
+        </div>
+
+        <!-- Scroll Controls & View All Link -->
+        <div class="flex items-center justify-between sm:justify-end gap-3 w-full sm:w-auto">
+          <div class="flex items-center gap-2" onmouseenter="pauseGamesScroll()" onmouseleave="resumeGamesScroll(1000)">
+            <button 
+              type="button" 
+              onclick="scrollTrack('games-scroll-track', -1)" 
+              class="w-10 h-10 rounded-xl bg-panel/90 hover:bg-surface border border-borderwire hover:border-lime active:scale-90 text-slate-300 hover:text-lime flex items-center justify-center transition-all duration-200 cursor-pointer select-none shadow-md"
+              aria-label="Previous game"
+              title="Previous Game [←]"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/>
+              </svg>
+            </button>
+            <button 
+              type="button" 
+              onclick="scrollTrack('games-scroll-track', 1)" 
+              class="w-10 h-10 rounded-xl bg-panel/90 hover:bg-surface border border-borderwire hover:border-lime active:scale-90 text-slate-300 hover:text-lime flex items-center justify-center transition-all duration-200 cursor-pointer select-none shadow-md"
+              aria-label="Next game"
+              title="Next Game [→]"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+          <a href="games.html" class="text-xs font-mono text-slate-400 hover:text-ochre uppercase flex items-center gap-1.5 transition-colors group">
+            <span>VIEW ALL 8</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Single Scrollable Row for All Games -->
+      <div 
+        id="games-scroll-track" 
+        class="flex gap-5 sm:gap-6 overflow-x-auto pb-4 pt-1 no-scrollbar select-none will-change-scroll"
+        style="scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch;"
+      >
+        
+        <!-- GAME 1: POST BOUNCE -->
+        <article 
+          onclick="openProductModal(window.GAMES_DATA.find(g => g.id === 'game-post-bounce') || window.GAMES_DATA[0])"
+          class="studio-card studio-card-lime cursor-pointer group flex flex-col justify-between shadow-2xl shrink-0 w-[84vw] max-w-[340px] sm:w-[320px] md:w-[350px]"
+        >
+          <div>
+            <div class="relative w-full aspect-video overflow-hidden bg-void border-b border-borderwire">
+              <img 
+                src="content/post_bounce/cover.webp" 
+                alt="Post Bounce" 
+                width="1010"
+                height="500"
+                class="w-full h-full object-cover"
+               loading="lazy" decoding="async">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-85"></div>
+              
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="game-sticker sticker-lime text-[10px]">NEW RELEASE</span>
+              </div>
+              <div class="absolute bottom-3 right-3">
+                <span class="px-2.5 py-1 rounded-md bg-void/90 backdrop-blur-md border border-borderwire text-[11px] font-mono font-bold text-lime">
+                  GODOT
+                </span>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-6 space-y-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-1 text-[11px] sm:text-xs font-mono text-slate-400">
+                <span class="text-ochre font-bold uppercase">HTML5, Web</span>
+                <span>PHYSICS BOUNCER</span>
+              </div>
+              <h3 class="font-syne font-black italic text-lg sm:text-2xl text-white tracking-tight uppercase group-hover:text-lime transition-colors">
+                Post Bounce
+              </h3>
+              <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2">
+                Slingshot physics bouncer for Haven Muzaffarpur. Pull the ball, calculate trajectories, and collect diamonds.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-6 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+            <span class="game-sticker sticker-ochre text-[10px]">FREE TO PLAY</span>
+            <span class="text-slate-400 font-mono text-[11px] group-hover:text-lime flex items-center gap-1 font-bold">PLAY IN BROWSER →</span>
+          </div>
+        </article>
+
+        <!-- GAME 2: OFF GOAL -->
+        <article 
+          onclick="openProductModal(window.GAMES_DATA.find(g => g.id === 'game-off-goal') || window.GAMES_DATA[0])"
+          class="studio-card studio-card-lime cursor-pointer group flex flex-col justify-between shadow-2xl shrink-0 w-[84vw] max-w-[340px] sm:w-[320px] md:w-[350px]"
+        >
+          <div>
+            <div class="relative w-full aspect-video overflow-hidden bg-void border-b border-borderwire">
+              <img 
+                src="content/off_goal/cover.webp" 
+                alt="Off Goal" 
+                width="1281"
+                height="1080"
+                class="w-full h-full object-cover"
+               loading="lazy" decoding="async">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-85"></div>
+              
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="game-sticker sticker-lime text-[10px]">NEW RELEASE</span>
+              </div>
+              <div class="absolute bottom-3 right-3">
+                <span class="px-2.5 py-1 rounded-md bg-void/90 backdrop-blur-md border border-borderwire text-[11px] font-mono font-bold text-lime">
+                  GODOT
+                </span>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-6 space-y-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-1 text-[11px] sm:text-xs font-mono text-slate-400">
+                <span class="text-ochre font-bold uppercase">HTML5, Mobile</span>
+                <span>COZY ADVENTURE</span>
+              </div>
+              <h3 class="font-syne font-black italic text-lg sm:text-2xl text-white tracking-tight uppercase group-hover:text-lime transition-colors">
+                Off Goal
+              </h3>
+              <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2">
+                Play golf alone with a ball in a calming, procedural minimalist world with serene atmospheric landscapes.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-6 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+            <span class="game-sticker sticker-ochre text-[10px]">FREE TO PLAY</span>
+            <span class="text-slate-400 font-mono text-[11px] group-hover:text-lime flex items-center gap-1 font-bold">PLAY IN BROWSER →</span>
+          </div>
+        </article>
+
+        <!-- GAME 2: T R L -->
+        <article 
+          onclick="openProductModal(window.GAMES_DATA.find(g => g.id === 'game-t-r-l'))"
+          class="studio-card studio-card-lime cursor-pointer group flex flex-col justify-between shadow-2xl shrink-0 w-[84vw] max-w-[340px] sm:w-[320px] md:w-[350px]"
+        >
+          <div>
+            <div class="relative w-full aspect-video overflow-hidden bg-void border-b border-borderwire">
+              <img 
+                src="content/t-r-l/cover.webp" 
+                alt="T R L 3D Parkour" 
+                width="1912"
+                height="1067"
+                class="w-full h-full object-cover"
+               loading="lazy" decoding="async">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-85"></div>
+              
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="game-sticker sticker-lime text-[10px]">NEW RELEASE</span>
+              </div>
+              <div class="absolute bottom-3 right-3">
+                <span class="px-2.5 py-1 rounded-md bg-void/90 backdrop-blur-md border border-borderwire text-[11px] font-mono font-bold text-lime">
+                  GODOT 4
+                </span>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-6 space-y-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-1 text-[11px] sm:text-xs font-mono text-slate-400">
+                <span class="text-ochre font-bold uppercase">HTML5, PC</span>
+                <span>3D PARKOUR</span>
+              </div>
+              <h3 class="font-syne font-black italic text-lg sm:text-2xl text-white tracking-tight uppercase group-hover:text-lime transition-colors">
+                T R L
+              </h3>
+              <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2">
+                Fast-paced 3D momentum parkour. Leap through acrobatic obstacle courses with kinetic physics and fluid wall-runs.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-6 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+            <span class="game-sticker sticker-ochre text-[10px]">FREE TO PLAY</span>
+            <span class="text-slate-400 font-mono text-[11px] group-hover:text-lime flex items-center gap-1 font-bold">PLAY BUILD →</span>
+          </div>
+        </article>
+
+        <!-- GAME 3: WINGS OF PAPER -->
+        <article 
+          onclick="openProductModal(window.GAMES_DATA.find(g => g.id === 'game-wings-of-paper'))"
+          class="studio-card studio-card-lime cursor-pointer group flex flex-col justify-between shadow-2xl shrink-0 w-[84vw] max-w-[340px] sm:w-[320px] md:w-[350px]"
+        >
+          <div>
+            <div class="relative w-full aspect-video overflow-hidden bg-void border-b border-borderwire">
+              <img 
+                src="public/assets/images/wings_paper_hero.webp" 
+                alt="Wings of Paper" 
+                width="1376"
+                height="768"
+                class="w-full h-full object-cover"
+               loading="lazy" decoding="async">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-85"></div>
+              
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="game-sticker sticker-purple text-[10px]">FEATURED</span>
+              </div>
+              <div class="absolute bottom-3 right-3">
+                <span class="px-2.5 py-1 rounded-md bg-void/90 backdrop-blur-md border border-borderwire text-[11px] font-mono font-bold text-ochre">
+                  GODOT 4
+                </span>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-6 space-y-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-1 text-[11px] sm:text-xs font-mono text-slate-400">
+                <span class="text-ochre font-bold uppercase">Android, PC</span>
+                <span>ARCADE GLIDER</span>
+              </div>
+              <h3 class="font-syne font-black italic text-lg sm:text-2xl text-white tracking-tight uppercase group-hover:text-lime transition-colors">
+                WINGS OF PAPER
+              </h3>
+              <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2">
+                Relaxing endless flight simulation. Soar an origami plane through a serene 3D low-poly world with aerodynamic lift mechanics.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-6 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+            <span class="game-sticker sticker-lime text-[10px]">FREE TO PLAY</span>
+            <span class="text-slate-400 font-mono text-[11px] group-hover:text-lime flex items-center gap-1 font-bold">GET GAME →</span>
+          </div>
+        </article>
+
+        <!-- GAME 4: aam chor -->
+        <article 
+          onclick="openProductModal(window.GAMES_DATA.find(g => g.id === 'game-aam-chor'))"
+          class="studio-card studio-card-lime cursor-pointer group flex flex-col justify-between shadow-2xl shrink-0 w-[84vw] max-w-[340px] sm:w-[320px] md:w-[350px]"
+        >
+          <div>
+            <div class="relative w-full aspect-video overflow-hidden bg-void border-b border-borderwire">
+              <img src="content/aam_chor/cover.webp" alt="aam chor" width="1014" height="521" class="w-full h-full object-cover" loading="lazy" decoding="async">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-85"></div>
+              
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="game-sticker sticker-lime text-[10px]">PLAY IN BROWSER</span>
+              </div>
+              <div class="absolute bottom-3 right-3">
+                <span class="px-2.5 py-1 rounded-md bg-void/90 backdrop-blur-md border border-borderwire text-[11px] font-mono font-bold text-slate-300">
+                  GAME JAM
+                </span>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-6 space-y-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-1 text-[11px] sm:text-xs font-mono text-slate-400">
+                <span class="text-ochre font-bold uppercase">HTML5, Windows, Linux</span>
+                <span>SURVIVAL</span>
+              </div>
+              <h3 class="font-syne font-black italic text-xl sm:text-2xl text-white uppercase group-hover:text-lime transition-colors">
+                aam chor
+              </h3>
+              <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2">
+                Survival horror game jam prototype. Gather mangoes with your flashlight before battery dies and the hounds hunt.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-6 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+            <span class="game-sticker sticker-ochre text-[10px]">FREE</span>
+            <span class="text-slate-400 font-mono text-[11px] group-hover:text-lime flex items-center gap-1 font-bold">PLAY BUILD →</span>
+          </div>
+        </article>
+
+        <!-- GAME 5: DepthDrive -->
+        <article 
+          onclick="openProductModal(window.GAMES_DATA.find(g => g.id === 'game-depth-drive'))"
+          class="studio-card studio-card-lime cursor-pointer group flex flex-col justify-between shadow-2xl shrink-0 w-[84vw] max-w-[340px] sm:w-[320px] md:w-[350px]"
+        >
+          <div>
+            <div class="relative w-full aspect-video overflow-hidden bg-void border-b border-borderwire">
+              <img src="content/depth_drive/cover.webp" alt="DepthDrive" width="631" height="500" class="w-full h-full object-cover" loading="lazy" decoding="async">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-85"></div>
+              
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="game-sticker sticker-ochre text-[10px]">ANDROID BUILD</span>
+              </div>
+              <div class="absolute bottom-3 right-3">
+                <span class="px-2.5 py-1 rounded-md bg-void/90 backdrop-blur-md border border-borderwire text-[11px] font-mono font-bold text-slate-300">
+                  EARLY DEV
+                </span>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-6 space-y-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-1 text-[11px] sm:text-xs font-mono text-slate-400">
+                <span class="text-ochre font-bold uppercase">MOBILE SIMULATOR</span>
+                <span>RELAXING</span>
+              </div>
+              <h3 class="font-syne font-black italic text-xl sm:text-2xl text-white uppercase group-hover:text-lime transition-colors">
+                DepthDrive
+              </h3>
+              <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2">
+                A cozy casual driving prototype exploring relaxing roads, physics-based vehicle tuning, and low-poly atmosphere.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-6 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+            <span class="game-sticker sticker-ochre text-[10px]">FREE</span>
+            <span class="text-slate-400 font-mono text-[11px] group-hover:text-lime flex items-center gap-1 font-bold">GET APK →</span>
+          </div>
+        </article>
+
+        <!-- GAME 6: Bullet Balast -->
+        <article 
+          onclick="openProductModal(window.GAMES_DATA.find(g => g.id === 'game-bullet-balast'))"
+          class="studio-card studio-card-lime cursor-pointer group flex flex-col justify-between shadow-2xl shrink-0 w-[84vw] max-w-[340px] sm:w-[320px] md:w-[350px]"
+        >
+          <div>
+            <div class="relative w-full aspect-video overflow-hidden bg-void border-b border-borderwire">
+              <img src="content/bullet_balast/cover.webp" alt="Bullet Balast" width="1071" height="509" class="w-full h-full object-cover" loading="lazy" decoding="async">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-85"></div>
+              
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="game-sticker sticker-lime text-[10px]">PLAY IN BROWSER</span>
+              </div>
+              <div class="absolute bottom-3 right-3">
+                <span class="px-2.5 py-1 rounded-md bg-void/90 backdrop-blur-md border border-borderwire text-[11px] font-mono font-bold text-slate-300">
+                  HYPERCASUAL
+                </span>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-6 space-y-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-1 text-[11px] sm:text-xs font-mono text-slate-400">
+                <span class="text-ochre font-bold uppercase">HTML5, Mobile Web</span>
+                <span>ARCADE</span>
+              </div>
+              <h3 class="font-syne font-black italic text-xl sm:text-2xl text-white uppercase group-hover:text-lime transition-colors">
+                Bullet Balast
+              </h3>
+              <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2">
+                Endless loop reflex arcade game with responsive keyboard and touch controls made for Godot India Game Jam.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-6 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+            <span class="game-sticker sticker-ochre text-[10px]">FREE</span>
+            <span class="text-slate-400 font-mono text-[11px] group-hover:text-lime flex items-center gap-1 font-bold">PLAY BUILD →</span>
+          </div>
+        </article>
+
+        <!-- GAME 7: WhaDark -->
+        <article 
+          onclick="openProductModal(window.GAMES_DATA.find(g => g.id === 'game-whadark'))"
+          class="studio-card studio-card-lime cursor-pointer group flex flex-col justify-between shadow-2xl shrink-0 w-[84vw] max-w-[340px] sm:w-[320px] md:w-[350px]"
+        >
+          <div>
+            <div class="relative w-full aspect-video overflow-hidden bg-void border-b border-borderwire">
+              <img src="content/whadark/cover.webp" alt="WhaDark" width="416" height="246" class="w-full h-full object-cover" loading="lazy" decoding="async">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-85"></div>
+              
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="game-sticker sticker-ochre text-[10px]">DOWNLOADABLE</span>
+              </div>
+              <div class="absolute bottom-3 right-3">
+                <span class="px-2.5 py-1 rounded-md bg-void/90 backdrop-blur-md border border-borderwire text-[11px] font-mono font-bold text-slate-300">
+                  VINTAGE BUILD
+                </span>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-6 space-y-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-1 text-[11px] sm:text-xs font-mono text-slate-400">
+                <span class="text-ochre font-bold uppercase">Linux, Android</span>
+                <span>2D PLATFORMER</span>
+              </div>
+              <h3 class="font-syne font-black italic text-xl sm:text-2xl text-white uppercase group-hover:text-lime transition-colors">
+                WhaDark
+              </h3>
+              <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2">
+                Challenging 2D vertical summit platformer adventure testing reflex precision and perilous platform leaps.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-6 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+            <span class="game-sticker sticker-ochre text-[10px]">FREE</span>
+            <span class="text-slate-400 font-mono text-[11px] group-hover:text-lime flex items-center gap-1 font-bold">DOWNLOAD →</span>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+<!-- ================================================================= -->
+    <!-- SECTION 2: 3D PIPELINE TOOLS & ASSET KITS (MIDDLE TIER - 4 CARDS)  -->
+    <!-- ================================================================= -->
+    <section id="tools-assets" class="py-16 sm:py-20 bg-surface/40 border-y border-borderwire relative z-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8 scroll-reveal">
+        
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 sm:pb-6 border-b border-borderwire">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="game-sticker sticker-purple text-[10px] shrink-0">CREATIVE PIPELINE</span>
+              <span class="text-[11px] sm:text-xs font-mono text-slate-400 font-bold uppercase tracking-wider shrink-0">3D KITS &amp; ADDONS</span>
+            </div>
+            <h2 class="font-syne font-black italic text-2xl sm:text-4xl text-white tracking-tight uppercase flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span class="shrink-0 whitespace-nowrap">TOOLS &amp;</span>
+              <span class="text-ochre shrink-0 whitespace-nowrap">3D ASSETS</span>
+            </h2>
+            <p class="font-sans text-xs sm:text-sm text-slate-400 mt-1 max-w-lg leading-relaxed">
+              Procedural Blender tools, vertex shader bakers, and stylized low-poly kits engineered to speed up game development.
+            </p>
+          </div>
+
+          <div class="flex items-center justify-between sm:justify-end gap-3 w-full sm:w-auto">
+            <div class="flex lg:hidden items-center gap-1.5">
+              <button 
+                type="button" 
+                onclick="scrollTrack('tools-scroll-track', -1)" 
+                class="w-9 h-9 rounded-lg bg-panel border border-borderwire hover:border-ochre text-slate-300 hover:text-white flex items-center justify-center transition-colors font-bold text-lg cursor-pointer select-none"
+                aria-label="Scroll left"
+              >‹</button>
+              <button 
+                type="button" 
+                onclick="scrollTrack('tools-scroll-track', 1)" 
+                class="w-9 h-9 rounded-lg bg-panel border border-borderwire hover:border-ochre text-slate-300 hover:text-white flex items-center justify-center transition-colors font-bold text-lg cursor-pointer select-none"
+                aria-label="Scroll right"
+              >›</button>
+            </div>
+            <a href="store.html" class="text-xs font-mono text-slate-400 hover:text-ochre uppercase flex items-center gap-1.5 transition-colors group">
+              <span>VISIT BAZAAR STORE</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Single Row: Scrollable on mobile, 4-col on desktop (Hidden Scrollbar) -->
+        <div 
+          id="tools-scroll-track" 
+          class="flex lg:grid lg:grid-cols-4 gap-5 sm:gap-6 overflow-x-auto lg:overflow-visible pb-4 lg:pb-0 pt-1 scroll-smooth no-scrollbar select-none"
+          style="scrollbar-width: none; -ms-overflow-style: none;"
+        >
+          
+          <!-- ITEM 1: Haircards -->
+          <div 
+            onclick="openProductModal(window.SHOP_DATA[0])"
+            class="studio-card studio-card-ochre cursor-pointer group flex flex-col justify-between shrink-0 w-[84vw] max-w-[290px] sm:w-[280px] lg:w-auto"
+          >
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-void border-b border-borderwire relative">
+                <img src="content/Haircards/banner.webp" alt="Haircards Addon" width="868" height="488" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                <div class="absolute top-2.5 left-2.5">
+                  <span class="game-sticker sticker-purple text-[9px]">BLENDER ADDON</span>
+                </div>
+                <div class="absolute bottom-2.5 right-2.5">
+                  <span class="px-2 py-0.5 rounded bg-void/90 border border-borderwire text-[10px] font-mono text-ochre font-bold">PYTHON</span>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 space-y-2">
+                <span class="text-[11px] font-mono text-slate-400 uppercase">DEV TOOLS • ADDON</span>
+                <h3 class="font-syne font-black text-base sm:text-lg text-white uppercase group-hover:text-ochre transition-colors">
+                  Haircards
+                </h3>
+                <p class="font-sans text-xs text-slate-300 leading-relaxed line-clamp-2">
+                  Fast procedural hair card generator converting Blender particle systems directly into game-ready card meshes.
+                </p>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+              <span class="game-sticker sticker-lime text-[10px]">FREE</span>
+              <span class="text-slate-400 font-mono text-[11px] group-hover:text-ochre flex items-center gap-1">SPECS →</span>
+            </div>
+          </div>
+
+          <!-- ITEM 2: Lowpoly Character -->
+          <div 
+            onclick="openProductModal(window.SHOP_DATA[1])"
+            class="studio-card studio-card-ochre cursor-pointer group flex flex-col justify-between shrink-0 w-[84vw] max-w-[290px] sm:w-[280px] lg:w-auto"
+          >
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-void border-b border-borderwire relative">
+                <img src="content/3D_models/lowpoly-characters/thumbnail.webp" alt="Lowpoly Character" width="1244" height="1055" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                <div class="absolute top-2.5 left-2.5">
+                  <span class="game-sticker sticker-ochre text-[9px]">3D MODEL</span>
+                </div>
+                <div class="absolute bottom-2.5 right-2.5">
+                  <span class="px-2 py-0.5 rounded bg-void/90 border border-borderwire text-[10px] font-mono text-ochre font-bold">RIGGED</span>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 space-y-2">
+                <span class="text-[11px] font-mono text-slate-400 uppercase">3D KITS • CHARACTERS</span>
+                <h3 class="font-syne font-black text-base sm:text-lg text-white uppercase group-hover:text-ochre transition-colors">
+                  Lowpoly Character
+                </h3>
+                <p class="font-sans text-xs text-slate-300 leading-relaxed line-clamp-2">
+                  Versatile pack of 4 rigged, game-ready low-poly casual characters suitable for prototyping and mobile engines.
+                </p>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+              <span class="game-sticker sticker-lime text-[10px]">FREE</span>
+              <span class="text-slate-400 font-mono text-[11px] group-hover:text-ochre flex items-center gap-1">SPECS →</span>
+            </div>
+          </div>
+
+          <!-- ITEM 3: VertShade -->
+          <div 
+            onclick="openProductModal(window.SHOP_DATA[2])"
+            class="studio-card studio-card-ochre cursor-pointer group flex flex-col justify-between shrink-0 w-[84vw] max-w-[290px] sm:w-[280px] lg:w-auto"
+          >
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-void border-b border-borderwire relative">
+                <img src="content/Vertex-Shadow-Painter-for-Blender/banner.webp" alt="VertShade" width="982" height="528" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                <div class="absolute top-2.5 left-2.5">
+                  <span class="game-sticker sticker-purple text-[9px]">BLENDER ADDON</span>
+                </div>
+                <div class="absolute bottom-2.5 right-2.5">
+                  <span class="px-2 py-0.5 rounded bg-void/90 border border-borderwire text-[10px] font-mono text-ochre font-bold">AO BAKE</span>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 space-y-2">
+                <span class="text-[11px] font-mono text-slate-400 uppercase">DEV TOOLS • SHADING</span>
+                <h3 class="font-syne font-black text-base sm:text-lg text-white uppercase group-hover:text-ochre transition-colors">
+                  VertShade
+                </h3>
+                <p class="font-sans text-xs text-slate-300 leading-relaxed line-clamp-2">
+                  Bakes contact shadows and ambient occlusion directly into 3D mesh vertex colors for ultra-fast mobile rendering.
+                </p>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+              <span class="game-sticker sticker-lime text-[10px]">FREE</span>
+              <span class="text-slate-400 font-mono text-[11px] group-hover:text-ochre flex items-center gap-1">SPECS →</span>
+            </div>
+          </div>
+
+          <!-- ITEM 4: Low Poly Environment Pack -->
+          <div 
+            onclick="openProductModal(window.SHOP_DATA[3])"
+            class="studio-card studio-card-ochre cursor-pointer group flex flex-col justify-between shrink-0 w-[84vw] max-w-[290px] sm:w-[280px] lg:w-auto"
+          >
+            <div>
+              <div class="aspect-video w-full overflow-hidden bg-void border-b border-borderwire relative">
+                <img src="content/lowpoly_environment/cover.webp" alt="Low Poly Environment Pack" width="1708" height="965" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                <div class="absolute top-2.5 left-2.5">
+                  <span class="game-sticker sticker-ochre text-[9px]">3D ASSET KIT</span>
+                </div>
+                <div class="absolute bottom-2.5 right-2.5">
+                  <span class="px-2 py-0.5 rounded bg-void/90 border border-borderwire text-[10px] font-mono text-ochre font-bold">MODULAR</span>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 space-y-2">
+                <span class="text-[11px] font-mono text-slate-400 uppercase">3D KITS • TERRAIN</span>
+                <h3 class="font-syne font-black text-base sm:text-lg text-white uppercase group-hover:text-ochre transition-colors">
+                  Environment Pack
+                </h3>
+                <p class="font-sans text-xs text-slate-300 leading-relaxed line-clamp-2">
+                  Stylized 3D low-poly outdoor terrain, nature assets, clean meshes, and prefabs for Godot, Unity, and Unreal.
+                </p>
+              </div>
+            </div>
+            <div class="p-4 sm:p-5 pt-0 flex flex-wrap justify-between items-center gap-2 text-xs border-t border-borderwire/60 mt-2 pt-3">
+              <span class="game-sticker sticker-lime text-[10px]">FREE</span>
+              <span class="text-slate-400 font-mono text-[11px] group-hover:text-ochre flex items-center gap-1">SPECS →</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Mithila Geometric Frieze Accent -->
+    <div class="w-full overflow-hidden border-y border-borderwire bg-surface/90" aria-hidden="true">
+      <svg class="w-full h-8 block" xmlns="http://www.w3.org/2000/svg">
+        <rect width="100%" height="32" fill="url(#mithilaFriezeMain)" />
+      </svg>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- SECTION 3: STUDIO DOSSIER & LICENSING INQUIRY                     -->
+    <!-- ================================================================= -->
+    <section id="studio-overview" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 scroll-reveal">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        
+        <!-- Left: Studio Monograph & Specs (6 cols) -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="space-y-3">
+            <div class="flex items-center gap-2">
+              <span class="game-sticker sticker-purple text-[10px]">STUDIO DOSSIER</span>
+              <span class="font-mono text-xs text-slate-400">DARBHANGA, BIHAR · EST. 2024</span>
+            </div>
+            <h2 class="font-syne font-black italic text-2xl sm:text-4xl text-white tracking-tight uppercase">
+              ROOTED IN TRADITION, <br>
+              <span class="text-ochre">ENGINEERED FOR REAL-TIME.</span>
+            </h2>
+          </div>
+
+          <p class="font-sans text-sm sm:text-base text-slate-300 leading-relaxed">
+            Founded in Darbhanga, Bihar by <a href="Div.html" class="text-ochre font-bold hover:underline">Divyanshu Priyadarshi</a>, Mithila Games fuses the disciplined geometry, mineral color clarity, and symbolic rhythm of authentic Mithila folk art with modern lightweight game development pipelines.
+          </p>
+
+          <p class="font-sans text-xs sm:text-sm text-slate-400 leading-relaxed">
+            From cross-platform aerial gliders in Godot 4 to open Blender shading add-ons and deterministic WebGL browser engines, our productions are designed for responsive tactile control and instant playability across PC, Android, Linux, and the open web.
+          </p>
+
+          <!-- Studio Specs Quick-Facts Table -->
+          <div class="pt-4 border-t border-borderwire grid grid-cols-2 sm:grid-cols-3 gap-4 font-mono text-xs">
+            <div class="bg-surface/80 p-3.5 border border-borderwire rounded-[2px]">
+              <div class="text-[10px] text-slate-muted uppercase">Location</div>
+              <div class="text-white font-bold mt-1">Darbhanga, Bihar</div>
+            </div>
+            <div class="bg-surface/80 p-3.5 border border-borderwire rounded-[2px]">
+              <div class="text-[10px] text-slate-muted uppercase">Core Engine</div>
+              <div class="text-ochre font-bold mt-1">Godot 4 · WebGL</div>
+            </div>
+            <div class="bg-surface/80 p-3.5 border border-borderwire rounded-[2px]">
+              <div class="text-[10px] text-slate-muted uppercase">3D Stack</div>
+              <div class="text-white font-bold mt-1">Blender · GLSL</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Web Licensing & Direct Inquiries Card (6 cols) -->
+        <div id="licensing-desk" class="lg:col-span-6">
+          <div class="mithila-frame p-6 sm:p-8 bg-surface/90 shadow-2xl relative">
+            <div class="hud-corner hud-corner-tl"></div>
+            <div class="hud-corner hud-corner-tr"></div>
+            <div class="hud-corner hud-corner-bl"></div>
+            <div class="hud-corner hud-corner-br"></div>
+
+            <div class="space-y-4">
+              <div>
+                <span class="text-[10px] font-mono text-ochre uppercase font-bold tracking-wider">BUSINESS &amp; PARTNERSHIPS</span>
+                <h3 class="font-syne font-black text-xl sm:text-2xl text-white uppercase mt-1">
+                  WEB LICENSING &amp; COMMISSIONS
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">
+                  Looking to distribute our playable builds on your web portal, request white-label bundles, or commission custom 3D shader tools?
+                </p>
+              </div>
+
+              <!-- Action Links -->
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <a href="connect.html" class="game-btn game-btn-ochre flex-1 py-3 px-4 text-center text-xs font-mono font-bold uppercase tracking-wider flex items-center justify-center gap-2">
+                  <span>OPEN INQUIRY DESK</span>
+                  <span>→</span>
+                </a>
+                <a href="https://mithilagames.itch.io" target="_blank" rel="noopener noreferrer" class="game-btn game-btn-panel flex-1 py-3 px-4 text-center text-xs font-mono font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 hover:text-ochre">
+                  <span>ITCH.IO STORE</span>
+                  <span>↗</span>
+                </a>
+              </div>
+
+              <div class="pt-3 border-t border-borderwire/60 flex items-center justify-between text-[11px] font-mono text-slate-muted">
+                <span>DIRECT DESK</span>
+                <a href="mailto:contact@mithilagames.com" class="text-ochre hover:underline">contact@mithilagames.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- REUSABLE FULL-SCREEN DETAILS / PRODUCT PAGE VIEW -->
+  <div id="product-modal" class="fixed inset-0 bg-void z-50 hidden flex-col game-modal-backdrop game-modal-fullscreen" onclick="closeProductModal()">
+    <div class="game-page-dialog w-full min-h-screen bg-void flex flex-col cursor-default" onclick="event.stopPropagation()">
+      
+      <!-- Sticky Top Navigation Bar -->
+      <header class="page-modal-header py-3 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 min-w-0">
+          <button 
+            type="button" 
+            onclick="closeProductModal()" 
+            onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
+            class="game-btn game-btn-panel px-3 sm:px-4 py-2 rounded-lg text-slate-200 hover:text-lime text-xs font-mono font-bold flex items-center gap-2 transition-all cursor-pointer shadow-sm shrink-0"
+            aria-label="Back"
+          >
+            <span>←</span>
+            <span class="hidden sm:inline">BACK</span>
+            <span class="sm:hidden">BACK</span>
+          </button>
+          
+          <div class="h-4 w-[1px] bg-borderwire hidden md:block shrink-0"></div>
+          
+          <div class="hidden md:flex items-center gap-2 text-xs font-mono text-slate-muted truncate">
+            <span class="w-2 h-2 rounded-full bg-lime animate-pulse shrink-0"></span>
+            <span class="shrink-0">MITHILA GAMES • TITLE DOSSIER:</span>
+            <span id="modal-item-nav-title" class="text-white font-bold truncate"></span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <span id="modal-item-price" class="game-sticker sticker-ochre text-xs shrink-0"></span>
+
+          <button 
+            id="modal-share-btn" 
+            type="button" 
+            onclick="copyItemUrl()" 
+            onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
+            class="game-btn game-btn-panel px-3 sm:px-4 py-2 rounded-lg text-slate-300 hover:text-ochre text-xs font-mono font-bold uppercase transition-all shadow-sm flex items-center gap-1.5 cursor-pointer"
+            title="Share link"
+          >
+            <span class="text-sm">↗</span>
+            <span class="hidden sm:inline">SHARE</span>
+          </button>
+
+          <button 
+            type="button" 
+            onclick="closeProductModal()" 
+            onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
+            class="min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] rounded-lg bg-panel border border-borderwire hover:border-ochre text-slate-400 hover:text-white flex items-center justify-center transition-all cursor-pointer font-bold font-mono text-sm shrink-0"
+            aria-label="Close page"
+            title="Close [ESC]"
+          >✕</button>
+        </div>
+      </header>
+
+      <!-- Scrollable Product/Game Page Body -->
+      <main class="w-full flex-1 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
+        
+        <!-- Header Banner Section -->
+        <div class="space-y-4 border-b border-borderwire pb-6">
+          <div class="flex flex-wrap items-center gap-2.5 text-xs font-mono">
+            <span id="modal-item-category" class="game-sticker sticker-lime text-[11px] inline-block uppercase tracking-wider font-bold"></span>
+            <span id="modal-item-badge" class="game-sticker sticker-ochre text-[11px] inline-block uppercase tracking-wider font-bold hidden"></span>
+            <span id="modal-item-platform" class="px-2.5 py-0.5 rounded bg-panel border border-borderwire text-slate-300 text-[11px] font-mono hidden"></span>
+            <span class="text-borderwire hidden sm:inline">•</span>
+            <span class="text-slate-muted hidden sm:inline">OFFICIAL MITHILA GAMES DOSSIER</span>
+          </div>
+          
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <h2 id="modal-item-title" class="font-syne font-black italic text-3xl sm:text-4xl lg:text-5xl text-white uppercase break-words tracking-tight leading-tight"></h2>
+            <div class="flex items-center gap-3 shrink-0">
+              <span class="text-xs font-mono text-slate-muted uppercase">ACCESS:</span>
+              <span id="modal-item-price" class="game-sticker sticker-ochre text-sm sm:text-base px-3 py-1 font-bold"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cinema Stage Showcase Grid (Steam & Store Layout) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Left Column (Cinema Media Stage + Gallery + Overview) (8 cols) -->
+          <div class="lg:col-span-8 space-y-6">
+            
+            <!-- Cinema Interactive Stage Frame -->
+            <div class="space-y-3">
+              <div id="modal-item-img-container" class="aspect-video w-full bg-void/90 border-2 border-borderwire rounded-2xl overflow-hidden relative group cursor-zoom-in shadow-2xl flex items-center justify-center" onclick="openActiveItemImageViewer()">
+                <div class="hud-corner hud-corner-tl"></div>
+                <div class="hud-corner hud-corner-tr"></div>
+                <div class="hud-corner hud-corner-bl"></div>
+                <div class="hud-corner hud-corner-br"></div>
+
+                <img id="modal-item-img" src="" alt="" width="800" height="450" class="w-full h-full object-contain sm:object-cover group-hover:scale-[1.02] transition-transform duration-500" loading="lazy" decoding="async">
+                
+                <!-- Image Counter Badge -->
+                <span id="modal-item-img-counter" class="absolute top-4 left-4 px-3 py-1 bg-void/90 backdrop-blur-md rounded border border-borderwire text-slate-300 font-mono text-xs hidden shadow-lg"></span>
+                
+                <!-- Expand Prompt -->
+                <span class="absolute bottom-4 right-4 px-3.5 py-1.5 bg-void/90 backdrop-blur-md rounded-lg border border-borderwire text-slate-200 group-hover:text-white group-hover:border-lime text-xs font-mono font-medium opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 shadow-xl">
+                  <span>EXPAND HIGH-RES</span>
+                  <span class="text-xs">⤢</span>
+                </span>
+
+                <!-- Quick Navigation Arrows -->
+                <button 
+                  type="button" 
+                  id="modal-item-prev-btn" 
+                  onclick="event.stopPropagation(); stepModalItemImage(-1);" 
+                  onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
+                  class="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-xl bg-void/90 border border-borderwire hover:border-lime text-white hover:text-lime hidden items-center justify-center font-bold text-xl transition-all shadow-xl cursor-pointer"
+                  aria-label="Previous image"
+                >‹</button>
+                <button 
+                  type="button" 
+                  id="modal-item-next-btn" 
+                  onclick="event.stopPropagation(); stepModalItemImage(1);" 
+                  onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
+                  class="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-xl bg-void/90 border border-borderwire hover:border-lime text-white hover:text-lime hidden items-center justify-center font-bold text-xl transition-all shadow-xl cursor-pointer"
+                  aria-label="Next image"
+                >›</button>
+              </div>
+
+              <!-- Thumbnail Strip Carousel -->
+              <div id="modal-item-gallery" class="flex gap-2.5 overflow-x-auto no-scrollbar pb-1 hidden"></div>
+            </div>
+
+            <!-- About / Synopsis Card -->
+            <div class="bg-surface/80 border border-borderwire rounded-2xl p-6 sm:p-8 space-y-4 shadow-sm">
+              <h2 class="font-syne font-black text-lg sm:text-xl text-white uppercase tracking-wider flex items-center gap-2.5">
+                <span class="text-lime text-xl"></span> OVERVIEW & GAMEPLAY SYNOPSIS
+              </h2>
+              
+              <!-- Lead Short Desc / Summary if available -->
+              <p id="modal-item-short-desc" class="hidden text-base sm:text-lg text-slate-200 font-medium leading-relaxed italic border-l-4 border-lime pl-4 py-1 bg-void/40 rounded-r-lg"></p>
+
+              <!-- Full Description -->
+              <div id="modal-item-desc" class="font-sans text-base text-slate-300 leading-relaxed space-y-4 pt-1"></div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Sticky Command Deck (Action Card + Specs) (4 cols) -->
+          <div class="lg:col-span-4 space-y-6 lg:sticky lg:top-20">
+            
+            <!-- Primary Action Deck -->
+            <div class="bg-surface border-2 border-borderwire rounded-2xl p-6 space-y-5 shadow-2xl relative">
+              <div class="hud-corner hud-corner-tl"></div>
+              <div class="hud-corner hud-corner-tr"></div>
+              <div class="hud-corner hud-corner-bl"></div>
+              <div class="hud-corner hud-corner-br"></div>
+
+              <div>
+                <span class="text-[10px] font-mono uppercase text-slate-muted tracking-wider">DEPLOYMENT PROTOCOL</span>
+                <div class="text-xs font-mono text-lime font-bold mt-0.5">READY FOR IMMEDIATE ACCESS</div>
+              </div>
+
+              <a id="modal-item-download" href="#" target="_blank" class="game-btn game-btn-lime w-full py-4 px-4 rounded-xl text-void font-black text-sm uppercase tracking-wider text-center transition-all shadow-xl flex items-center justify-center gap-2 cursor-pointer">
+                <span>LAUNCH BUILD →</span>
+              </a>
+
+              <div class="grid grid-cols-2 gap-2.5">
+                <button id="modal-share-btn" type="button" onclick="copyItemUrl()" onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');" class="game-btn game-btn-panel w-full py-3 px-3 rounded-xl text-slate-200 hover:text-ochre text-xs font-mono font-bold uppercase tracking-wider transition-colors shadow-sm flex items-center justify-center gap-1.5 cursor-pointer">
+                  <span>SHARE</span>
+                  <span>↗</span>
+                </button>
+                <button type="button" onclick="closeProductModal()" onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');" class="game-btn game-btn-panel w-full py-3 px-3 rounded-xl text-slate-400 hover:text-white text-xs font-mono font-bold uppercase tracking-wider transition-colors shadow-sm text-center cursor-pointer">
+                  <span>← BACK</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Technical Specifications Grid -->
+            <div class="bg-surface/80 border border-borderwire rounded-2xl p-6 space-y-4 shadow-sm">
+              <h3 class="font-syne font-bold text-sm text-white uppercase tracking-wider flex items-center gap-2">
+                <span class="text-ochre"></span> TECHNICAL SPECIFICATIONS
+              </h3>
+              <div id="modal-item-specs" class="space-y-2"></div>
+            </div>
+
+            <!-- Studio Authenticity Stamp -->
+            <div class="bg-panel/40 border border-borderwire/60 rounded-xl p-4 text-xs font-mono text-slate-muted flex items-center gap-3">
+              <div class="w-8 h-8 rounded-lg bg-surface border border-borderwire flex items-center justify-center text-ochre font-bold shrink-0">
+                MG
+              </div>
+              <div class="text-[11px] leading-snug">
+                VERIFIED MITHILA GAMES ARCHIVE<br>
+                <span class="text-slate-400">Independent Game Studio Releases</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Studio Archive Footer Watermark -->
+        <div class="pt-8 pb-4 text-center text-xs font-mono text-slate-muted border-t border-borderwire/40">
+          <span>MITHILA GAMES REPOSITORY • AUTHORIZED BUILD DISTRIBUTION</span>
+        </div>
+
+      </main>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-borderwire bg-surface text-slate-muted text-xs font-mono py-8 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
+      
+      <!-- Top Row: Brand, Copyright & Social Networks -->
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4 pb-6 border-b border-borderwire/60">
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3">
+          <a href="/" class="flex items-center gap-2">
+            <img src="public/assets/logo/logo.svg" alt="Mithila Games" width="28" height="28" class="h-6 w-auto border border-[#13213c] opacity-90 hover:opacity-100 transition-opacity" loading="lazy" decoding="async">
+          </a>
+          <span class="text-borderwire hidden sm:inline">|</span>
+          <span class="text-[11px] text-slate-muted">&copy; 2026 MITHILA GAMES. ALL RIGHTS RESERVED.</span>
+        </div>
+
+        <!-- Social Networks Link Panel -->
+        <div class="flex items-center gap-2">
+          <span class="text-xs text-slate-400 mr-2 hidden sm:inline">Follow Us</span>
+          <a href="https://x.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-panel border border-borderwire hover:border-ochre text-slate-400 hover:text-ochre flex items-center justify-center transition-colors" aria-label="X / Twitter" title="X / Twitter [@mithilagames]">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://youtube.com/@mithilagames" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-panel border border-borderwire hover:border-ochre text-slate-400 hover:text-ochre flex items-center justify-center transition-colors" aria-label="YouTube" title="YouTube [@mithilagames]">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C4.483 20.455 12 20.455 12 20.455s7.517 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://instagram.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-panel border border-borderwire hover:border-ochre text-slate-400 hover:text-ochre flex items-center justify-center transition-colors" aria-label="Instagram" title="Instagram [@mithilagames]">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="https://mithilagames.itch.io" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-panel border border-borderwire hover:border-ochre text-slate-400 hover:text-ochre flex items-center justify-center transition-colors font-bold text-[11px]" aria-label="itch.io" title="itch.io [MithilaGames]">
+            <span>itch</span>
+          </a>
+          <a href="https://facebook.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-panel border border-borderwire hover:border-ochre text-slate-400 hover:text-ochre flex items-center justify-center transition-colors" aria-label="Facebook" title="Facebook [@mithilagames]">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Row: Navigation Links & Update Letter Trigger -->
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+        <div class="flex flex-wrap justify-center sm:justify-start gap-x-6 gap-y-2 text-slate-400 font-medium">
+          <a href="/" class="hover:text-white transition-colors">Home</a>
+          <a href="games.html" class="hover:text-white transition-colors">Games</a>
+          <a href="store.html" class="hover:text-white transition-colors">Shop</a>
+          <a href="news.html" class="hover:text-white transition-colors">News</a>
+          <a href="about.html" class="hover:text-white transition-colors">About Us</a>
+          <a href="careers.html" class="hover:text-white transition-colors">Careers</a>
+          <a href="privacy.html" class="hover:text-white transition-colors">Privacy</a>
+          <a href="terms.html" class="hover:text-white transition-colors">Terms</a>
+          <a href="connect.html" class="hover:text-white transition-colors">Contact</a>
+        </div>
+        <div class="text-xs text-slate-500 flex items-center gap-2">
+          <span>Building Interactive Experiences</span>
+          <span>•</span>
+          <button type="button" onclick="openNewsletterModal()" class="text-ochre hover:underline font-medium">Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="public/js/core.js"></script>
+  <script src="public/js/data/heroData.js"></script>
+  <script src="public/js/data/gamesData.js"></script>
+  <script src="public/js/data/shopData.js"></script>
+  <script src="public/js/data/newsData.js"></script>
+  <script>
+    // --- SCROLL REVEAL OBSERVER WITH STAGGER ---
+    function initScrollAnimations() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+    }
+
+    // --- HERO BACKGROUND MULTI-IMAGE SLIDESHOW ENGINE ---
+    function initHeroSlideshow() {
+      const container = document.getElementById('hero-backdrop');
+      if (!container) return;
+
+      const rawImages = window.HERO_DATA || window.HERO_IMAGES || [];
+      if (!rawImages.length) return;
+
+      // Normalize images array (supports strings, objects with image or src)
+      const images = rawImages.map(item => {
+        if (typeof item === 'string') return { src: item, alt: 'Mithila Games Studio' };
+        return { src: item.image || item.src, alt: item.alt || 'Mithila Games Studio' };
+      }).filter(item => Boolean(item.src));
+
+      if (!images.length) return;
+
+      // Remove single fallback img
+      const fallback = document.getElementById('hero-fallback-img');
+      if (fallback) fallback.remove();
+
+      // Create two cross-fade image layers
+      const layerA = document.createElement('img');
+      layerA.className = 'absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-1000 ease-in-out z-[1]';
+      layerA.src = images[0].src;
+      layerA.alt = images[0].alt;
+      layerA.style.opacity = '1';
+
+      const layerB = document.createElement('img');
+      layerB.className = 'absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-1000 ease-in-out z-[1]';
+      layerB.style.opacity = '0';
+
+      container.insertBefore(layerB, container.firstChild);
+      container.insertBefore(layerA, container.firstChild);
+
+      if (images.length === 1) return;
+
+      let currentIndex = 0;
+      let activeLayer = layerA;
+      let nextLayer = layerB;
+      const slideDurationMs = 6000;
+      let slideTimer = null;
+
+      // Interactive Slide Indicator Dots
+      const indicatorsContainer = document.getElementById('hero-indicators');
+      const dots = [];
+
+      function updateActiveDot(index) {
+        dots.forEach((dot, i) => {
+          if (i === index) {
+            dot.className = 'w-7 h-1.5 rounded-full bg-ochre transition-all duration-300 shadow-sm cursor-pointer';
+            dot.setAttribute('aria-current', 'true');
+          } else {
+            dot.className = 'w-2.5 h-1.5 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-300 cursor-pointer';
+            dot.removeAttribute('aria-current');
+          }
+        });
+      }
+
+      function goToSlide(targetIdx) {
+        if (targetIdx === currentIndex) return;
+        currentIndex = targetIdx;
+        const nextImage = images[currentIndex];
+
+        nextLayer.src = nextImage.src;
+        nextLayer.alt = nextImage.alt;
+        nextLayer.style.opacity = '1';
+        activeLayer.style.opacity = '0';
+
+        const temp = activeLayer;
+        activeLayer = nextLayer;
+        nextLayer = temp;
+
+        updateActiveDot(currentIndex);
+        resetTimer();
+      }
+
+      function advanceSlide() {
+        const nextIdx = (currentIndex + 1) % images.length;
+        goToSlide(nextIdx);
+      }
+
+      function resetTimer() {
+        if (slideTimer) clearInterval(slideTimer);
+        slideTimer = setInterval(advanceSlide, slideDurationMs);
+      }
+
+      if (indicatorsContainer && images.length > 1) {
+        indicatorsContainer.innerHTML = '';
+        images.forEach((_, idx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.setAttribute('aria-label', 'Jump to hero slide ' + (idx + 1));
+          dot.className = idx === 0
+            ? 'w-7 h-1.5 rounded-full bg-ochre transition-all duration-300 shadow-sm cursor-pointer'
+            : 'w-2.5 h-1.5 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-300 cursor-pointer';
+          dot.onclick = () => goToSlide(idx);
+          indicatorsContainer.appendChild(dot);
+          dots.push(dot);
+        });
+      }
+
+      resetTimer();
+
+      // Pause when tab is hidden to conserve GPU/battery
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          if (slideTimer) clearInterval(slideTimer);
+        } else {
+          resetTimer();
+        }
+      });
+    }
+
+    // --- HIGH-PERFORMANCE DELTA-TIME INFINITE AUTO-SCROLL & STEP CONTROLLER ---
+    let gamesScrollPos = 0;
+    let isGamesPaused = false;
+    let isManualInteracting = false;
+    let gamesPauseTimer = null;
+    let originalCardCount = 8;
+    let gamesStepSize = 374;
+    let gamesLoopDistance = 2244;
+    let lastFrameTime = performance.now();
+    const scrollSpeedPixelsPerSecond = 46; // Buttery-smooth, steady 46px/sec speed
+
+    function updateGamesMetrics() {
+      const track = document.getElementById('games-scroll-track');
+      if (!track) return;
+      const firstCard = track.querySelector('article');
+      if (!firstCard) return;
+      const cardRect = firstCard.getBoundingClientRect();
+      const gap = parseFloat(window.getComputedStyle(track).gap) || 24;
+      gamesStepSize = cardRect.width + gap;
+      gamesLoopDistance = gamesStepSize * originalCardCount;
+    }
+
+    window.pauseGamesScroll = function() {
+      if (gamesPauseTimer) clearTimeout(gamesPauseTimer);
+      isGamesPaused = true;
+    };
+
+    window.resumeGamesScroll = function(delayMs = 0) {
+      if (gamesPauseTimer) clearTimeout(gamesPauseTimer);
+      if (delayMs > 0) {
+        gamesPauseTimer = setTimeout(() => {
+          const track = document.getElementById('games-scroll-track');
+          if (track) gamesScrollPos = track.scrollLeft;
+          lastFrameTime = performance.now();
+          isGamesPaused = false;
+        }, delayMs);
+      } else {
+        const track = document.getElementById('games-scroll-track');
+        if (track) gamesScrollPos = track.scrollLeft;
+        lastFrameTime = performance.now();
+        isGamesPaused = false;
+      }
+    };
+
+    window.scrollTrack = function(trackId, direction) {
+      const track = document.getElementById(trackId);
+      if (!track) return;
+
+      if (trackId === 'games-scroll-track') {
+        window.pauseGamesScroll();
+        isManualInteracting = true;
+
+        let currentScroll = track.scrollLeft;
+
+        // Backward seamless wrap
+        if (direction < 0 && (currentScroll - gamesStepSize) < 0 && gamesLoopDistance > 0) {
+          track.scrollLeft += gamesLoopDistance;
+          currentScroll = track.scrollLeft;
+        }
+
+        const targetScroll = currentScroll + (direction * gamesStepSize);
+        track.scrollTo({ left: targetScroll, behavior: 'smooth' });
+        gamesScrollPos = targetScroll;
+
+        setTimeout(() => {
+          if (gamesLoopDistance > 0 && track.scrollLeft >= gamesLoopDistance) {
+            track.scrollLeft -= gamesLoopDistance;
+          }
+          gamesScrollPos = track.scrollLeft;
+          isManualInteracting = false;
+        }, 450);
+
+        window.resumeGamesScroll(4000);
+
+      } else {
+        const card = track.querySelector('article, div');
+        const step = card ? card.offsetWidth + 24 : 374;
+        track.scrollBy({ left: direction * step, behavior: 'smooth' });
+      }
+    };
+
+    function initSmoothInfiniteScroll(trackId) {
+      const track = document.getElementById(trackId);
+      if (!track) return;
+
+      let isInitialized = false;
+      let isTrackVisible = false;
+
+      function setupClonesAndMetrics() {
+        if (isInitialized) return;
+        isInitialized = true;
+
+        const originalCards = Array.from(track.children);
+        originalCardCount = originalCards.length;
+        if (originalCardCount === 0) return;
+
+        // Duplicate exactly once for seamless infinite wrap
+        originalCards.forEach(card => {
+          const clone = card.cloneNode(true);
+          clone.setAttribute('aria-hidden', 'true');
+          track.appendChild(clone);
+        });
+
+        updateGamesMetrics();
+        window.addEventListener('resize', updateGamesMetrics, { passive: true });
+        gamesScrollPos = track.scrollLeft;
+        lastFrameTime = performance.now();
+        requestAnimationFrame(renderFrame);
+      }
+
+      function renderFrame(now) {
+        if (!isTrackVisible) return;
+
+        // Delta time in seconds (clamped to 0.1s to prevent skips on background tabs)
+        const dt = Math.min((now - lastFrameTime) / 1000, 0.1);
+        lastFrameTime = now;
+
+        const modal = document.getElementById('product-modal');
+        const modalOpen = modal && !modal.classList.contains('hidden');
+
+        if (!isGamesPaused && !modalOpen && !isManualInteracting) {
+          if (gamesLoopDistance > 0) {
+            gamesScrollPos += scrollSpeedPixelsPerSecond * dt;
+            if (gamesScrollPos >= gamesLoopDistance) {
+              gamesScrollPos -= gamesLoopDistance;
+            }
+            track.scrollLeft = gamesScrollPos;
+          }
+        }
+
+        if (isTrackVisible) {
+          requestAnimationFrame(renderFrame);
+        }
+      }
+
+      // Sync user manual touch/mouse scroll with zero hitch
+      track.addEventListener('scroll', () => {
+        if (isManualInteracting) {
+          if (gamesLoopDistance > 0) {
+            if (track.scrollLeft >= gamesLoopDistance * 1.5) {
+              track.scrollLeft -= gamesLoopDistance;
+            } else if (track.scrollLeft <= 5) {
+              track.scrollLeft += gamesLoopDistance;
+            }
+          }
+          gamesScrollPos = track.scrollLeft;
+        }
+      }, { passive: true });
+
+      // Pause triggers
+      track.addEventListener('mouseenter', () => { window.pauseGamesScroll(); });
+      track.addEventListener('mouseleave', () => { 
+        gamesScrollPos = track.scrollLeft;
+        window.resumeGamesScroll(350); 
+      });
+      track.addEventListener('touchstart', () => { 
+        isManualInteracting = true;
+        window.pauseGamesScroll(); 
+      }, { passive: true });
+      track.addEventListener('touchend', () => { 
+        isManualInteracting = false;
+        gamesScrollPos = track.scrollLeft;
+        window.resumeGamesScroll(2500); 
+      });
+      track.addEventListener('focusin', () => { window.pauseGamesScroll(); });
+      track.addEventListener('focusout', () => { 
+        gamesScrollPos = track.scrollLeft;
+        window.resumeGamesScroll(800); 
+      });
+
+      // Defer execution using IntersectionObserver: only animate when in viewport!
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            const wasVisible = isTrackVisible;
+            isTrackVisible = entry.isIntersecting;
+            if (isTrackVisible) {
+              if (!isInitialized) {
+                setupClonesAndMetrics();
+              } else if (!wasVisible) {
+                lastFrameTime = performance.now();
+                requestAnimationFrame(renderFrame);
+              }
+            }
+          });
+        }, { rootMargin: '250px' });
+        observer.observe(track);
+      } else {
+        isTrackVisible = true;
+        setupClonesAndMetrics();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initScrollAnimations();
+      initHeroSlideshow();
+      // Start continuous smooth infinite auto-scroll on Games Catalog
+      initSmoothInfiniteScroll('games-scroll-track');
+    });
+  </script>
+</body>
+</html>

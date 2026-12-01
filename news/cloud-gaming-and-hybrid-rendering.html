@@ -1,17 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" class="bg-void text-slate-100 selection:bg-ochre selection:text-void scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Fonts: Preconnect & Non-Render-Blocking Stylesheet Loading -->
+  <!-- Fonts: Preconnect & Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
-  </noscript>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
 
   <!-- Google Tag Manager / Analytics (Deferred for Core Web Vitals) -->
@@ -40,7 +37,7 @@
       }
     })();
   </script>
-  <title>Cloud-Assisted Compute vs Local Hardware: The Current State of Streaming Games • Devlogs &amp; News | Mithila Games</title>
+  <title>Cloud-Assisted Compute vs Local Hardware: The Current State of Streaming Games // Devlogs &amp; News | Mithila Games</title>
   <meta name="description" content="How split-rendering architectures execute heavy physics and ray-traced lighting on remote cloud servers while maintaining zero-latency local input responses.">
   <meta name="keywords" content="cloud, streaming, rendering, future, hardware">
   <meta name="author" content="Mithila Games R&D">
@@ -48,7 +45,7 @@
   <link rel="canonical" href="https://mithilagames.com/news/cloud-gaming-and-hybrid-rendering.html">
   <link rel="icon" href="../public/assets/logo/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../public/assets/logo/apple-touch-icon.png">
-  <meta name="theme-color" content="#08090C">
+  <meta name="theme-color" content="#FAF6EE">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="article">
@@ -97,7 +94,7 @@
         "@type": "Organization",
         "name": "Mithila Games",
         "url": "https://mithilagames.com",
-        "logo": "https://mithilagames.com/public/assets/logo/logo_wide.svg"
+        "logo": "https://mithilagames.com/public/assets/logo/logo.svg"
       },
       "mainEntityOfPage": "https://mithilagames.com/news/cloud-gaming-and-hybrid-rendering.html",
       "keywords": "cloud, streaming, rendering, future, hardware"
@@ -137,137 +134,199 @@
       theme: {
         extend: {
           colors: {
-            void: '#08090C',
-            surface: '#0F1117',
-            panel: '#151821',
-            borderwire: '#232735',
-            ochre: '#E5A93C',
-            terracotta: '#D45B38',
-            lime: '#BBF451',
-            'slate-muted': '#B5B9C5',
+            ivory: {
+              DEFAULT: 'rgb(var(--rgb-ivory) / <alpha-value>)',
+              warm: 'rgb(var(--rgb-ivory-warm) / <alpha-value>)',
+              rule: 'rgb(var(--rgb-ivory-rule) / <alpha-value>)'
+            },
+            mithila: {
+              indigo: 'rgb(var(--rgb-indigo) / <alpha-value>)',
+              gold: '#FDBE11',
+              magenta: '#E8196A',
+              sage: '#5A7A56',
+              slate: 'rgb(var(--rgb-slate) / <alpha-value>)'
+            }
           },
           fontFamily: {
-            syne: ['Syne', 'sans-serif'],
-            sans: ['Work Sans', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
+            display: ['"Outfit"', '"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
           }
         }
       }
-    }
+    };
   </script>
   <link rel="stylesheet" href="../public/css/theme.css">
+  <style>
+    .mithila-double-border {
+      position: relative;
+      border: 1.5px solid rgb(var(--rgb-indigo) / 0.85);
+    }
+    .mithila-double-border::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgb(var(--rgb-indigo) / 0.28);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .btn-editorial {
+      transition: background-color 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-editorial:hover { transform: translateY(-1.5px); }
+  </style>
 </head>
-<body class="bg-void min-h-screen flex flex-col antialiased text-slate-200 selection:bg-ochre selection:text-void">
+<body class="bg-ivory text-mithila-indigo font-sans min-h-screen flex flex-col antialiased selection:bg-mithila-gold/40 selection:text-mithila-indigo">
 
   <!-- HEADER -->
-  <header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md border-b border-borderwire">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-      <a href="/" class="flex items-center gap-3 shrink-0 group">
-        <img src="../public/assets/logo/logo_wide.svg" alt="Mithila Games" width="164" height="30" class="h-6 sm:h-7 lg:h-8 w-auto group-hover:scale-105 transition-transform">
+  <!-- NAVIGATION HEADER (UNIFIED SYSTEM) -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-mithila-indigo/15">
+    <div class="max-w-[1200px] mx-auto px-5 sm:px-8 py-3.5 flex items-center justify-between gap-4">
+      
+      <!-- Left: Mithila Games Logo / Emblem + Wordmark -->
+      <a href="../" class="flex items-center gap-3 group focus:outline-none" aria-label="Mithila Games Home">
+        <div id="nav-emblem-mount" class="w-10 h-10 flex-shrink-0 transition-transform duration-500 group-hover:rotate-12">
+          <img src="../public/assets/logo/logo.svg" alt="Mithila Games Emblem" width="40" height="40" class="w-10 h-10 object-contain" />
+        </div>
+        <span class="font-display font-bold text-xl tracking-tight text-mithila-indigo">
+          Mithila Games
+        </span>
       </a>
-      <nav class="hidden md:flex items-center gap-1 font-syne uppercase text-xs tracking-wider shrink-0">
-        <a href="/" class="nav-game-tab">HOME</a>
-        <a href="../games.html" class="nav-game-tab">GAMES</a>
-        <a href="../store.html" class="nav-game-tab">SHOP</a>
-        <a href="../news.html" class="nav-game-tab active-tab">NEWS</a>
-        <a href="../about.html" class="nav-game-tab">ABOUT</a>
-        <a href="../connect.html" class="nav-game-tab">CONTACT</a>
-      </nav>
-      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
-        <a href="../news.html" class="game-btn game-btn-ochre px-3 sm:px-4 py-1.5 rounded-lg text-xs uppercase font-extrabold shadow-sm">
-          <span>ALL DEVLOGS</span>
+
+      <!-- Right: Navigation Links + Dispatch Modal Button -->
+      <div class="flex items-center gap-6 sm:gap-8">
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium" aria-label="Primary Navigation">
+          <a href="../games.html" class="text-mithila-indigo/80 hover:text-mithila-indigo transition-colors">Games</a>
+          <a href="../store.html" class="text-mithila-indigo/80 hover:text-mithila-indigo transition-colors">3D Tools</a>
+          <a href="../about.html" class="text-mithila-indigo/80 hover:text-mithila-indigo transition-colors">Studio</a>
+          <a href="../news.html" class="text-mithila-indigo font-bold border-b-2 border-mithila-magenta pb-0.5">News</a>
+          <a href="../connect.html" class="text-mithila-indigo/80 hover:text-mithila-indigo transition-colors">Contact</a>
+        </nav>
+
+        <a href="https://mithilagames.itch.io" target="_blank" rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-1.5 text-sm font-medium text-mithila-indigo border-b-2 border-mithila-magenta pb-0.5 hover:text-mithila-magenta transition-colors">
+          <span>itch.io</span>
+          <span aria-hidden="true" class="text-xs">↗</span>
         </a>
+
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-toggle" type="button" aria-label="Open Navigation Menu"
+          class="md:hidden p-2 text-mithila-indigo border border-mithila-indigo/25 hover:border-mithila-indigo transition-colors cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-ivory border-t border-mithila-indigo/15 px-5 py-4 space-y-3">
+      <a href="../games.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Games</a>
+      <a href="../store.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">3D Tools</a>
+      <a href="../about.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Studio</a>
+      <a href="../news.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-magenta font-bold">News</a>
+      <a href="../connect.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Contact</a>
+      <div class="pt-2 border-t border-mithila-indigo/10 flex items-center justify-between">
+        <a href="https://mithilagames.itch.io" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 text-sm font-medium text-mithila-magenta border-b-2 border-mithila-magenta pb-0.5">
+          <span>itch.io ↗</span>
+        </a>
+        <button type="button" onclick="openNewsletterModal()" class="text-xs font-mono text-mithila-indigo underline cursor-pointer">
+          Subscribe Dispatch
+        </button>
       </div>
     </div>
   </header>
 
   <!-- MAIN ARTICLE CONTAINER -->
-  <main class="flex-grow w-full max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-16">
+  <main class="flex-grow w-full max-w-4xl mx-auto px-5 sm:px-8 py-10 sm:py-16">
     
     <!-- Breadcrumb Navigation -->
-    <nav aria-label="Breadcrumb" class="mb-6 flex flex-wrap items-center gap-2 text-xs font-mono text-slate-400">
-      <a href="/" class="hover:text-ochre transition-colors">HOME</a>
+    <nav aria-label="Breadcrumb" class="mb-6 flex flex-wrap items-center gap-2 font-mono text-xs text-mithila-slate">
+      <a href="/" class="hover:text-mithila-indigo">HOME</a>
       <span>/</span>
-      <a href="../news.html" class="hover:text-ochre transition-colors">NEWS &amp; DEVLOGS</a>
+      <a href="../news.html" class="hover:text-mithila-indigo">NEWS &amp; DEVLOGS</a>
       <span>/</span>
-      <span class="text-ochre font-bold truncate max-w-xs sm:max-w-md">GAME NEWS & TRENDS</span>
+      <span class="text-mithila-magenta font-semibold truncate max-w-xs sm:max-w-md">GAME NEWS & TRENDS</span>
     </nav>
 
     <!-- Article Header -->
     <header class="space-y-4 mb-8">
-      <div class="flex flex-wrap items-center gap-2.5 text-xs font-mono">
-        <span class="game-sticker sticker-ochre text-[10px] font-bold">FUTURE TECH</span>
-        <span class="text-slate-400">2026-08-30</span>
-        <span class="text-borderwire">•</span>
-        <span class="text-ochre font-semibold">4 MIN READ</span>
+      <div class="flex flex-wrap items-center gap-2.5 font-mono text-xs">
+        <span class="px-2 py-0.5 bg-mithila-indigo text-ivory font-bold">FUTURE TECH</span>
+        <span class="text-mithila-slate">2026-08-30</span>
+        <span>·</span>
+        <span class="text-mithila-magenta font-semibold">4 MIN READ</span>
       </div>
 
-      <h1 class="font-syne font-black italic text-2xl sm:text-4xl lg:text-5xl text-white tracking-tight leading-tight uppercase">
+      <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-mithila-indigo tracking-tight leading-tight">
         Cloud-Assisted Compute vs Local Hardware: The Current State of Streaming Games
       </h1>
 
-      <div class="flex items-center gap-3 pt-2 text-xs font-mono text-slate-400 border-t border-borderwire/60">
-        <div class="w-8 h-8 rounded-full bg-panel border border-borderwire flex items-center justify-center text-ochre font-bold text-xs">
+      <div class="flex items-center gap-3 pt-3 text-xs font-mono text-mithila-slate border-t border-mithila-indigo/15">
+        <div class="w-8 h-8 bg-ivory-warm border border-mithila-indigo/30 flex items-center justify-center text-mithila-indigo font-bold text-xs">
           MG
         </div>
         <div>
-          <span class="text-white font-medium">Mithila Games R&D</span>
-          <span class="block text-[11px] text-slate-500">Mithila Games Studio</span>
+          <span class="text-mithila-indigo font-semibold">Mithila Games R&D</span>
+          <span class="block text-[11px] text-mithila-slate">Mithila Games Studio Dispatch</span>
         </div>
       </div>
     </header>
 
     <!-- Hero Article Image -->
-    <div class="rounded-2xl overflow-hidden border border-borderwire mb-10 shadow-2xl bg-surface aspect-video max-h-[480px]">
+    <div class="mithila-double-border overflow-hidden mb-10 bg-ivory aspect-video max-h-[480px]">
       <img src="../public/assets/images/news/cloud_hybrid_compute.svg" alt="Cloud-Assisted Compute vs Local Hardware: The Current State of Streaming Games" width="800" height="450" class="w-full h-full object-cover">
     </div>
 
     <!-- Summary Box -->
-    <div class="p-5 sm:p-6 rounded-xl bg-surface border-l-4 border-ochre border border-borderwire mb-10 text-sm sm:text-base text-slate-200 leading-relaxed font-sans">
+    <div class="p-6 bg-ivory-warm border-l-4 border-mithila-magenta border border-mithila-indigo/20 mb-10 text-base text-mithila-indigo leading-relaxed font-sans">
       <p class="font-medium">How split-rendering architectures execute heavy physics and ray-traced lighting on remote cloud servers while maintaining zero-latency local input responses.</p>
     </div>
 
     <!-- Article Content -->
-    <article class="prose prose-invert max-w-none font-sans text-sm sm:text-base text-slate-300 leading-relaxed space-y-6">
+    <article class="article-prose text-base leading-relaxed text-mithila-indigo space-y-6">
       <p class="mb-4">While pure video-streaming services continue to battle physical speed-of-light latency hurdles over cellular networks, <strong>hybrid rendering</strong> has emerged as the true compromise. Heavy atmospheric calculations and global visibility calculations execute in data centers, while local devices render responsive UI and immediate character motion.</p>
     </article>
 
     <!-- Tags Section -->
-    <div class="mt-12 pt-6 border-t border-borderwire flex flex-wrap items-center gap-2">
-      <span class="text-xs font-mono text-slate-400 uppercase font-bold mr-2">TOPICS:</span>
+    <div class="mt-12 pt-6 border-t border-mithila-indigo/15 flex flex-wrap items-center gap-2">
+      <span class="font-mono text-xs text-mithila-slate uppercase font-bold mr-2">TOPICS:</span>
       <span class="px-2.5 py-1 rounded bg-panel border border-borderwire text-xs font-mono text-slate-300">#cloud</span><span class="px-2.5 py-1 rounded bg-panel border border-borderwire text-xs font-mono text-slate-300">#streaming</span><span class="px-2.5 py-1 rounded bg-panel border border-borderwire text-xs font-mono text-slate-300">#rendering</span><span class="px-2.5 py-1 rounded bg-panel border border-borderwire text-xs font-mono text-slate-300">#future</span><span class="px-2.5 py-1 rounded bg-panel border border-borderwire text-xs font-mono text-slate-300">#hardware</span>
     </div>
 
     <!-- Author & Return Box -->
-    <div class="mt-12 bg-surface border border-borderwire rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6 shadow-xl">
+    <div class="mt-12 bg-ivory-warm border border-mithila-indigo/20 p-6 sm:p-8 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6">
       <div class="space-y-1">
-        <span class="text-xs font-mono text-ochre uppercase tracking-wider font-bold">TRANSMISSION CONCLUDED</span>
-        <h3 class="font-syne font-bold text-lg sm:text-xl text-white">More Studio Devlogs &amp; Technical Reports</h3>
-        <p class="text-xs text-slate-400">Explore tutorials on Godot 4, Blender 3D pipelines, GTA 6 architectural breakdowns, and anti-cheat.</p>
+        <span class="font-mono text-xs text-mithila-magenta uppercase font-bold tracking-wider">// DISPATCH CONCLUDED</span>
+        <h3 class="font-display font-bold text-lg sm:text-xl text-mithila-indigo">More Studio Devlogs &amp; Technical Reports</h3>
+        <p class="text-xs text-mithila-slate">Explore deep dives on Godot 4, Blender 3D pipelines, shaders, physics, and gameplay architecture.</p>
       </div>
-      <a href="../news.html" class="game-btn game-btn-ochre px-5 py-3 rounded-xl text-xs uppercase font-extrabold whitespace-nowrap shadow-md">
-        <span>VIEW ALL 44 DEVLOGS →</span>
+      <a href="../news.html" class="btn-editorial px-5 py-3 bg-mithila-indigo text-ivory font-mono text-xs uppercase font-bold tracking-wider whitespace-nowrap shadow-sm">
+        View All Devlogs &rarr;
       </a>
     </div>
 
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-surface/80 border-t border-borderwire py-10 text-xs font-mono text-slate-400">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+  <footer class="border-t border-mithila-indigo/15 bg-ivory py-10 px-5 sm:px-8 text-xs font-mono text-mithila-slate">
+    <div class="max-w-[1200px] mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
       <div class="flex items-center gap-3">
         <img src="../public/assets/logo/favicon.svg" alt="Mithila Games" width="20" height="20" class="w-5 h-5">
-        <span>© 2026 Mithila Games. Independent Game Studio.</span>
+        <span>&copy; 2026 Mithila Games. Independent Game Studio.</span>
       </div>
       <div class="flex flex-wrap gap-4 uppercase font-bold text-[11px]">
-        <a href="/" class="hover:text-white transition-colors">Home</a>
-        <a href="../games.html" class="hover:text-white transition-colors">Games</a>
-        <a href="../store.html" class="hover:text-white transition-colors">Shop</a>
-        <a href="../news.html" class="hover:text-white transition-colors">News</a>
-        <a href="../about.html" class="hover:text-white transition-colors">About</a>
-        <a href="../connect.html" class="hover:text-white transition-colors">Contact</a>
-        <a href="../privacy.html" class="hover:text-white transition-colors">Privacy</a>
-        <a href="../terms.html" class="hover:text-white transition-colors">Terms</a>
+        <a href="/" class="hover:text-mithila-indigo">Home</a>
+        <a href="../games.html" class="hover:text-mithila-indigo">Games</a>
+        <a href="../store.html" class="hover:text-mithila-indigo">Shop</a>
+        <a href="../news.html" class="hover:text-mithila-indigo">News</a>
+        <a href="../about.html" class="hover:text-mithila-indigo">About</a>
+        <a href="../connect.html" class="hover:text-mithila-indigo">Contact</a>
+        <a href="../privacy.html" class="hover:text-mithila-indigo">Privacy</a>
+        <a href="../terms.html" class="hover:text-mithila-indigo">Terms</a>
       </div>
     </div>
   </footer>

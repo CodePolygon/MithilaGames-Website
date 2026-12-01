@@ -1,213 +1,204 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-  <!-- Fonts: Preconnect & Non-Render-Blocking Stylesheet Loading -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
-  </noscript>
+  <meta charset="UTF-8" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divyanshu Priyadarshi — Profile &amp; Links | Mithila Games</title>
+  <meta name="description" content="Divyanshu Priyadarshi — Indie Game Developer, Technical Artist &amp; Founder of Mithila Games ." />
+  <link rel="canonical" href="https://mithilagames.com/Div.html" />
+  <link rel="icon" href="public/assets/logo/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="public/assets/logo/apple-touch-icon.png" />
+  <meta name="theme-color" content="#FAF6EE" />
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Google Tag Manager / Analytics (Deferred for Core Web Vitals) -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet" />
 
-    (function() {
-      var gtmLoaded = false;
-      function loadGTM() {
-        if (gtmLoaded) return;
-        gtmLoaded = true;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-TH89W6CP';
-        document.head.appendChild(s);
-      }
-      ['scroll', 'mousemove', 'touchstart', 'click', 'keydown'].forEach(function(evt) {
-        window.addEventListener(evt, loadGTM, { once: true, passive: true });
-      });
-      if (document.readyState === 'complete') {
-        setTimeout(loadGTM, 3500);
-      } else {
-        window.addEventListener('load', function() { setTimeout(loadGTM, 3500); });
-      }
-    })();
+  <!-- Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Divyanshu Priyadarshi",
+    "url": "https://mithilagames.com/Div.html",
+    "jobTitle": "Founder & Creative Director",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Mithila Games",
+      "url": "https://mithilagames.com"
+    },
+    "sameAs": [
+      "https://github.com/DivyanshuArch",
+      "https://x.com/3d_div",
+      "https://instagram.com/buildbydivyanshu",
+      "https://www.linkedin.com/in/itsjustdivyansh/"
+    ]
+  }
   </script>
-    <title>Divyanshu Priyadarshi — Profile & Links | Mithila Games</title>
-    <meta name="description" content="Divyanshu Priyadarshi — Indie Game Developer, Technical Artist & Founder of Mithila Games.">
-    <link rel="canonical" href="https://mithilagames.com/Div.html">
-    <link rel="icon" href="public/assets/logo/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="public/assets/logo/apple-touch-icon.png">
-    
-    <!-- Person Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Divyanshu Priyadarshi",
-      "url": "https://mithilagames.com/Div.html",
-      "jobTitle": "Founder & Creative Director",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Mithila Games",
-        "url": "https://mithilagames.com"
-      },
-      "sameAs": [
-        "https://github.com/3ddiv",
-        "https://x.com/3d_div"
-      ]
-    }
-    </script>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        /* Tech Grid Background pattern */
-        body {
-            background-color: #07080b;
-            background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-            background-size: 40px 40px;
-            overflow-x: hidden;
-            width: 100%;
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: {
+              DEFAULT: 'rgb(var(--rgb-ivory) / <alpha-value>)',
+              warm: 'rgb(var(--rgb-ivory-warm) / <alpha-value>)',
+              rule: 'rgb(var(--rgb-ivory-rule) / <alpha-value>)'
+            },
+            mithila: {
+              indigo: 'rgb(var(--rgb-indigo) / <alpha-value>)',
+              gold: '#FDBE11',
+              magenta: '#E8196A',
+              sage: '#5A7A56',
+              slate: 'rgb(var(--rgb-slate) / <alpha-value>)'
+            }
+          },
+          fontFamily: {
+            display: ['"Outfit"', '"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
         }
-    </style>
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --rgb-ivory: 11 17 30;
+      --rgb-ivory-warm: 19 28 48;
+      --rgb-ivory-rule: 38 52 80;
+      --rgb-indigo: 244 239 229;
+      --rgb-slate: 176 186 204;
+      --bg-ivory: #0B111E;
+      --bg-ivory-warm: #131C30;
+      --indigo: #F4EFE5;
+      --gold: #FDBE11;
+      --magenta: #E8196A;
+      --sage: #5A7A56;
+      --slate: #B0BACC;
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--indigo);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .mithila-double-border {
+      position: relative;
+      border: 1.5px solid rgb(var(--rgb-indigo) / 0.85);
+    }
+    .mithila-double-border::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgb(var(--rgb-indigo) / 0.28);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .btn-editorial {
+      transition: all 0.22s var(--ease-editorial);
+    }
+    .btn-editorial:hover {
+      transform: translateY(-1.5px);
+    }
+  </style>
 </head>
-<body class="text-zinc-100 min-h-screen flex flex-col justify-between font-sans selection:bg-amber-500 selection:text-black px-4 py-8 md:px-12">
+<body class="bg-ivory text-mithila-indigo min-h-screen flex flex-col justify-between selection:bg-mithila-gold/40 selection:text-mithila-indigo px-5 py-8 md:px-12">
 
-    <!-- Top Navigation Bar -->
-    <header class="w-full max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between border-b border-zinc-800/80 pb-6 mb-10 gap-4">
-        <div class="flex items-center space-x-3">
-            <div class="w-8 h-8 rounded bg-amber-500/10 border border-amber-500/40 flex items-center justify-center text-amber-400 font-mono text-xs font-bold">
-                DP
-            </div>
-            <span class="font-bold tracking-wider text-sm uppercase text-zinc-200">Divyanshu Priyadarshi</span>
+  <!-- Header -->
+  <header class="w-full max-w-4xl mx-auto flex items-center justify-between pb-6 border-b border-mithila-indigo/15">
+    <a href="/" class="flex items-center gap-3 group">
+      <div class="w-9 h-9 bg-mithila-indigo text-ivory font-mono font-bold flex items-center justify-center text-xs">
+        DP
+      </div>
+      <span class="font-display font-bold text-lg text-mithila-indigo">Divyanshu Priyadarshi</span>
+    </a>
+    <a href="/" class="text-xs font-mono font-semibold uppercase text-mithila-indigo border-b border-mithila-magenta pb-0.5 hover:text-mithila-magenta transition-colors">
+      &larr; Return to Studio Home
+    </a>
+  </header>
+
+  <!-- Main Container -->
+  <main class="w-full max-w-4xl mx-auto space-y-8 my-10">
+    
+    <!-- Title -->
+    <div class="space-y-3">
+      <div class="inline-flex items-center gap-2 font-mono text-xs text-mithila-slate uppercase tracking-wider">
+        <span class="w-2.5 h-2.5 bg-mithila-magenta"></span>
+        <span>CREATOR DOSSIER &amp; DIRECT LINKS</span>
+      </div>
+      <h1 class="font-display font-extrabold text-4xl sm:text-5xl text-mithila-indigo tracking-tight">
+        Divyanshu Priyadarshi
+      </h1>
+      <p class="text-base sm:text-lg text-mithila-slate max-w-2xl leading-relaxed">
+        Founder &amp; Creative Director at Mithila Games. Builder across game programming, real-time shaders, and procedural Blender pipelines .
+      </p>
+    </div>
+
+    <!-- Overview Card -->
+    <div class="mithila-double-border bg-ivory p-6 sm:p-8 space-y-5">
+      <div class="relative z-10 flex flex-col sm:flex-row items-center sm:items-start gap-6">
+        <div class="w-32 h-32 sm:w-40 sm:h-40 flex-shrink-0 border-2 border-mithila-indigo bg-ivory-warm p-1 shadow-md">
+          <img src="public/assets/images/divyanshu.webp" alt="Divyanshu Priyadarshi" class="w-full h-full object-cover filter grayscale" />
         </div>
-        <nav class="flex flex-wrap items-center justify-center gap-6 text-xs uppercase tracking-widest text-zinc-400 font-medium">
-            <a href="https://mithilagames.com/" target="_blank" class="hover:text-amber-400 transition-colors">Mithila Games</a>
-
-        </nav>
-    </header>
-
-    <!-- Main Container -->
-    <main class="w-full max-w-4xl mx-auto flex flex-col space-y-8 my-auto">
-
-        <!-- Hero Section -->
-        <div class="space-y-3">
-            <span class="text-xs font-mono uppercase tracking-widest text-amber-400">DIRECTOR PROFILE & LINKS</span>
-            <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-white">
-                Divyanshu Priyadarshi
-            </h1>
-            <p class="text-zinc-400 text-sm md:text-base max-w-2xl leading-relaxed">
-                Founder, Creative Director & Technical Artist crafting interactive experiences, video games, and 3D tools at Mithila Games.
-            </p>
+        <div class="space-y-3 text-center sm:text-left">
+          <span class="font-mono text-xs text-mithila-magenta font-semibold uppercase tracking-wider">01 // CREATIVE DIRECTION</span>
+          <h2 class="font-display font-bold text-2xl text-mithila-indigo">Hands-On Indie Game Architecture</h2>
+          <p class="text-sm text-mithila-slate leading-relaxed">
+            Operating across game design, physics engines, low-poly 3D art, and custom Blender tooling. Spearheading titles like <em>T R L</em>, <em>Wings of Paper</em>, and <em>DepthDrive</em>, alongside the <em>Haircards</em> and <em>VertShade</em> utilities.
+          </p>
         </div>
+      </div>
+    </div>
 
-        <!-- Main Grid Card Section -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            
-            <!-- Left Info Panel (2 cols) -->
-            <div class="md:col-span-2 bg-zinc-900/40 border border-zinc-800/80 rounded-xl p-6 relative backdrop-blur-sm flex flex-col justify-between space-y-6">
-                <div class="absolute top-0 left-0 w-2 h-2 border-t-2 border-l-2 border-amber-500"></div>
-                <div class="absolute top-0 right-0 w-2 h-2 border-t-2 border-r-2 border-amber-500"></div>
-                <div class="absolute bottom-0 left-0 w-2 h-2 border-b-2 border-l-2 border-amber-500"></div>
-                <div class="absolute bottom-0 right-0 w-2 h-2 border-b-2 border-r-2 border-amber-500"></div>
+    <!-- Links Grid -->
+    <div class="space-y-4">
+      <div class="font-mono text-xs font-semibold text-mithila-slate uppercase tracking-wider">
+        OFFICIAL COMMUNICATION &amp; PLATFORMS
+      </div>
 
-                <div class="space-y-3">
-                    <span class="text-[10px] font-mono uppercase tracking-widest text-amber-500/80">01 • LEADERSHIP</span>
-                    <h2 class="text-xl font-bold text-zinc-100">Divyanshu Priyadarshi</h2>
-                    <p class="text-xs md:text-sm text-zinc-300 leading-relaxed">
-                        Founder & Creative Director at Mithila Games.
-                        
-                    </p>
-                </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-xs">
+        <a href="https://mithilagames.com/" class="p-4 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo flex items-center justify-between transition-colors">
+          <span class="font-bold text-mithila-indigo">Mithila Games Studio</span>
+          <span>&rarr;</span>
+        </a>
+        <a href="https://www.linkedin.com/in/itsjustdivyansh/" target="_blank" rel="noopener noreferrer" class="p-4 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo flex items-center justify-between transition-colors">
+          <span class="font-bold text-mithila-indigo">LinkedIn Profile</span>
+          <span>↗</span>
+        </a>
+        <a href="https://instagram.com/buildbydivyanshu" target="_blank" rel="noopener noreferrer" class="p-4 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo flex items-center justify-between transition-colors">
+          <span class="font-bold text-mithila-indigo">Instagram (@buildbydivyanshu)</span>
+          <span>↗</span>
+        </a>
+        <a href="https://github.com/DivyanshuArch" target="_blank" rel="noopener noreferrer" class="p-4 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo flex items-center justify-between transition-colors">
+          <span class="font-bold text-mithila-indigo">GitHub (@DivyanshuArch)</span>
+          <span>↗</span>
+        </a>
+        <a href="https://x.com/3d_div" target="_blank" rel="noopener noreferrer" class="p-4 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo flex items-center justify-between transition-colors">
+          <span class="font-bold text-mithila-indigo">X / Twitter (@3d_div)</span>
+          <span>↗</span>
+        </a>
+        <a href="tel:+918229880069" class="p-4 bg-ivory-warm border border-mithila-indigo/25 hover:border-mithila-indigo flex items-center justify-between transition-colors">
+          <span class="font-bold text-mithila-indigo">Direct Phone: +91 8229880069</span>
+          <span>📞</span>
+        </a>
+      </div>
+    </div>
 
-                <!-- Tech & Specs Bar -->
-                <div class="pt-4 border-t border-zinc-800/60 font-mono text-[11px] text-amber-400/90 tracking-wider">
-                   
-                </div>
-            </div>
+  </main>
 
-            <!-- Right Badge Card (1 col) -->
-            <div class="bg-zinc-900/60 border border-zinc-800/80 rounded-xl p-6 relative backdrop-blur-sm flex flex-col justify-center items-center text-center space-y-3">
-                <div class="w-14 h-14 rounded-lg bg-amber-500/10 border border-amber-500/40 flex items-center justify-center text-amber-400 font-mono text-lg font-bold shadow-inner">
-                    DIV
-                </div>
-                <div>
-                    <h3 class="text-sm font-bold text-white">Creative Director</h3>
-                    <p class="text-xs text-zinc-400 mt-0.5">Mithila Games</p>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- Social & External Links Section -->
-        <div id="links" class="space-y-4 pt-4">
-            <div class="flex items-center justify-between">
-                <h3 class="text-xs font-mono uppercase tracking-widest text-zinc-400">NETWORK & CHANNELS</h3>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <!-- Mithila Games Website -->
-                <a href="https://mithilagames.com/" target="_blank" class="flex items-center justify-between p-4 rounded-xl bg-zinc-900/50 border border-zinc-800 hover:border-amber-500/50 hover:bg-zinc-800/50 transition-all group">
-                    <div class="flex items-center space-x-3">
-                        <div class="w-8 h-8 rounded bg-zinc-800 flex items-center justify-center text-zinc-300 group-hover:text-amber-400 transition-colors">
-                            <i class="fa-solid fa-globe text-sm"></i>
-                        </div>
-                        <span class="text-sm font-medium text-zinc-200">Mithila Games Studio</span>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-600 group-hover:text-amber-400 transition-colors"></i>
-                </a>
-
-                <!-- LinkedIn -->
-                <a href="https://www.linkedin.com/in/itsjustdivyansh/" target="_blank" class="flex items-center justify-between p-4 rounded-xl bg-zinc-900/50 border border-zinc-800 hover:border-amber-500/50 hover:bg-zinc-800/50 transition-all group">
-                    <div class="flex items-center space-x-3">
-                        <div class="w-8 h-8 rounded bg-zinc-800 flex items-center justify-center text-zinc-300 group-hover:text-blue-400 transition-colors">
-                            <i class="fa-brands fa-linkedin-in text-sm"></i>
-                        </div>
-                        <span class="text-sm font-medium text-zinc-200">LinkedIn Network</span>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-600 group-hover:text-amber-400 transition-colors"></i>
-                </a>
-
-                <!-- Instagram -->
-                <a href="https://instagram.com/buildbydivyanshu" target="_blank" class="flex items-center justify-between p-4 rounded-xl bg-zinc-900/50 border border-zinc-800 hover:border-amber-500/50 hover:bg-zinc-800/50 transition-all group">
-                    <div class="flex items-center space-x-3">
-                        <div class="w-8 h-8 rounded bg-zinc-800 flex items-center justify-center text-zinc-300 group-hover:text-pink-400 transition-colors">
-                            <i class="fa-brands fa-instagram text-sm"></i>
-                        </div>
-                        <span class="text-sm font-medium text-zinc-200">Instagram (@buildbydivyanshu)</span>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-600 group-hover:text-amber-400 transition-colors"></i>
-                </a>
-
-                <!-- GitHub (Placeholder ready to use) -->
-                <a href="https://github.com/divyanshuarch" target="_blank" class="flex items-center justify-between p-4 rounded-xl bg-zinc-900/50 border border-zinc-800 hover:border-amber-500/50 hover:bg-zinc-800/50 transition-all group">
-                    <div class="flex items-center space-x-3">
-                        <div class="w-8 h-8 rounded bg-zinc-800 flex items-center justify-center text-zinc-300 group-hover:text-amber-400 transition-colors">
-                            <i class="fa-brands fa-github text-sm"></i>
-                        </div>
-                        <span class="text-sm font-medium text-zinc-200">GitHub Repositories</span>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-zinc-600 group-hover:text-amber-400 transition-colors"></i>
-                </a>
-            </div>
-        </div>
-
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="w-full max-w-5xl mx-auto mt-16 pt-6 border-t border-zinc-900 text-center text-xs text-zinc-600 font-mono">
-        <p>© 2026 Divyanshu Priyadarshi. All rights reserved.</p>
-    </footer>
+  <!-- Footer -->
+  <footer class="w-full max-w-4xl mx-auto pt-6 border-t border-mithila-indigo/15 text-center text-xs font-mono text-mithila-slate">
+    <p>&copy; 2026 Divyanshu Priyadarshi. All rights reserved.</p>
+  </footer>
 
 </body>
 </html>

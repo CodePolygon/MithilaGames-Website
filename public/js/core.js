@@ -8,16 +8,16 @@
   window.ensureImageViewer = function () {
     if (document.getElementById('image-viewer-modal')) return;
     const viewerHtml = `
-      <div id="image-viewer-modal" class="fixed inset-0 z-[100] bg-void/95 backdrop-blur-xl hidden flex-col justify-between select-none" onclick="closeImageViewer()">
+      <div id="image-viewer-modal" class="fixed inset-0 z-[100] bg-ivory/95 backdrop-blur-xl hidden flex-col justify-between select-none" onclick="closeImageViewer()">
         <!-- Top Navigation Header -->
-        <div class="px-4 sm:px-6 py-4 border-b border-borderwire bg-surface/90 flex items-center justify-between gap-4 shrink-0" onclick="event.stopPropagation()">
+        <div class="px-4 sm:px-6 py-4 border-b border-mithila-indigo/20 bg-ivory-warm/95 flex items-center justify-between gap-4 shrink-0" onclick="event.stopPropagation()">
           <div class="flex items-center gap-3 text-xs overflow-hidden">
-            <span class="text-xs font-semibold text-ochre">Preview</span>
-            <span class="text-borderwire hidden sm:inline">|</span>
-            <span id="iv-title" class="text-white truncate font-medium"></span>
+            <span class="text-xs font-semibold text-mithila-magenta">Preview</span>
+            <span class="text-mithila-indigo/25 hidden sm:inline">|</span>
+            <span id="iv-title" class="text-mithila-indigo truncate font-medium"></span>
           </div>
           <div class="flex items-center gap-3 shrink-0 font-mono text-xs">
-            <span id="iv-counter" class="px-2.5 py-1 bg-panel border border-borderwire text-slate-muted text-[11px] tracking-wider font-semibold">
+            <span id="iv-counter" class="px-2.5 py-1 bg-ivory border border-mithila-indigo/25 text-mithila-slate text-[11px] tracking-wider font-semibold">
               01 / 01
             </span>
             <button 
@@ -28,7 +28,7 @@
               title="Close (Esc)"
             >
               <span>✕</span>
-              <span class="hidden sm:inline text-[10px] text-ochre font-bold">ESC</span>
+              <span class="hidden sm:inline text-[10px] text-mithila-magenta font-bold">ESC</span>
             </button>
           </div>
         </div>
@@ -38,7 +38,7 @@
             type="button" 
             id="iv-prev-btn" 
             onclick="prevImageViewer()" 
-            class="absolute left-3 sm:left-6 z-10 w-11 h-11 sm:w-14 sm:h-14 rounded bg-surface/90 border border-borderwire hover:border-ochre text-white hover:text-ochre text-2xl flex items-center justify-center transition-all backdrop-blur-md shadow-xl disabled:opacity-20 disabled:pointer-events-none"
+            class="absolute left-3 sm:left-6 z-10 w-11 h-11 sm:w-14 sm:h-14 rounded bg-surface/90 border border-borderwire hover:border-ochre text-white hover:text-mithila-magenta text-2xl flex items-center justify-center transition-all backdrop-blur-md shadow-xl disabled:opacity-20 disabled:pointer-events-none"
             aria-label="Previous image"
             title="Previous (←)"
           >‹</button>
@@ -47,7 +47,7 @@
               id="iv-main-img" 
               src="" 
               alt="Expanded Preview" 
-              class="max-w-[92vw] max-h-[68vh] sm:max-h-[74vh] w-auto h-auto object-contain border border-borderwire shadow-2xl rounded-sm transition-all duration-200"
+              class="max-w-[92vw] max-h-[68vh] sm:max-h-[74vh] w-auto h-auto object-contain border border-mithila-indigo/25 shadow-2xl rounded-sm transition-all duration-200"
               onclick="event.stopPropagation()"
             >
           </div>
@@ -55,15 +55,15 @@
             type="button" 
             id="iv-next-btn" 
             onclick="nextImageViewer()" 
-            class="absolute right-3 sm:right-6 z-10 w-11 h-11 sm:w-14 sm:h-14 rounded bg-surface/90 border border-borderwire hover:border-ochre text-white hover:text-ochre text-2xl flex items-center justify-center transition-all backdrop-blur-md shadow-xl disabled:opacity-20 disabled:pointer-events-none"
+            class="absolute right-3 sm:right-6 z-10 w-11 h-11 sm:w-14 sm:h-14 rounded bg-surface/90 border border-borderwire hover:border-ochre text-white hover:text-mithila-magenta text-2xl flex items-center justify-center transition-all backdrop-blur-md shadow-xl disabled:opacity-20 disabled:pointer-events-none"
             aria-label="Next image"
             title="Next (→)"
           >›</button>
         </div>
         <!-- Bottom Bar: Thumbnails & Keyboard Guide -->
-        <div class="px-4 sm:px-6 py-3 border-t border-borderwire bg-surface/90 shrink-0 space-y-2" onclick="event.stopPropagation()">
+        <div class="px-4 sm:px-6 py-3 border-t border-mithila-indigo/20 bg-ivory-warm/95 shrink-0 space-y-2" onclick="event.stopPropagation()">
           <div id="iv-thumbnails" class="flex items-center justify-center gap-2 overflow-x-auto no-scrollbar py-1"></div>
-          <div class="flex flex-col sm:flex-row justify-between items-center text-[10px] font-mono text-slate-muted gap-1 text-center sm:text-left">
+          <div class="flex flex-col sm:flex-row justify-between items-center text-[10px] font-mono text-mithila-slate gap-1 text-center sm:text-left">
             <span class="hidden sm:inline">NAVIGATE: [← / →] ARROW KEYS</span>
             <span class="sm:hidden">SWIPE OR USE ARROWS</span>
             <span>CLICK OUTSIDE OR PRESS [ESC] TO DISMISS</span>
@@ -257,9 +257,9 @@
       const thumbs = galleryContainer.querySelectorAll('[data-thumb-idx]');
       thumbs.forEach((th, idx) => {
         if (idx === gallery.currentIndex) {
-          th.className = 'w-20 h-14 sm:w-24 sm:h-16 shrink-0 rounded-lg overflow-hidden border-2 border-lime scale-105 opacity-100 transition-all shadow-md';
+          th.className = 'w-20 h-14 sm:w-24 sm:h-16 shrink-0 overflow-hidden border-2 border-mithila-magenta opacity-100 transition-all shadow-sm cursor-pointer';
         } else {
-          th.className = 'w-20 h-14 sm:w-24 sm:h-16 shrink-0 rounded-lg overflow-hidden border-2 border-borderwire opacity-60 hover:opacity-100 hover:border-slate-400 transition-all';
+          th.className = 'w-20 h-14 sm:w-24 sm:h-16 shrink-0 overflow-hidden border-2 border-mithila-indigo/25 opacity-60 hover:opacity-100 hover:border-mithila-indigo transition-all cursor-pointer';
         }
       });
     }
@@ -272,35 +272,65 @@
     if (!gallery || gallery.images.length === 0) return;
     window.openImageViewer(gallery.images, gallery.currentIndex, gallery.title);
   };
-  window.openProductModal = function (item, updateUrl = true) {
-    let modal = document.getElementById('product-modal');
+    window.openProductModal = function (item, updateUrl = true) {
+    if (!item) return;
+    const modal = document.getElementById('product-modal');
     if (!modal) return;
-    const img = document.getElementById('modal-item-img');
-    const title = document.getElementById('modal-item-title');
-    const category = document.getElementById('modal-item-category');
-    const price = document.getElementById('modal-item-price');
-    const desc = document.getElementById('modal-item-desc');
-    const specs = document.getElementById('modal-item-specs');
-    const downloadBtn = document.getElementById('modal-item-download');
+
+    // Resolve full data from GAMES_DATA or SHOP_DATA if a partial object or ID string was passed
+    let fullData = typeof item === 'string' ? { id: item } : item;
+    if (window.GAMES_DATA) {
+      const match = window.GAMES_DATA.find(g =>
+        g.id === fullData.id ||
+        g.id === `game-${fullData.id}` ||
+        (g.title && fullData.title && g.title.toLowerCase() === fullData.title.toLowerCase())
+      );
+      if (match) fullData = { ...match, ...fullData };
+    }
+    if (window.SHOP_DATA && (!fullData.specs || fullData.specs.length === 0 || !fullData.images)) {
+      const match = window.SHOP_DATA.find(p =>
+        p.id === fullData.id ||
+        p.id.toLowerCase() === String(fullData.id || '').toLowerCase() ||
+        (p.title && fullData.title && p.title.toLowerCase() === fullData.title.toLowerCase())
+      );
+      if (match) fullData = { ...match, ...fullData };
+    }
+
+    const titleEl = document.getElementById('modal-item-title');
+    const navTitleEl = document.getElementById('modal-item-nav-title');
+    const badgeEl = document.getElementById('modal-item-badge');
+    const platformEl = document.getElementById('modal-item-platform');
+    const categoryEl = document.getElementById('modal-item-category');
+    const imgEl = document.getElementById('modal-item-img');
+    const shortDescEl = document.getElementById('modal-item-short-desc');
+    const descEl = document.getElementById('modal-item-desc');
+    const specsEl = document.getElementById('modal-item-specs');
+    const priceEl = document.getElementById('modal-item-price');
+    const downloadBtn = document.getElementById('modal-item-download') || document.getElementById('modal-item-play-btn') || document.getElementById('modal-item-download-btn');
+
+    // Gallery setup
     let images = [];
-    if (item.images && Array.isArray(item.images) && item.images.length > 0) {
-      images = item.images.filter(Boolean);
-    } else if (item.image) {
-      images = [item.image];
+    if (fullData.images && Array.isArray(fullData.images) && fullData.images.length > 0) {
+      images = fullData.images.filter(Boolean);
+    } else if (fullData.image) {
+      images = [fullData.image];
     }
     window.activeModalItemGallery = {
       images: images,
       currentIndex: 0,
-      title: item.title || 'Product Showcase'
+      title: fullData.title || 'Product Showcase'
     };
-    if (img) {
-      img.src = images[0] || '';
-      img.alt = item.title || 'Product Image';
+
+    if (imgEl) {
+      imgEl.src = images[0] || '';
+      imgEl.alt = fullData.title || 'Mithila Games';
     }
+
     const counterEl = document.getElementById('modal-item-img-counter');
     const prevBtn = document.getElementById('modal-item-prev-btn');
     const nextBtn = document.getElementById('modal-item-next-btn');
     const galleryContainer = document.getElementById('modal-item-gallery');
+
     if (counterEl) {
       if (images.length > 1) {
         counterEl.classList.remove('hidden');
@@ -326,12 +356,11 @@
       if (images.length > 1) {
         galleryContainer.classList.remove('hidden');
         galleryContainer.innerHTML = images.map((src, idx) => `
-          <button 
-            type="button" 
+          <button
+            type="button"
             data-thumb-idx="${idx}"
             onclick="setModalItemImageIndex(${idx})"
-            onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
-            class="w-20 h-14 sm:w-24 sm:h-16 shrink-0 rounded-lg overflow-hidden border-2 transition-all cursor-pointer ${idx === 0 ? 'border-lime scale-105 opacity-100 shadow-md' : 'border-borderwire opacity-60 hover:opacity-100 hover:border-slate-400'}"
+            class="w-20 h-14 sm:w-24 sm:h-16 shrink-0 overflow-hidden border-2 transition-all cursor-pointer ${idx === 0 ? 'border-mithila-magenta opacity-100 shadow-sm' : 'border-mithila-indigo/25 opacity-60 hover:opacity-100 hover:border-mithila-indigo'}"
             aria-label="Thumbnail ${idx + 1}"
           >
             <img src="${src}" alt="Gallery ${idx + 1}" class="w-full h-full object-cover">
@@ -342,82 +371,96 @@
         galleryContainer.innerHTML = '';
       }
     }
-    if (title) title.textContent = item.title || '';
-    const navTitle = document.getElementById('modal-item-nav-title');
-    if (navTitle) navTitle.textContent = item.title || '';
-    if (category) category.textContent = item.categoryLabel || item.category || 'ASSET';
-    if (price) price.textContent = item.price || 'FREE';
-    const badgeEl = document.getElementById('modal-item-badge');
+
+    if (titleEl) titleEl.textContent = fullData.title || '';
+    if (navTitleEl) navTitleEl.textContent = fullData.title || '';
+
     if (badgeEl) {
-      if (item.badge) {
-        badgeEl.textContent = item.badge;
-        badgeEl.classList.remove('hidden');
-      } else {
-        badgeEl.classList.add('hidden');
-      }
+      badgeEl.textContent = fullData.badge || fullData.status || 'AVAILABLE';
+      badgeEl.classList.remove('hidden');
     }
-    const platformEl = document.getElementById('modal-item-platform');
+
+    const catPlatformText = fullData.categoryLabel || fullData.category || (fullData.platform ? `${fullData.platform}${fullData.genre ? ' · ' + fullData.genre : ''}` : (fullData.genre || 'Independent'));
     if (platformEl) {
-      const platformText = item.platform || (item.engine ? `${item.engine}` : '');
-      if (platformText) {
-        platformEl.textContent = platformText;
-        platformEl.classList.remove('hidden');
-      } else {
-        platformEl.classList.add('hidden');
-      }
+      platformEl.textContent = catPlatformText;
+      platformEl.classList.remove('hidden');
     }
-    const shortDescEl = document.getElementById('modal-item-short-desc');
+    if (categoryEl) {
+      categoryEl.textContent = catPlatformText;
+    }
+
     if (shortDescEl) {
-      if (item.shortDesc) {
-        shortDescEl.textContent = `"${item.shortDesc}"`;
+      if (fullData.shortDesc && fullData.fullDesc && fullData.shortDesc !== fullData.fullDesc) {
+        shortDescEl.textContent = fullData.shortDesc;
         shortDescEl.classList.remove('hidden');
       } else {
         shortDescEl.classList.add('hidden');
       }
     }
-    if (desc) {
-      const fullText = item.fullDesc || item.shortDesc || item.description || '';
+
+    if (descEl) {
+      const fullText = fullData.fullDesc || fullData.desc || fullData.shortDesc || fullData.description || '';
       if (fullText.includes('<') && fullText.includes('>')) {
-        desc.innerHTML = fullText;
+        descEl.innerHTML = fullText;
       } else {
-        desc.innerHTML = fullText.split('\n\n').map(p => `<p>${p}</p>`).join('');
+        descEl.innerHTML = fullText.split('\n\n').map(p => `<p>${p}</p>`).join('');
       }
     }
-    if (specs) {
-      if (item.specs && item.specs.length > 0) {
-        specs.innerHTML = item.specs.map(s => `
-          <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline py-1.5 border-b border-borderwire/60 text-xs font-mono gap-0.5 sm:gap-4">
-            <span class="text-slate-muted shrink-0">${s.label}:</span>
-            <span class="text-white font-semibold sm:text-right break-words">${s.value}</span>
-          </div>
-        `).join('');
-        specs.classList.remove('hidden');
+
+    if (specsEl) {
+      let specItems = [];
+      if (fullData.specs && Array.isArray(fullData.specs) && fullData.specs.length > 0) {
+        specItems = fullData.specs;
+      } else if (typeof fullData.specs === 'string') {
+        specItems = [{ label: 'SPECS', value: fullData.specs }];
       } else {
-        specs.classList.add('hidden');
+        if (fullData.platform || fullData.platforms) specItems.push({ label: 'PLATFORM', value: fullData.platform || fullData.platforms });
+        if (fullData.tech || fullData.engine) specItems.push({ label: 'ENGINE / TECH', value: fullData.tech || fullData.engine });
+        if (fullData.genre || fullData.category) specItems.push({ label: 'CATEGORY', value: fullData.genre || fullData.category });
+        if (fullData.badge || fullData.status) specItems.push({ label: 'STATUS', value: fullData.badge || fullData.status });
+        specItems.push({ label: 'STUDIO', value: 'Mithila Games' });
       }
+      specsEl.innerHTML = specItems.map(s => `
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline py-1.5 border-b border-mithila-indigo/15 text-xs font-mono gap-0.5 sm:gap-4">
+          <span class="text-mithila-slate shrink-0">${s.label || 'SPEC'}:</span>
+          <span class="text-mithila-indigo font-semibold sm:text-right break-words">${s.value}</span>
+        </div>
+      `).join('');
+      specsEl.classList.remove('hidden');
     }
+
+    if (priceEl) priceEl.textContent = fullData.price || 'FREE ACCESS';
+
     if (downloadBtn) {
-      downloadBtn.href = item.downloadUrl || '#';
-      const labelText = item.downloadText || 'DOWNLOAD PRODUCT';
-      downloadBtn.innerHTML = `<span>${labelText}</span> <span class="text-xs">→</span>`;
-      if (item.downloadUrl && item.downloadUrl.startsWith('http')) {
+      const targetUrl = fullData.links?.itch || fullData.links?.playStore || fullData.downloadUrl || fullData.storeUrl || 'https://mithilagames.itch.io';
+      downloadBtn.href = targetUrl;
+      const isPlayStore = targetUrl.includes('play.google.com');
+      const labelText = fullData.downloadText || (isPlayStore ? 'Download on Google Play ↗' : 'Launch / Download ↗');
+      downloadBtn.innerHTML = `<span>${labelText.replace(/\s*↗$/, '')}</span><span aria-hidden="true">↗</span>`;
+      if (targetUrl.startsWith('http')) {
         downloadBtn.target = '_blank';
+        downloadBtn.rel = 'noopener noreferrer';
       } else {
         downloadBtn.removeAttribute('target');
       }
     }
-    if (updateUrl && item.id) {
+
+    // Deep link URL update (?item=id)
+    if (updateUrl && fullData.id) {
       const url = new URL(window.location);
-      url.searchParams.set('item', item.id);
-      window.history.pushState({ modalOpen: true, itemId: item.id }, '', url);
+      url.searchParams.set('item', fullData.id);
+      window.history.pushState({ modalOpen: true, itemId: fullData.id }, '', url);
     }
+
     const itemImgContainer = document.getElementById('modal-item-img-container');
     if (itemImgContainer && !itemImgContainer._hasSwipe && typeof window.addSwipeListener === 'function') {
       itemImgContainer._hasSwipe = true;
       window.addSwipeListener(itemImgContainer, () => window.stepModalItemImage(1), () => window.stepModalItemImage(-1));
     }
+
     window.showGameModal(modal);
   };
+
   window.closeProductModal = function (updateUrl = true) {
     window.hideGameModal('product-modal');
     if (updateUrl) {
@@ -428,6 +471,7 @@
       }
     }
   };
+
   window.copyItemUrl = function () {
     const currentUrl = window.location.href;
     navigator.clipboard.writeText(currentUrl).then(() => {
@@ -439,21 +483,22 @@
       }
     });
   };
-  window.checkDeepLinkItem = function () {
+    window.checkDeepLinkItem = function () {
     const params = new URLSearchParams(window.location.search);
     const itemId = params.get('item');
     if (!itemId) return;
+    const cleanId = itemId.replace(/^game-/, '');
     let matchedItem = null;
     if (window.GAMES_DATA) {
-      matchedItem = window.GAMES_DATA.find(g => g.id === itemId);
+      matchedItem = window.GAMES_DATA.find(g => g.id === itemId || g.id === `game-${cleanId}` || g.id === cleanId);
     }
     if (!matchedItem && window.SHOP_DATA) {
-      matchedItem = window.SHOP_DATA.find(p => p.id === itemId);
+      matchedItem = window.SHOP_DATA.find(p => p.id === itemId || p.id.toLowerCase() === itemId.toLowerCase() || p.id === cleanId);
     }
     if (matchedItem) {
       setTimeout(() => {
         window.openProductModal(matchedItem, false);
-      }, 150);
+      }, 120);
     }
   };
   window.ensureNewsletterModal = function () {
@@ -468,7 +513,7 @@
           <div class="hud-corner hud-corner-br"></div>
           <div class="flex justify-between items-start pb-3 border-b border-borderwire">
             <div>
-              <span class="text-xs font-semibold text-ochre uppercase tracking-wider">Mithila Games</span>
+              <span class="text-xs font-semibold text-mithila-magenta uppercase tracking-wider">Mithila Games</span>
               <h2 class="font-syne font-black italic text-xl sm:text-2xl text-white uppercase mt-0.5">Subscribe to Updates</h2>
             </div>
             <button type="button" onclick="closeNewsletterModal()" onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');" class="w-8 h-8 rounded-lg bg-panel border border-borderwire hover:border-ochre flex items-center justify-center text-slate-400 hover:text-white transition-all cursor-pointer font-bold" aria-label="Close modal">✕</button>
@@ -494,7 +539,7 @@
             >
               <span>TRANSMIT SUBSCRIPTION →</span>
             </button>
-            <div id="subscriber-status" class="hidden p-3 rounded-lg bg-void border border-ochre/40 text-ochre text-xs"></div>
+            <div id="subscriber-status" class="hidden p-3 rounded-lg bg-void border border-ochre/40 text-mithila-magenta text-xs"></div>
           </form>
         </div>
       </div>
@@ -888,12 +933,12 @@
   }
   function initSfxBindings() {
     document.addEventListener('mouseenter', (e) => {
-      if (e.target.closest('button, a, .game-btn, .studio-card, .news-filter-pill, .shop-filter-pill')) {
+      if (e.target && typeof e.target.closest === 'function' && e.target.closest('button, a, .game-btn, .studio-card, .news-filter-pill, .shop-filter-pill')) {
         window.playGameSfx('hover');
       }
     }, true);
     document.addEventListener('click', (e) => {
-      if (e.target.closest('button, a, .game-btn, .news-filter-pill, .shop-filter-pill')) {
+      if (e.target && typeof e.target.closest === 'function' && e.target.closest('button, a, .game-btn, .news-filter-pill, .shop-filter-pill')) {
         window.playGameSfx('click');
       }
     }, true);

@@ -30,9 +30,9 @@
       <image:caption>Take flight in a peaceful low-poly 3D world by Mithila Games</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://mithilagames.com/content/post_bounce/cover.webp</image:loc>
-      <image:title>Post Bounce - Physics Arcade Bouncer</image:title>
-      <image:caption>Web-based physics arcade game created for Haven Muzaffarpur by Mithila Games</image:caption>
+      <image:loc>https://mithilagames.com/content/block_roll/cover.webp</image:loc>
+      <image:title>Block Roll - Casual Puzzle Game</image:title>
+      <image:caption>A casual Godot puzzle game playable in browser by Mithila Games</image:caption>
     </image:image>
   </url>
   <url>

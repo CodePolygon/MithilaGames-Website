@@ -5,29 +5,54 @@
 
 /* Font preconnected directly in HTML head to prevent sequential CSS-in-CSS loading waterfall */
 
+
 :root {
-  --color-void: #090a0f;
-  --color-surface: #10121a;
-  --color-panel: #161924;
-  --color-panel-elevated: #1c202e;
-  --color-borderwire: rgba(255, 255, 255, 0.10);
-  --color-borderwire-light: rgba(255, 255, 255, 0.18);
-  --color-ochre: #e5a93c;
-  --color-ochre-dim: rgba(229, 169, 60, 0.15);
-  --color-ochre-glow: rgba(229, 169, 60, 0.35);
-  --color-lime: #a3e635;
-  --color-lime-glow: rgba(163, 230, 53, 0.35);
-  --color-purple: #8b5cf6;
-  --color-terracotta: #d45b38;
-  --color-slate-muted: #9aa0b2;
-  --color-slate-dark: #585e72;
+  --rgb-ivory: 250 246 238;
+  --rgb-ivory-warm: 243 236 224;
+  --rgb-ivory-rule: 227 217 198;
+  --rgb-indigo: 14 24 43;
+  --rgb-slate: 62 72 89;
+  --bg-ivory: #FAF6EE;
+  --bg-ivory-warm: #F3ECE0;
+  --indigo: #0E182B;
+  --slate: #3E4859;
+  --gold: #FDBE11;
+  --magenta: #E8196A;
+  --sage: #5A7A56;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Authentic Mithila Folk Art & Editorial Paper Palette */
+  --color-void: #FAF6EE;              /* Tactile Unbleached Handcrafted Paper Ivory */
+  --color-surface: #F3ECE0;           /* Warm Ivory Ground / Panel */
+  --color-panel: #FAF6EE;             /* Clean Ivory Card */
+  --color-panel-elevated: #EADFCF;    /* Elevated Warm Ivory */
+  --color-borderwire: rgba(14, 24, 43, 0.16); /* Fine 1px Dark Indigo Hairline */
+  --color-borderwire-light: rgba(14, 24, 43, 0.32); /* Active Indigo Hairline */
+  
+  /* Authentic Mithila Mineral & Folk Accents */
+  --color-ochre: #FDBE11;             /* Authentic Mithila Marigold Gold */
+  --color-ochre-dim: rgba(253, 190, 17, 0.14);
+  --color-ochre-glow: rgba(253, 190, 17, 0.28);
+  --color-lotus: #E8196A;             /* Signature Mithila Lotus Magenta */
+  --color-lotus-dim: rgba(232, 25, 106, 0.15);
+  --color-lotus-glow: rgba(232, 25, 106, 0.32);
+  --color-sage: #5A7A56;              /* Traditional Botanical Leaf Sage Green */
+  --color-sage-dim: rgba(90, 122, 86, 0.18);
+  --color-navy: #0E182B;              /* Deep Mithila Indigo Canvas */
+  
+  --color-ivory: #FAF6EE;             /* Tactile Unbleached Handcrafted Paper Ivory */
+  --color-ivory-warm: #F3ECE0;        /* Warm Ivory Card Ground */
+  --color-lime: #FDBE11;              /* Aligned to Marigold Gold */
+  --color-lime-glow: rgba(253, 190, 17, 0.30);
+  --color-terracotta: #D45B38;        /* Mithila Terracotta Red */
+  --color-slate-muted: #8E9AB0;       /* Editorial Muted Slate Metadata */
+  --color-slate-dark: #3E4859;        /* Deep Slate Hairline */
 }
 
 /* Base resets & typography */
 html {
-  background-color: var(--color-void);
-  color: #f1f3f9;
-  font-family: 'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--color-ivory);
+  color: #0E182B;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -128,92 +153,116 @@ body {
   font-weight: 900 !important;
 }
 
-/* Game HUD Navigation Tabs */
+/* Mithila Culture Game HUD Navigation Tabs */
 .nav-game-tab {
   position: relative;
-  font-style: italic;
+  font-family: 'Syne', sans-serif;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  transition: all 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
-  transform: skewX(-6deg);
+  letter-spacing: 0.06em;
+  transition: all 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
   padding: 6px 14px;
-  border-radius: 8px;
+  border-radius: 2px;
+  border: 1px solid transparent;
 }
 .nav-game-tab:hover {
-  transform: skewX(-6deg) scale(1.06) translateY(-1px);
-  color: #fff;
+  transform: translateY(-1px);
+  color: var(--color-ochre);
+  border-color: var(--color-borderwire-light);
+  background: rgba(253, 190, 17, 0.08);
 }
 .nav-game-tab.active-tab {
-  color: #090a0f !important;
-  background: var(--color-lime);
-  border-radius: 9999px 6px 9999px 4px;
-  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.85);
-  transform: skewX(-6deg) rotate(-1deg) scale(1.04);
+  color: #0E182B !important;
+  background: var(--color-ochre);
+  border-radius: 2px;
+  font-weight: 800;
+  border: 1px solid var(--color-ochre);
+  box-shadow: 2.5px 2.5px 0 #0E182B;
+  transform: translateY(-1px);
 }
 
-/* Tactile Game Drop-Shadows & Button Presses */
+/* Tactile Sharp Mithila Game Buttons */
 .game-btn {
   position: relative;
-  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
-  box-shadow: 3px 3px 0 #000;
+  transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+  box-shadow: 3px 3px 0 #0E182B;
   transform: translate(0, 0);
-  font-style: italic;
+  border-radius: 2px !important;
+  border: 1.5px solid #0E182B;
 }
 .game-btn:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 5px 5px 0 #000;
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 4.5px 4.5px 0 #0E182B;
 }
 .game-btn:active {
-  transform: translate(2px, 2px);
-  box-shadow: 1px 1px 0 #000;
+  transform: translate(1px, 1px);
+  box-shadow: 1.5px 1.5px 0 #0E182B;
 }
 
 .game-btn-ochre {
   background: var(--color-ochre) !important;
-  color: #ffffff !important;
-  box-shadow: 4px 4px 0 #000;
+  color: #0E182B !important;
+  box-shadow: 3px 3px 0 #0E182B;
   font-weight: 800;
   text-shadow: none !important;
   -webkit-text-stroke: 0 !important;
+  border: 1.5px solid #0E182B !important;
 }
 .game-btn-ochre *,
 .game-btn-ochre span {
-  color: #ffffff !important;
+  color: #0E182B !important;
   text-shadow: none !important;
   -webkit-text-stroke: 0 !important;
 }
 .game-btn-ochre:hover {
-  background: #f2b545 !important;
-  color: #ffffff !important;
-  box-shadow: 6px 6px 0 #000;
+  background: #ffc926 !important;
+  color: #0E182B !important;
+  box-shadow: 4.5px 4.5px 0 #0E182B;
+}
+
+.game-btn-lotus {
+  background: var(--color-lotus) !important;
+  color: #FAF6EE !important;
+  box-shadow: 3px 3px 0 #0E182B;
+  font-weight: 800;
+  border: 1.5px solid #0E182B !important;
+}
+.game-btn-lotus *,
+.game-btn-lotus span {
+  color: #FAF6EE !important;
+}
+.game-btn-lotus:hover {
+  background: #f72979 !important;
+  color: #FAF6EE !important;
+  box-shadow: 4.5px 4.5px 0 #0E182B;
 }
 
 .game-btn-lime {
-  background: var(--color-lime);
-  color: #000000 !important;
-  box-shadow: 4px 4px 0 #000;
+  background: var(--color-sage) !important;
+  color: #FAF6EE !important;
+  box-shadow: 3px 3px 0 #0E182B;
   font-weight: 800;
+  border: 1.5px solid #0E182B !important;
 }
 .game-btn-lime *,
 .game-btn-lime span {
-  color: #000000 !important;
+  color: #FAF6EE !important;
 }
 .game-btn-lime:hover {
-  background: #bbf451;
-  color: #000000 !important;
-  box-shadow: 6px 6px 0 #000;
+  background: #6a8f66 !important;
+  color: #FAF6EE !important;
+  box-shadow: 4.5px 4.5px 0 #0E182B;
 }
 
 .game-btn-panel {
   background: var(--color-panel);
-  color: #ffffff;
-  border: 1px solid var(--color-borderwire);
-  box-shadow: 3px 3px 0 #000;
+  color: #FAF6EE;
+  border: 1.5px solid var(--color-borderwire);
+  box-shadow: 3px 3px 0 #0E182B;
 }
 .game-btn-panel:hover {
   border-color: var(--color-ochre);
   color: var(--color-ochre);
-  box-shadow: 5px 5px 0 #000;
+  box-shadow: 4.5px 4.5px 0 #0E182B;
 }
 
 /* HUD Controller / Keyboard Shortcut Key Indicators */
@@ -234,7 +283,7 @@ body {
   letter-spacing: 0.05em;
 }
 
-/* Scrapbook & Diegetic Game Stickers with High-Contrast Black Text */
+/* Scrapbook & Diegetic Game Stickers with High-Contrast Text */
 .game-sticker {
   display: inline-block;
   padding: 3px 10px;
@@ -242,32 +291,30 @@ body {
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  border-radius: 4px;
-  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.75);
-  transform: rotate(-2deg);
+  border-radius: 2px;
+  box-shadow: 2.5px 2.5px 0 #0E182B;
+  transform: rotate(-1deg);
   transition: transform 0.15s ease;
-  color: #000000 !important;
+  color: #0E182B !important;
 }
 .game-sticker *,
 .game-sticker span {
-  color: #000000 !important;
+  color: inherit !important;
 }
 .game-sticker:hover {
   transform: rotate(0deg) scale(1.05);
 }
 .sticker-lime {
-  background: var(--color-lime) !important;
-  color: #000000 !important;
+  background: var(--color-ochre) !important;
+  color: #0E182B !important;
 }
 .sticker-ochre {
   background: var(--color-ochre) !important;
-  color: #ffffff !important;
-  text-shadow: none !important;
-  -webkit-text-stroke: 0 !important;
+  color: #0E182B !important;
 }
 .sticker-purple {
-  background: #c084fc !important;
-  color: #000000 !important;
+  background: var(--color-lotus) !important;
+  color: #FAF6EE !important;
 }
 
 /* Black text on lime green and purple backgrounds */
@@ -276,18 +323,10 @@ body {
 .sticker-lime,
 .brush-splash-lime,
 .game-btn-lime {
-  color: #000000 !important;
   font-weight: 800;
 }
-.bg-lime *,
-.bg-lime-400 *,
-.sticker-lime *,
-.brush-splash-lime *,
-.game-btn-lime * {
-  color: #000000 !important;
-}
 
-/* White text on yellow / ochre backgrounds */
+/* Dark text on yellow / ochre backgrounds */
 .bg-ochre,
 .bg-yellow-400,
 .bg-yellow-500,
@@ -296,7 +335,7 @@ body {
 .sticker-ochre,
 .brush-splash-ochre,
 .game-btn-ochre {
-  color: #ffffff !important;
+  color: #0E182B !important;
   font-weight: 800;
   text-shadow: none !important;
   -webkit-text-stroke: 0 !important;
@@ -309,26 +348,26 @@ body {
 .sticker-ochre *,
 .brush-splash-ochre *,
 .game-btn-ochre * {
-  color: #ffffff !important;
+  color: #0E182B !important;
   text-shadow: none !important;
   -webkit-text-stroke: 0 !important;
 }
 
 .hover\:bg-ochre:hover,
 .hover\:bg-\[\#f2b545\]:hover {
-  color: #ffffff !important;
+  color: #0E182B !important;
 }
 .hover\:bg-ochre:hover *,
 .hover\:bg-\[\#f2b545\]:hover * {
-  color: #ffffff !important;
+  color: #0E182B !important;
 }
 .hover\:bg-lime:hover,
 .hover\:bg-\[\#bbf451\]:hover {
-  color: #000000 !important;
+  color: #0E182B !important;
 }
 .hover\:bg-lime:hover *,
 .hover\:bg-\[\#bbf451\]:hover * {
-  color: #000000 !important;
+  color: #0E182B !important;
 }
 
 /* Taped Edge Effect for Diegetic Cards */
@@ -343,9 +382,9 @@ body {
   transform: translateX(-50%) rotate(-1deg);
   width: 72px;
   height: 18px;
-  background: rgba(255, 255, 255, 0.22);
+  background: rgba(253, 190, 17, 0.22);
   backdrop-filter: blur(3px);
-  border: 1px dashed rgba(255, 255, 255, 0.5);
+  border: 1px dashed rgba(253, 190, 17, 0.5);
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
   z-index: 20;
   pointer-events: none;
@@ -372,8 +411,8 @@ body {
   border-radius: inherit;
   background: radial-gradient(
     circle 450px at var(--glare-x, 50%) var(--glare-y, 50%),
-    rgba(255, 255, 255, 0.12) 0%,
-    rgba(255, 255, 255, 0.03) 35%,
+    rgba(253, 190, 17, 0.12) 0%,
+    rgba(253, 190, 17, 0.03) 35%,
     transparent 70%
   );
   opacity: var(--glare-opacity, 0);
@@ -382,14 +421,14 @@ body {
   z-index: 15;
 }
 
-/* Tactical HUD Corner Reticles */
+/* Tactical & Cultural Mithila Corner Reticles (Sharp Geometry) */
 .hud-corner {
   position: absolute;
-  width: 10px;
-  height: 10px;
-  border-color: rgba(255, 255, 255, 0.35);
+  width: 8px;
+  height: 8px;
+  border-color: rgba(253, 190, 17, 0.45);
   pointer-events: none;
-  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  transition: border-color 0.2s ease, transform 0.2s ease;
   z-index: 12;
 }
 .hud-corner-tl {
@@ -418,9 +457,69 @@ body {
 }
 .group:hover .hud-corner,
 .game-tilt-card:hover .hud-corner {
-  color: var(--color-lime);
-  filter: drop-shadow(0 0 4px rgba(187, 244, 81, 0.8));
+  color: var(--color-ochre);
+  filter: drop-shadow(0 0 5px rgba(253, 190, 17, 0.7));
   transform: scale(1.15);
+}
+
+/* Mithila Cultural Geometric Card Frames (Sharp corners, double line craft) */
+.mithila-frame {
+  position: relative;
+  border: 1.5px solid rgba(253, 190, 17, 0.35);
+  border-radius: 2px !important;
+  background-color: var(--color-surface);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.mithila-frame::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgba(253, 190, 17, 0.15);
+  pointer-events: none;
+  z-index: 1;
+}
+.mithila-frame:hover {
+  border-color: var(--color-ochre);
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.8), 0 0 12px rgba(253, 190, 17, 0.2);
+}
+.mithila-frame:hover::before {
+  border-color: rgba(232, 25, 106, 0.3);
+}
+
+/* Authentic Mithila Geometric Borders (Double-line with fish/lotus motif accent) */
+.mithila-border-t {
+  position: relative;
+}
+.mithila-border-t::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, rgba(253, 190, 17, 0.4) 15%, rgba(232, 25, 106, 0.5) 50%, rgba(253, 190, 17, 0.4) 85%, transparent);
+}
+
+/* Subtle Kachni / Crosshatch Cultural Texture */
+.bg-mithila-kachni {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(253, 190, 17, 0.04) 0px,
+    rgba(253, 190, 17, 0.04) 1px,
+    transparent 1px,
+    transparent 8px
+  );
+}
+
+/* Cultural Sanskrit/Mithila Lotus Motif Bullet */
+.mithila-diamond {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-ochre);
+  transform: rotate(45deg);
+  margin-right: 8px;
+  flex-shrink: 0;
 }
 
 /* Carousel Slide Transition Effects */
@@ -454,11 +553,12 @@ body {
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: var(--color-void);
+  background: #FAF6EE;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1c202e;
+  background: rgba(14, 24, 43, 0.25);
   border-radius: 9999px;
+  border: 1px solid rgba(14, 24, 43, 0.12);
 }
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-ochre);
@@ -475,20 +575,30 @@ body {
 
 /* Selection */
 ::selection {
-  background: var(--color-lime);
-  color: #090a0f;
+  background: var(--color-ochre);
+  color: #0E182B;
 }
 
 /* Studio card hover transitions with tactile game depth */
 .studio-card {
-  transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s ease, box-shadow 0.2s ease;
-  border: 1px solid var(--color-borderwire);
-  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.6);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.22s ease;
+  border: 1.5px solid rgba(253, 190, 17, 0.2);
+  border-radius: 4px;
+  box-shadow: 3px 3px 0 #0E182B;
+  background: var(--color-surface);
 }
 .studio-card:hover {
-  border-color: rgba(229, 169, 60, 0.5);
-  transform: translateY(-3px) scale(1.01);
-  box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.8), 0 0 20px rgba(229, 169, 60, 0.08);
+  border-color: var(--color-ochre);
+  transform: translateY(-3px);
+  box-shadow: 5px 6px 0 #0E182B, 0 0 16px rgba(253, 190, 17, 0.12);
+}
+.studio-card-lime:hover {
+  border-color: var(--color-ochre);
+  box-shadow: 5px 6px 0 #0E182B, 0 0 16px rgba(253, 190, 17, 0.15);
+}
+.studio-card-purple:hover {
+  border-color: var(--color-lotus);
+  box-shadow: 5px 6px 0 #0E182B, 0 0 16px rgba(232, 25, 106, 0.2);
 }
 
 /* Sub Window & Game Modal Transitions */
@@ -540,7 +650,7 @@ body {
   justify-content: flex-start !important;
   overflow-y: auto !important;
   -webkit-overflow-scrolling: touch;
-  background-color: #08090C !important;
+  background-color: #FAF6EE !important;
 }
 
 .game-modal-fullscreen .game-modal-dialog,
@@ -557,7 +667,7 @@ body {
   box-shadow: none !important;
   display: flex !important;
   flex-direction: column !important;
-  background-color: #08090C !important;
+  background-color: #FAF6EE !important;
   transform: translateY(16px);
   opacity: 0;
   transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.24s cubic-bezier(0.16, 1, 0.3, 1);
@@ -580,17 +690,17 @@ body {
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: rgba(15, 17, 23, 0.94);
+  background-color: rgba(250, 246, 238, 0.95);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid #232735;
+  border-bottom: 1px solid rgba(14, 24, 43, 0.15);
   width: 100%;
 }
 
 /* Prose/Editorial formatting inside full-screen articles */
 .article-prose {
   font-family: 'Work Sans', sans-serif;
-  color: #CBD5E1;
+  color: #0E182B;
   font-size: 1.05rem;
   line-height: 1.8;
 }
@@ -600,7 +710,7 @@ body {
 .article-prose h2, .article-prose h3, .article-prose h4 {
   font-family: 'Syne', sans-serif;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #0E182B;
   letter-spacing: -0.01em;
   margin-top: 2rem;
   margin-bottom: 1rem;
@@ -614,10 +724,10 @@ body {
   margin-bottom: 0.6rem;
 }
 .article-prose strong {
-  color: #FFFFFF;
+  color: #0E182B;
 }
 .article-prose code {
-  background-color: #151821;
+  background-color: #F3ECE0;
   border: 1px solid #232735;
   color: #E5A93C;
   padding: 0.15rem 0.4rem;
@@ -626,7 +736,7 @@ body {
   font-size: 0.88em;
 }
 .article-prose pre {
-  background-color: #0c0e14;
+  background-color: #F3ECE0;
   border: 1px solid #232735;
   border-left: 3px solid #E5A93C;
   border-radius: 0.5rem;
@@ -638,7 +748,7 @@ body {
   background: transparent;
   border: none;
   padding: 0;
-  color: #E2E8F0;
+  color: #0E182B;
   font-size: 0.85rem;
   line-height: 1.6;
 }
@@ -666,7 +776,7 @@ body {
   text-align: left;
 }
 .article-prose th {
-  background-color: #151821;
+  background-color: #F3ECE0;
   color: #E5A93C;
   font-family: 'Syne', sans-serif;
   font-weight: 700;
@@ -872,3 +982,33 @@ body {
   }
 }
 
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --rgb-ivory: 11 17 30;
+    --rgb-ivory-warm: 19 28 48;
+    --rgb-ivory-rule: 38 52 80;
+    --rgb-indigo: 244 239 229;
+    --rgb-slate: 176 186 204;
+    --bg-ivory: #0B111E;
+    --bg-ivory-warm: #131C30;
+    --indigo: #F4EFE5;
+    --slate: #B0BACC;
+    --color-void: #0B111E;
+    --color-surface: #131C30;
+    --color-panel: #18233C;
+    --color-panel-elevated: #223050;
+    --color-ivory: #0B111E;
+    --color-ivory-warm: #131C30;
+    --color-navy: #F4EFE5;
+    --color-borderwire: rgba(244, 239, 229, 0.16);
+    --color-borderwire-light: rgba(244, 239, 229, 0.32);
+    --color-slate-muted: #B0BACC;
+    --color-slate-dark: #D0D7E5;
+  }
+  html {
+    background-color: #0B111E;
+    color: #F4EFE5;
+  }
+}

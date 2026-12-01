@@ -1,17 +1,19 @@
 <!DOCTYPE html>
-<html lang="en" class="bg-void text-slate-100 selection:bg-ochre selection:text-void">
+<html lang="en" class="scroll-smooth">
 <head>
-  <!-- Fonts: Preconnect & Non-Render-Blocking Stylesheet Loading -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:ital,wght@0,500;0,700;0,800;1,700;1,800&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap">
-  </noscript>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News &amp; Technical Dispatches | Mithila Games</title>
+  <meta name="description" content="Official devlogs, real-time graphics deep dives, game engine guides, Blender 3D pipelines, and high-frequency technical reports from Mithila Games." />
+  <meta name="keywords" content="Mithila Games, GTA 6 news, game dev help, anti-cheat hacks, Godot optimization, Unity DOTS, Blender hair cards, micro-stutter fix, steam deck verified, game security" />
+  <meta name="author" content="Mithila Games" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://mithilagames.com/news.html" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="icon" href="public/assets/logo/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="public/assets/logo/apple-touch-icon.png" />
+  <meta name="theme-color" content="#FAF6EE" />
 
   <!-- Google Tag Manager / Analytics (Deferred for Core Web Vitals) -->
   <script>
@@ -39,35 +41,29 @@
       }
     })();
   </script>
-  <title>Game News, Tech & Help Guides | Mithila Games</title>
-  <meta name="description" content="Official devlogs, GTA 6 technical analyses, anti-cheat & security breakdowns, game engine guides, Blender 3D pipelines, and high-frequency troubleshooting help.">
-  <meta name="keywords" content="Mithila Games, GTA 6 news, game dev help, anti-cheat hacks, Godot optimization, Unity DOTS, Blender hair cards, micro-stutter fix, steam deck verified, game security">
-  <meta name="author" content="Mithila Games">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="canonical" href="https://mithilagames.com/news.html">
-  <link rel="manifest" href="site.webmanifest">
-  <link rel="icon" href="public/assets/logo/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="public/assets/logo/apple-touch-icon.png">
-  <meta name="theme-color" content="#08090C">
 
-  <!-- Open Graph / Facebook / Discord -->
-  <meta property="og:type" content="blog">
-  <meta property="og:url" content="https://mithilagames.com/news.html">
-  <meta property="og:title" content="News & Devlogs | Mithila Games">
-  <meta property="og:description" content="Official developer logs, game engine updates, playtest announcements, and studio releases.">
-  <meta property="og:image" content="https://mithilagames.com/public/assets/images/wings_paper_hero.jpg">
-  <meta property="og:site_name" content="Mithila Games">
-  <meta property="og:locale" content="en_US">
+  <!-- Google Fonts: Outfit, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet" />
 
-  <!-- Twitter / X Cards -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@mithilagames">
-  <meta name="twitter:creator" content="@mithilagames">
-  <meta name="twitter:title" content="News & Devlogs | Mithila Games">
-  <meta name="twitter:description" content="Official developer logs, game engine updates, playtest announcements, and studio releases.">
-  <meta name="twitter:image" content="https://mithilagames.com/public/assets/images/wings_paper_hero.jpg">
+  <!-- Open Graph -->
+  <meta property="og:type" content="blog" />
+  <meta property="og:url" content="https://mithilagames.com/news.html" />
+  <meta property="og:title" content="News &amp; Technical Dispatches | Mithila Games" />
+  <meta property="og:description" content="Official developer logs, real-time graphics deep dives, game engine guides, and studio releases." />
+  <meta property="og:image" content="https://mithilagames.com/public/assets/images/wings_paper_hero.jpg" />
+  <meta property="og:site_name" content="Mithila Games" />
+  <meta property="og:locale" content="en_US" />
 
-  <!-- Schema.org JSON-LD Structured Data -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@mithilagames" />
+  <meta name="twitter:creator" content="@mithilagames" />
+  <meta name="twitter:title" content="News &amp; Technical Dispatches | Mithila Games" />
+  <meta name="twitter:description" content="Official developer logs, real-time graphics deep dives, game engine guides, and studio releases." />
+  <meta name="twitter:image" content="https://mithilagames.com/public/assets/images/wings_paper_hero.jpg" />
+
+  <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -83,1216 +79,457 @@
   }
   </script>
 
-  <!-- Tailwind CSS via CDN -->
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            void: '#08090C',
-            surface: '#0F1117',
-            panel: '#151821',
-            borderwire: '#232735',
-            ochre: '#E5A93C',
-            terracotta: '#D45B38',
-            'slate-muted': '#B5B9C5',
+            ivory: {
+              DEFAULT: 'rgb(var(--rgb-ivory) / <alpha-value>)',
+              warm: 'rgb(var(--rgb-ivory-warm) / <alpha-value>)',
+              rule: 'rgb(var(--rgb-ivory-rule) / <alpha-value>)'
+            },
+            mithila: {
+              indigo: 'rgb(var(--rgb-indigo) / <alpha-value>)',
+              gold: '#FDBE11',
+              magenta: '#E8196A',
+              sage: '#5A7A56',
+              slate: 'rgb(var(--rgb-slate) / <alpha-value>)'
+            }
           },
           fontFamily: {
-            syne: ['Syne', 'sans-serif'],
-            sans: ['Work Sans', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
+            display: ['"Outfit"', '"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
           }
         }
       }
-    }
+    };
   </script>
-  <link rel="stylesheet" href="public/css/theme.css">
-</head>
-<body class="bg-void min-h-screen flex flex-col antialiased text-slate-200 selection:bg-ochre selection:text-void">
 
-  <!-- GAME HUD RESPONSIVE HEADER -->
-  <header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md border-b border-borderwire">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+  <style>
+    :root {
+      color-scheme: dark;
+      --rgb-ivory: 11 17 30;
+      --rgb-ivory-warm: 19 28 48;
+      --rgb-ivory-rule: 38 52 80;
+      --rgb-indigo: 244 239 229;
+      --rgb-slate: 176 186 204;
+      --bg-ivory: #0B111E;
+      --bg-ivory-warm: #131C30;
+      --indigo: #F4EFE5;
+      --gold: #FDBE11;
+      --magenta: #E8196A;
+      --sage: #5A7A56;
+      --slate: #B0BACC;
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--indigo);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .paper-texture {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.025;
+    }
+
+    .mithila-double-border {
+      position: relative;
+      border: 1.5px solid rgb(var(--rgb-indigo) / 0.85);
+    }
+    .mithila-double-border::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgb(var(--rgb-indigo) / 0.28);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .btn-editorial {
+      transition: background-color 0.24s var(--ease-editorial),
+                  color 0.24s var(--ease-editorial),
+                  border-color 0.24s var(--ease-editorial),
+                  transform 0.24s var(--ease-editorial),
+                  box-shadow 0.24s var(--ease-editorial);
+    }
+    .btn-editorial:hover {
+      transform: translateY(-1.5px);
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-ivory); }
+    ::-webkit-scrollbar-thumb { background: rgb(var(--rgb-indigo) / 0.28); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--indigo); }
+  </style>
+</head>
+<body class="bg-ivory text-mithila-indigo selection:bg-mithila-gold/40 selection:text-mithila-indigo">
+
+  <!-- Subtle Tactile Paper Texture SVG -->
+  <svg class="paper-texture" aria-hidden="true">
+    <filter id="ivory-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#ivory-grain)" />
+  </svg>
+
+  <!-- NAVIGATION HEADER -->
+    <!-- NAVIGATION HEADER (UNIFIED SYSTEM) -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-mithila-indigo/15">
+    <div class="max-w-[1200px] mx-auto px-5 sm:px-8 py-3.5 flex items-center justify-between gap-4">
       
-      <!-- Brand Logo with Arcade Skew -->
-      <a href="/" class="flex items-center gap-3 shrink-0 group">
-        <img src="public/assets/logo/logo_wide.svg" alt="Mithila Games" width="164" height="30" class="h-6 sm:h-7 lg:h-8 w-auto group-hover:scale-105 transition-transform">
+      <!-- Left: Mithila Games Logo / Emblem + Wordmark -->
+      <a href="/" class="flex items-center gap-3 group focus:outline-none" aria-label="Mithila Games Home">
+        <div id="nav-emblem-mount" class="w-10 h-10 flex-shrink-0 transition-transform duration-500 group-hover:rotate-12">
+          <img src="public/assets/logo/logo.svg" alt="Mithila Games Emblem" width="40" height="40" class="w-10 h-10 object-contain" />
+        </div>
+        <span class="font-display font-bold text-xl tracking-tight text-mithila-indigo">
+          Mithila Games
+        </span>
       </a>
 
-      <!-- Desktop Game HUD Navigation Menu -->
-      <nav class="hidden md:flex items-center gap-1 font-syne uppercase text-xs tracking-wider shrink-0">
-        <a href="/" data-nav-link class="nav-game-tab">HOME</a>
-        <a href="games.html" data-nav-link class="nav-game-tab">GAMES</a>
-        <a href="store.html" data-nav-link class="nav-game-tab">SHOP</a>
-        <a href="news.html" data-nav-link class="nav-game-tab active-tab">NEWS</a>
-        <a href="about.html" data-nav-link class="nav-game-tab">ABOUT</a>
-        <a href="connect.html" data-nav-link class="nav-game-tab">CONTACT</a>
-      </nav>
+      <!-- Right: Navigation Links + Dispatch Modal Button -->
+      <div class="flex items-center gap-6 sm:gap-8">
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium" aria-label="Primary Navigation">
+          <a href="games.html" class="hover:text-mithila-indigo transition-colors">Games</a>
+          <a href="store.html" class="hover:text-mithila-indigo transition-colors">Bazar / Shop</a>
+          <a href="about.html" class="hover:text-mithila-indigo transition-colors">About Us</a>
+          <a href="connect.html" class="hover:text-mithila-indigo transition-colors">Contact</a>
+        </nav>
 
-      <!-- Right Header HUD Actions (Newsletter & Mobile Menu) -->
-      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
-        <button 
-          type="button" 
-          onclick="openNewsletterModal()" 
-          class="game-btn game-btn-ochre px-3 sm:px-4 py-1.5 rounded-lg text-xs uppercase font-extrabold shadow-sm"
-        >
-          <span>DISPATCH</span>
-        </button>
 
-        <!-- Mobile Hamburger Toggle -->
-        <button 
-          id="mobile-menu-toggle" 
-          type="button" 
-          class="md:hidden p-2 rounded-lg border border-borderwire bg-panel text-slate-300 hover:text-white transition-colors min-w-[40px] min-h-[40px] flex items-center justify-center" 
-          aria-label="Open navigation menu"
-        >
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-toggle" type="button" aria-label="Open Navigation Menu"
+          class="md:hidden p-2 text-mithila-indigo border border-mithila-indigo/25 hover:border-mithila-indigo transition-colors cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
         </button>
       </div>
+    </div>
 
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-ivory border-t border-mithila-indigo/15 px-5 py-4 space-y-3">
+      <a href="games.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Games</a>
+      <a href="store.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Bazar / Shop</a>
+      <a href="about.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">About Us</a>
+      <a href="connect.html" class="mobile-nav-item block py-1.5 text-sm font-medium text-mithila-indigo">Contact</a>
+      <div class="pt-2 border-t border-mithila-indigo/10 flex items-center justify-end">
+        <button type="button" onclick="openNewsletterModal()" class="text-xs font-mono text-mithila-indigo underline cursor-pointer">
+          Subscribe Dispatch
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-  <div id="mobile-menu" class="fixed inset-0 bg-void/95 backdrop-blur-lg z-50 hidden flex-col p-6 font-sans text-sm overflow-y-auto">
-    <div class="flex justify-between items-center pb-4 border-b border-borderwire shrink-0">
-      <img src="public/assets/logo/sidebar_logo.svg" alt="Mithila Games" width="123" height="41" class="h-6 w-auto">
-      <button id="mobile-menu-close" class="p-2 text-slate-400 hover:text-white text-xl min-w-[40px] min-h-[40px] flex items-center justify-center" aria-label="Close menu">✕</button>
-    </div>
-    <div class="flex flex-col gap-2 py-6 font-syne uppercase">
-      <a href="/" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Home</a>
-      <a href="games.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Games</a>
-      <a href="store.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Shop</a>
-      <a href="news.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">News</a>
-      <a href="about.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">About</a>
-      <a href="careers.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Careers</a>
-      <a href="privacy.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Privacy</a>
-      <a href="terms.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Terms of Service</a>
-      <a href="connect.html" data-mobile-drawer-link class="p-3 rounded-lg bg-surface border border-borderwire text-slate-200 font-bold">Contact</a>
-      <button onclick="if(window.closeMobileMenu) window.closeMobileMenu(); else document.getElementById('mobile-menu').classList.add('hidden'); openNewsletterModal();" class="game-btn game-btn-lime p-3 rounded-xl text-void font-extrabold text-center mt-2 shadow-md">
-        SUBSCRIBE TO DISPATCHES
-      </button>
+  <!-- MITHILA KACHNI FRIEZE -->
+  <div class="w-full overflow-hidden border-b border-mithila-indigo bg-ivory-warm" aria-hidden="true">
+    <div id="frieze-news" class="flex will-change-transform" style="width: calc(100% + 160px);">
+      <svg class="w-full h-9 block" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="kachniNews" width="80" height="36" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="4" x2="80" y2="4" stroke="#0E182B" stroke-width="1.2" />
+            <line x1="0" y1="32" x2="80" y2="32" stroke="#0E182B" stroke-width="1.2" />
+            <path d="M0 24 Q20 10 40 24 Q60 10 80 24" fill="none" stroke="#5A7A56" stroke-width="1.8" />
+            <circle cx="40" cy="9" r="2.2" fill="#FDBE11" stroke="#0E182B" stroke-width="1" />
+            <circle cx="20" cy="26" r="2" fill="#E8196A" />
+            <circle cx="60" cy="26" r="2" fill="#E8196A" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="36" fill="url(#kachniNews)" />
+      </svg>
     </div>
   </div>
 
-  <!-- MAIN CONTENT -->
-  <main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10 w-full min-w-0">
+  <!-- MAIN NEWS CONTENT -->
+  <main class="max-w-[1200px] mx-auto px-5 sm:px-8 py-12 sm:py-20">
     
-    <!-- Title & Subtitle -->
-    <div class="mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-borderwire/80 pb-4">
-      <div>
-        <div class="flex flex-wrap items-center gap-2 mb-2">
-          <span class="game-sticker sticker-lime shrink-0">MISSION LOGBOOK</span>
-          <span class="text-[11px] sm:text-xs font-mono text-slate-400 font-bold uppercase tracking-wider shrink-0">FIELD INTEL</span>
+    <!-- Title & Search Header -->
+    <section class="space-y-6 pb-10 border-b border-mithila-indigo/15">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="space-y-3">
+          <div class="inline-flex items-center gap-2 font-mono text-xs text-mithila-slate uppercase tracking-wider">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 18 18">
+              <polygon points="9,1 16,9 9,17 2,9" fill="#FDBE11" stroke="#0E182B" stroke-width="1.2" />
+              <circle cx="9" cy="9" r="2.5" fill="#E8196A" />
+            </svg>
+            <span>STUDIO WIRE // 44 ARTICLES &amp; DEVLOGS</span>
+          </div>
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl text-mithila-indigo tracking-tight">
+            News &amp; Technical Dispatches
+          </h1>
+          <p class="text-base sm:text-lg text-mithila-slate max-w-2xl leading-relaxed">
+            In-depth breakdowns on Godot 4 shaders, Blender 3D hair card pipelines, anti-tamper security, micro-stutter optimization, and studio production notes.
+          </p>
         </div>
-        <h1 class="font-syne font-black italic text-2xl sm:text-4xl text-white uppercase tracking-tight flex flex-wrap items-center gap-x-3 gap-y-1">
-          <span class="brush-splash brush-splash-purple text-black font-black px-2.5 py-0.5 rounded shrink-0">DEVLOGS</span>
-          <span class="shrink-0 whitespace-nowrap">&amp; DISPATCHES</span>
-        </h1>
-      </div>
-      <div class="flex items-center gap-2 text-xs font-mono text-slate-400">
-        <span>SELECT LOG ENTRY TO EXPAND DOSSIER</span>
-      </div>
-    </div>
 
-    <!-- Clean Modern Search Bar -->
-    <div class="mb-8">
-      <div class="relative w-full">
-        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <!-- Live Search Input -->
+        <div class="w-full md:w-80 relative">
+          <input 
+            type="search" 
+            id="news-search-input" 
+            placeholder="Search 44 dispatches..." 
+            oninput="handleNewsSearch(this.value)"
+            class="w-full pl-4 pr-10 py-2.5 bg-ivory-warm border border-mithila-indigo/30 text-sm text-mithila-indigo placeholder:text-mithila-slate/60 focus:outline-none focus:border-mithila-indigo"
+          />
+          <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-mithila-slate text-sm pointer-events-none">🔍</span>
         </div>
-        <input 
-          type="text" 
-          id="news-search-input" 
-          placeholder="Search articles, devlogs, and guides..." 
-          class="w-full bg-surface border border-borderwire focus:border-ochre rounded-xl pl-11 pr-10 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none transition-all shadow-inner font-sans"
-          oninput="handleNewsSearch(this.value)"
-        >
-        <button 
-          type="button" 
-          id="news-search-clear" 
-          onclick="clearNewsSearch()" 
-          class="absolute inset-y-0 right-0 pr-4 flex items-center text-slate-400 hover:text-white hidden cursor-pointer"
-          title="Clear search"
-        >✕</button>
       </div>
-    </div>
 
-    <!-- Category Filter Bar (Game HUD Skewed Tabs) -->
-    <div class="w-full min-w-0 mb-8 pb-4 border-b border-borderwire/80 overflow-hidden">
-      <div class="mobile-tab-scroll gap-2 text-xs font-syne uppercase py-1">
-        <button type="button" data-news-filter="all" onclick="filterNews('all')" class="news-filter-pill nav-game-tab active-tab cursor-pointer shrink-0">
-          ALL UPDATES
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap items-center gap-2 font-mono text-xs pt-2" role="tablist">
+        <button type="button" onclick="filterNews('all', this)" class="news-cat-pill px-3 py-1.5 bg-mithila-indigo text-ivory font-semibold rounded-[2px] transition-colors">
+          All (44)
         </button>
-        <button type="button" data-news-filter="GAME NEWS & TRENDS" onclick="filterNews('GAME NEWS & TRENDS')" class="news-filter-pill nav-game-tab cursor-pointer text-slate-300 shrink-0">
-          GAME NEWS &amp; TRENDS
+        <button type="button" onclick="filterNews('GAME DEV & ENGINES', this)" class="news-cat-pill px-3 py-1.5 bg-ivory-warm text-mithila-slate border border-mithila-indigo/25 hover:border-mithila-indigo hover:text-mithila-indigo rounded-[2px] transition-colors">
+          Game Dev &amp; Engines
         </button>
-        <button type="button" data-news-filter="SECURITY & ANTI-CHEAT" onclick="filterNews('SECURITY & ANTI-CHEAT')" class="news-filter-pill nav-game-tab cursor-pointer text-slate-300 shrink-0">
-          SECURITY &amp; ANTI-CHEAT
+        <button type="button" onclick="filterNews('3D & BLENDER', this)" class="news-cat-pill px-3 py-1.5 bg-ivory-warm text-mithila-slate border border-mithila-indigo/25 hover:border-mithila-indigo hover:text-mithila-indigo rounded-[2px] transition-colors">
+          3D &amp; Blender
         </button>
-        <button type="button" data-news-filter="GAME DEV & ENGINES" onclick="filterNews('GAME DEV & ENGINES')" class="news-filter-pill nav-game-tab cursor-pointer text-slate-300 shrink-0">
-          GAME DEV &amp; ENGINES
+        <button type="button" onclick="filterNews('TECH & CYBERSECURITY', this)" class="news-cat-pill px-3 py-1.5 bg-ivory-warm text-mithila-slate border border-mithila-indigo/25 hover:border-mithila-indigo hover:text-mithila-indigo rounded-[2px] transition-colors">
+          Tech &amp; Security
         </button>
-        <button type="button" data-news-filter="BLENDER & 3D" onclick="filterNews('BLENDER & 3D')" class="news-filter-pill nav-game-tab cursor-pointer text-slate-300 shrink-0">
-          BLENDER &amp; 3D
-        </button>
-        <button type="button" data-news-filter="HELP & TROUBLESHOOTING" onclick="filterNews('HELP & TROUBLESHOOTING')" class="news-filter-pill nav-game-tab cursor-pointer text-slate-300 shrink-0">
-          HELP &amp; TROUBLESHOOTING
+        <button type="button" onclick="filterNews('HELP & TROUBLESHOOTING', this)" class="news-cat-pill px-3 py-1.5 bg-ivory-warm text-mithila-slate border border-mithila-indigo/25 hover:border-mithila-indigo hover:text-mithila-indigo rounded-[2px] transition-colors">
+          Troubleshooting
         </button>
       </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <div id="news-grid" class="pt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Injected by JavaScript -->
     </div>
 
-    <!-- Dynamically Populated News Portal Layout from newsData.js -->
-    <div id="news-grid" class="w-full min-w-0 space-y-10">
-      <!-- Content populated by renderNews() -->
-    </div>
-
-    <!-- UPDATE LETTER PROMPT CARD -->
-    <div class="mt-14 bg-surface border border-borderwire-light rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 shadow-xl">
-      <div class="space-y-1.5">
-        <span class="text-xs font-semibold text-ochre uppercase tracking-wider">Stay In Touch</span>
-        <h2 class="font-syne font-bold text-xl sm:text-2xl text-white">Subscribe to News &amp; Updates</h2>
-        <p class="font-sans text-xs text-slate-300">Get periodic devlogs, early playtest keys, and tool releases straight to your inbox.</p>
-      </div>
-      <button 
-        type="button" 
-        onclick="openNewsletterModal()" 
-        class="px-5 py-3 rounded-lg bg-ochre hover:bg-[#f2b545] text-void font-bold text-xs uppercase tracking-wider transition-colors whitespace-nowrap"
-      >
-        Subscribe to Updates →
-      </button>
+    <!-- Empty State -->
+    <div id="no-results" class="hidden py-16 text-center space-y-3">
+      <p class="font-display font-bold text-xl text-mithila-indigo">No dispatches matching your search query.</p>
+      <p class="text-xs font-mono text-mithila-slate">Try searching for keywords like "Godot", "Blender", "GTA 6", "Shader", or "Anti-Cheat".</p>
     </div>
 
   </main>
 
-  <!-- EMAIL SUBSCRIPTION MODAL (UPDATE LETTER & NEWS) -->
-  <div id="newsletter-modal" class="fixed inset-0 bg-void/85 backdrop-blur-md z-50 hidden items-center justify-center p-4 game-modal-backdrop" onclick="closeNewsletterModal()">
-    <div class="bg-surface border-2 border-borderwire hover:border-ochre/40 rounded-2xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl space-y-4 game-modal-dialog" onclick="event.stopPropagation()">
-      
-      <!-- Tactical HUD Corners -->
-      <div class="hud-corner hud-corner-tl"></div>
-      <div class="hud-corner hud-corner-tr"></div>
-      <div class="hud-corner hud-corner-bl"></div>
-      <div class="hud-corner hud-corner-br"></div>
-
-
-      <div class="flex justify-between items-start pb-3 border-b border-borderwire">
-        <div>
-          <span class="text-xs font-semibold text-ochre uppercase tracking-wider">Mithila Games</span>
-          <h2 class="font-syne font-black italic text-xl sm:text-2xl text-white uppercase mt-0.5">Subscribe to Updates</h2>
-        </div>
-        <button type="button" onclick="closeNewsletterModal()" onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');" class="w-8 h-8 rounded-lg bg-panel border border-borderwire hover:border-ochre flex items-center justify-center text-slate-400 hover:text-white transition-all cursor-pointer font-bold" aria-label="Close modal">✕</button>
-      </div>
-
-      <p class="font-sans text-xs text-slate-300 leading-relaxed">
-        Stay connected with our studio. Receive updates covering interactive experiences, game releases, devlogs, and creative tools.
-      </p>
-
-      <form id="google-newsletter-form" onsubmit="submitGoogleNewsletter(event)" class="space-y-4 pt-1">
-        <div>
-          <label for="subscriber-email" class="text-slate-300 block text-xs font-medium mb-1.5">Email Address</label>
-          <input 
-            type="email" 
-            id="subscriber-email" 
-            required 
-            placeholder="name@domain.com" 
-            class="w-full bg-void border border-borderwire rounded-lg px-3.5 py-2.5 text-white placeholder:text-slate-500 focus:outline-none focus:border-ochre transition-colors text-sm"
-          >
-        </div>
-
-        <button 
-          type="submit" 
-          id="subscriber-submit-btn" 
-          class="game-btn game-btn-ochre w-full py-3 text-void font-extrabold rounded-xl tracking-wider uppercase transition-all shadow-md flex items-center justify-center gap-2 text-xs"
-        >
-          <span>TRANSMIT SUBSCRIPTION →</span>
-        </button>
-
-        <div id="subscriber-status" class="hidden p-3 rounded-lg bg-void border border-ochre/40 text-ochre text-xs"></div>
-      </form>
-    </div>
-  </div>
-
-  <!-- REUSABLE FULL-SCREEN ARTICLE DETAIL PAGE VIEW WITH DIRECT URL -->
-  <div id="news-modal" class="fixed inset-0 bg-void z-50 hidden flex-col game-modal-backdrop game-modal-fullscreen" onclick="closeNewsModal()">
-    <div class="game-page-dialog w-full min-h-screen bg-void flex flex-col cursor-default" onclick="event.stopPropagation()">
-      
-      <!-- Sticky Top Navigation Bar -->
-      <header class="page-modal-header py-3 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+  <!-- EDITORIAL FOOTER -->
+  <footer class="border-t border-mithila-indigo/15 bg-ivory py-12 px-5 sm:px-8">
+    <div class="max-w-[1200px] mx-auto space-y-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6 pb-8 border-b border-mithila-indigo/15">
         <div class="flex items-center gap-3">
-          <button 
-            type="button" 
-            onclick="closeNewsModal()" 
-            onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
-            class="game-btn game-btn-panel px-3 sm:px-4 py-2 rounded-lg text-slate-200 hover:text-ochre text-xs font-mono font-bold flex items-center gap-2 transition-all cursor-pointer shadow-sm"
-            aria-label="Back to news"
-          >
-            <span>←</span>
-            <span class="hidden sm:inline">BACK TO NEWS</span>
-            <span class="sm:hidden">BACK</span>
-          </button>
-        </div>
-
-        <div class="flex items-center gap-2 sm:gap-3">
-          <button 
-            id="modal-news-share-btn" 
-            type="button" 
-            onclick="copyNewsUrl()" 
-            onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
-            class="game-btn game-btn-panel px-3 sm:px-4 py-2 rounded-lg text-slate-300 hover:text-ochre text-xs font-mono font-bold uppercase transition-all shadow-sm flex items-center gap-1.5 cursor-pointer"
-            title="Share article"
-          >
-            <span class="text-sm">↗</span>
-            <span class="hidden sm:inline">SHARE</span>
-          </button>
-
-          <button 
-            type="button" 
-            onclick="closeNewsModal()" 
-            onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
-            class="min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] rounded-lg bg-panel border border-borderwire hover:border-ochre text-slate-400 hover:text-white flex items-center justify-center transition-all cursor-pointer font-bold font-mono text-sm"
-            aria-label="Close page"
-            title="Close [ESC]"
-          >✕</button>
-        </div>
-      </header>
-
-      <!-- Scrollable Article Page Body -->
-      <main class="w-full flex-1 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
-        
-        <!-- Article Header & Meta -->
-        <div class="space-y-4 border-b border-borderwire pb-8">
-          <div class="flex flex-wrap items-center gap-2.5 text-xs font-mono">
-            <span id="modal-news-category" class="game-sticker sticker-ochre text-[11px] font-bold uppercase tracking-wider"></span>
-            <span id="modal-news-badge" class="px-2.5 py-0.5 rounded bg-panel border border-borderwire text-ochre text-[11px] font-mono font-bold"></span>
-            <span class="text-borderwire">•</span>
-            <span id="modal-news-date" class="text-slate-400"></span>
-            <span class="text-borderwire">•</span>
-            <span id="modal-news-readtime" class="text-ochre font-semibold"></span>
-          </div>
-
-          <h2 id="modal-news-title" class="font-syne font-black italic text-3xl sm:text-5xl lg:text-6xl text-white leading-tight uppercase tracking-tight"></h2>
-
-          <div class="flex items-center gap-3 pt-2 text-xs font-mono text-slate-muted">
-            <div class="w-9 h-9 rounded-full bg-panel border border-borderwire flex items-center justify-center text-ochre font-bold text-sm shadow-md">
-              MG
-            </div>
-            <div>
-              <div class="text-white font-bold text-sm"><span id="modal-news-author"></span></div>
-              <div class="text-slate-muted text-[11px]">Mithila Games Studio Dev Dispatch</div>
-            </div>
+          <div id="footer-emblem-mount" class="w-9 h-9 flex-shrink-0"></div>
+          <div>
+            <span class="font-display font-bold text-lg text-mithila-indigo">Mithila Games</span>
+            <p class="text-xs text-mithila-slate">Independent Game Studio</p>
           </div>
         </div>
 
-        <!-- Interactive Main Article Hero Stage & Gallery -->
-        <div class="space-y-3">
-          <div id="modal-news-img-container" class="aspect-video w-full bg-void/90 border-2 border-borderwire rounded-2xl overflow-hidden relative group cursor-zoom-in shadow-2xl flex items-center justify-center" onclick="openActiveNewsImageViewer()">
-            <div class="hud-corner hud-corner-tl"></div>
-            <div class="hud-corner hud-corner-tr"></div>
-            <div class="hud-corner hud-corner-bl"></div>
-            <div class="hud-corner hud-corner-br"></div>
-
-            <img id="modal-news-img" src="" alt="" width="800" height="450" class="w-full h-full object-contain sm:object-cover group-hover:scale-[1.02] transition-transform duration-500">
-            
-            <span id="modal-news-img-counter" class="absolute top-4 left-4 px-3 py-1 bg-void/90 backdrop-blur-md rounded border border-borderwire text-slate-300 font-mono text-xs hidden shadow-lg"></span>
-            
-            <span class="absolute bottom-4 right-4 px-3.5 py-1.5 bg-void/90 backdrop-blur-md border border-borderwire rounded text-slate-200 group-hover:text-white group-hover:border-ochre text-xs font-mono font-medium opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1.5 shadow-xl">
-              <span>EXPAND IMAGE</span>
-              <span class="text-xs">⤢</span>
-            </span>
-
-            <button 
-              type="button" 
-              id="modal-news-prev-btn" 
-              onclick="event.stopPropagation(); stepModalNewsImage(-1);" 
-              onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
-              class="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-xl bg-void/90 border border-borderwire hover:border-ochre text-white hover:text-ochre hidden items-center justify-center font-bold text-xl transition-all shadow-xl cursor-pointer"
-              aria-label="Previous image"
-            >‹</button>
-            <button 
-              type="button" 
-              id="modal-news-next-btn" 
-              onclick="event.stopPropagation(); stepModalNewsImage(1);" 
-              onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
-              class="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-xl bg-void/90 border border-borderwire hover:border-ochre text-white hover:text-ochre hidden items-center justify-center font-bold text-xl transition-all shadow-xl cursor-pointer"
-              aria-label="Next image"
-            >›</button>
-          </div>
-
-          <!-- Thumbnail Strip -->
-          <div id="modal-news-gallery" class="flex gap-2.5 overflow-x-auto no-scrollbar pb-1 hidden"></div>
-        </div>
-
-        <!-- Editorial Content Grid (Main Prose + Quick Sidebar) -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
-          <!-- Main Article Prose (8 cols) -->
-          <div class="lg:col-span-8 space-y-6">
-            
-            <!-- Lead Summary Quote Box -->
-            <div id="modal-news-summary" class="border-l-4 border-ochre bg-surface/80 p-5 sm:p-6 rounded-r-xl text-slate-200 font-sans text-base sm:text-lg italic leading-relaxed shadow-sm hidden"></div>
-
-            <!-- Article Content HTML -->
-            <article id="modal-news-content" class="article-prose font-sans text-base sm:text-lg text-slate-200 leading-relaxed space-y-6"></article>
-
-            <!-- Article Footer Navigation & Share Actions -->
-            <div class="pt-8 border-t border-borderwire flex flex-col sm:flex-row items-center justify-between gap-4">
-              <button 
-                type="button" 
-                onclick="closeNewsModal()" 
-                onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
-                class="game-btn game-btn-ochre w-full sm:w-auto px-6 py-3.5 rounded-xl text-void font-black text-xs font-syne uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer"
-              >
-                <span>← BACK TO ALL ARTICLES</span>
-              </button>
-
-              <button 
-                type="button" 
-                onclick="copyNewsUrl()" 
-                onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
-                class="game-btn game-btn-panel w-full sm:w-auto px-5 py-3.5 rounded-xl text-slate-200 hover:text-ochre text-xs font-mono font-bold uppercase tracking-wide transition-colors whitespace-nowrap shadow-sm text-center cursor-pointer flex items-center justify-center gap-1.5"
-              >
-                <span>SHARE THIS DISPATCH</span>
-                <span>↗</span>
-              </button>
-            </div>
-
-          </div>
-
-          <!-- Right Sidebar: Author & Info Deck (4 cols) -->
-          <div class="lg:col-span-4 space-y-6 lg:sticky lg:top-20">
-            
-            <!-- Author Card -->
-            <div class="bg-surface border-2 border-borderwire rounded-2xl p-6 space-y-4 shadow-xl">
-              <span class="text-[10px] font-mono uppercase text-ochre font-bold tracking-wider">DISPATCH ORIGIN</span>
-              
-              <div class="flex items-center gap-3">
-                <div class="w-12 h-12 rounded-xl bg-panel border-2 border-ochre/40 flex items-center justify-center text-ochre font-bold text-lg">
-                  MG
-                </div>
-                <div>
-                  <div class="text-white font-bold font-syne text-sm">MITHILA GAMES</div>
-                  <div class="text-slate-muted font-mono text-xs">Official Studio Log</div>
-                </div>
-              </div>
-
-              <p class="text-xs font-mono text-slate-400 leading-relaxed border-t border-borderwire/60 pt-3">
-                Direct developer updates on game engines, Blender tooling, asset production, and indie game releases.
-              </p>
-            </div>
-
-            <!-- Share Card -->
-            <div class="bg-surface/80 border border-borderwire rounded-2xl p-6 space-y-3.5 shadow-sm">
-              <span class="text-[10px] font-mono uppercase text-slate-muted tracking-wider">SHARE TRANSMISSION</span>
-              
-              <button 
-                type="button" 
-                onclick="copyNewsUrl()" 
-                onmouseenter="if(window.playGameSfx) window.playGameSfx('hover');"
-                class="game-btn game-btn-panel w-full py-2.5 px-4 rounded-xl text-slate-300 hover:text-ochre text-xs font-mono font-bold uppercase flex items-center justify-center gap-2 cursor-pointer"
-              >
-                <span>COPY ARTICLE URL</span>
-                <span>📋</span>
-              </button>
-            </div>
-
-          </div>
-
-        </div>
-
-        <!-- Studio Dispatch Footer Watermark -->
-        <div class="pt-8 pb-4 text-center text-xs font-mono text-slate-muted border-t border-borderwire/40">
-          <span>MITHILA GAMES OFFICIAL DISPATCH • TRANSMISSION VERIFIED</span>
-        </div>
-
-      </main>
-
-    </div>
-  </div>
-
-  <!-- FOOTER WITH SOCIAL NETWORKS & QUICK NAVIGATION -->
-  <footer class="border-t border-borderwire bg-surface text-slate-muted text-xs font-mono py-8 mt-12">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
-      
-      <!-- Top Row: Brand, Copyright & Social Networks -->
-      <div class="flex flex-col md:flex-row justify-between items-center gap-4 pb-6 border-b border-borderwire/60">
-        <!-- Brand & Studio Copyright -->
-        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3">
-          <a href="/" class="flex items-center gap-2">
-            <img src="public/assets/logo/logo_wide.svg" alt="Mithila Games" width="164" height="30" class="h-6 w-auto opacity-80 hover:opacity-100 transition-opacity">
+        <div class="flex items-center gap-3">
+          <a href="https://x.com/mithilagames" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors" aria-label="X / Twitter">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
           </a>
-          <span class="text-borderwire hidden sm:inline">|</span>
-          <span class="text-[11px] text-slate-muted">&copy; 2026 MITHILA GAMES. ALL RIGHTS RESERVED.</span>
-        </div>
-
-        <!-- Social Networks Link Panel -->
-        <div class="flex items-center gap-2">
-          <span class="text-[10px] text-slate-muted uppercase tracking-wider mr-1 hidden sm:inline">CONNECT</span>
-          <!-- X (formerly Twitter) -->
-          <a href="https://x.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="X / Twitter" title="X / Twitter [@mithilagames]">
-            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <a href="https://youtube.com/@mithilagames" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors" aria-label="YouTube">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11C4.483 20.455 12 20.455 12 20.455s7.517 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
           </a>
-          <!-- YouTube -->
-          <a href="https://youtube.com/@mithilagames" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="YouTube" title="YouTube [@mithilagames]">
-            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11C4.483 20.455 12 20.455 12 20.455s7.517 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          <a href="https://instagram.com/mithilagames" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors" aria-label="Instagram">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
           </a>
-          <!-- Instagram -->
-          <a href="https://instagram.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="Instagram" title="Instagram [@mithilagames]">
-            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
-          </a>
-          <!-- GitHub -->
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="GitHub" title="GitHub [Studio Tools & Addons]">
-            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          </a>
-          <!-- Facebook -->
-          <a href="https://facebook.com/mithilagames" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded bg-panel border border-borderwire hover:border-ochre text-slate-muted hover:text-ochre flex items-center justify-center transition-colors" aria-label="Facebook" title="Facebook [@mithilagames]">
-            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          <a href="https://mithilagames.itch.io" target="_blank" rel="noopener noreferrer" class="p-2 border border-mithila-indigo/25 text-mithila-indigo hover:border-mithila-indigo hover:bg-mithila-indigo hover:text-ivory transition-colors text-xs font-mono font-bold" aria-label="itch.io">
+            ITCH
           </a>
         </div>
       </div>
 
-      <!-- Bottom Row: Navigation Links & Update Letter Trigger -->
-      <div class="flex flex-col sm:flex-row justify-between items-center gap-3 text-[11px]">
-        <div class="flex flex-wrap justify-center sm:justify-start gap-x-5 gap-y-2 text-slate-muted font-semibold">
-          <a href="/" class="hover:text-white transition-colors">HOME</a>
-          <a href="games.html" class="hover:text-white transition-colors">GAMES</a>
-          <a href="store.html" class="hover:text-white transition-colors">SHOP</a>
-          <a href="news.html" class="hover:text-white transition-colors">NEWS</a>
-          <a href="about.html" class="hover:text-white transition-colors">ABOUT US</a>
-          <a href="careers.html" class="hover:text-white transition-colors">CAREERS</a>
-          <a href="privacy.html" class="hover:text-white transition-colors">PRIVACY</a>
-          <a href="terms.html" class="hover:text-white transition-colors">TERMS</a>
-          <a href="connect.html" class="hover:text-white transition-colors">CONTACT</a>
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-mono text-mithila-slate">
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="/" class="hover:text-mithila-indigo">Home</a>
+          <a href="games.html" class="hover:text-mithila-indigo">Games</a>
+          <a href="store.html" class="hover:text-mithila-indigo">Bazar / Shop</a>
+          <a href="about.html" class="hover:text-mithila-indigo">About Us</a>
+          <a href="news.html" class="hover:text-mithila-indigo">News</a>
+          <a href="careers.html" class="hover:text-mithila-indigo">Careers</a>
+          <a href="privacy.html" class="hover:text-mithila-indigo">Privacy</a>
+          <a href="terms.html" class="hover:text-mithila-indigo">Terms</a>
+          <a href="connect.html" class="hover:text-mithila-indigo">Contact</a>
         </div>
-        <div class="text-[10px] text-slate-muted/80 flex items-center gap-2">
-          <span>BUILDING INTERACTIVE EXPERIENCES</span>
-          <span>•</span>
-          <button type="button" onclick="openNewsletterModal()" class="text-ochre hover:underline uppercase font-bold">SUBSCRIBE LETTER</button>
+        <div>
+          &copy; 2026 Mithila Games.
         </div>
       </div>
-
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="public/js/core.js"></script>
+  <!-- DISPATCH MODAL -->
+  <div id="newsletter-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-mithila-indigo/65 backdrop-blur-xs" role="dialog" aria-modal="true">
+    <div class="relative w-full max-w-md bg-ivory mithila-double-border p-6 sm:p-8" onclick="event.stopPropagation()">
+      <div class="relative z-10 space-y-4">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span class="font-mono text-xs text-mithila-magenta">STUDIO DISPATCH</span>
+            <h3 class="font-display font-bold text-2xl text-mithila-indigo mt-1">Join the Studio Wire</h3>
+          </div>
+          <button type="button" onclick="closeNewsletterModal()" class="p-1.5 text-mithila-indigo border border-mithila-indigo/25">✕</button>
+        </div>
+        <p class="text-sm text-mithila-slate leading-relaxed">Receive occasional developer notes on new game builds, shaders, and creator tools.</p>
+        <form onsubmit="event.preventDefault(); document.getElementById('nl-status').classList.remove('hidden');" class="space-y-3">
+          <input type="email" required placeholder="you@studio.com" class="w-full px-3.5 py-2.5 bg-ivory-warm border border-mithila-indigo/30 text-sm text-mithila-indigo focus:outline-none" />
+          <button type="submit" class="btn-editorial w-full py-2.5 bg-mithila-indigo text-ivory text-xs font-medium uppercase tracking-wider">Subscribe Dispatch</button>
+        </form>
+        <p id="nl-status" class="hidden text-xs text-mithila-sage font-medium">Thank you! Subscribed.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPT & NEWS DATA -->
   <script src="public/js/data/newsData.js"></script>
   <script>
-    let currentNewsFilter = 'all';
-    let newsSearchQuery = '';
-
-    function handleNewsSearch(val) {
-      newsSearchQuery = (val || '').trim();
-      const clearBtn = document.getElementById('news-search-clear');
-      if (clearBtn) {
-        if (newsSearchQuery) {
-          clearBtn.classList.remove('hidden');
-        } else {
-          clearBtn.classList.add('hidden');
-        }
+    function createMithilaGamesLogoSVG() {
+      let petalsMarkup = '';
+      for (let i = 0; i < 32; i++) {
+        const angle = (i * 360) / 32;
+        petalsMarkup += `<g transform="rotate(${angle} 160 155)"><path d="M 150.5 41 C 151.5 29, 156 21, 160 16 C 164 21, 168.5 29, 169.5 41 Z" fill="#E8196A" stroke="#0E182B" stroke-width="2.1" /></g>`;
       }
-      renderNews();
+      return `
+        <svg viewBox="0 0 320 310" class="w-full h-auto block" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="160" cy="155" r="144" fill="#5A7A56" stroke="#0E182B" stroke-width="3.4" />
+          <g>${petalsMarkup}</g>
+          <circle cx="160" cy="155" r="115" fill="#0E182B" stroke="#0E182B" stroke-width="2.5" />
+          <g>
+            <path d="M 80 128 C 62 135, 47 146, 40 155 C 38.5 157, 38.5 159.5, 40 161.5 C 46 171, 56 181, 67 188 C 82 171, 86 148, 80 128 Z" fill="#FDBE11" />
+            <circle cx="62" cy="150" r="7.2" fill="#0E182B" />
+            <path d="M 86 125 C 104 119, 121 120, 141 130 C 166 143, 195 147, 213 132 C 227 120, 225 98, 208 92 C 194 87, 182 93, 176 101 C 178 84, 194 73, 212 76 C 218 77, 222 79, 225 81 C 224 57, 239 45, 259 46 C 245 58, 239 77, 239 102 C 239 158, 206 202, 156 214 C 122 222, 91 212, 72 193 C 89 175, 93 149, 86 125 Z" fill="#FDBE11" />
+          </g>
+        </svg>
+      `;
     }
 
-    function clearNewsSearch() {
-      const input = document.getElementById('news-search-input');
-      if (input) input.value = '';
-      newsSearchQuery = '';
-      const clearBtn = document.getElementById('news-search-clear');
-      if (clearBtn) clearBtn.classList.add('hidden');
-      renderNews();
+    document.getElementById('nav-emblem-mount').innerHTML = createMithilaGamesLogoSVG();
+    document.getElementById('footer-emblem-mount').innerHTML = createMithilaGamesLogoSVG();
+
+    const mobileBtn = document.getElementById('mobile-menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-menu-drawer');
+    if (mobileBtn && mobileDrawer) {
+      mobileBtn.addEventListener('click', () => { mobileDrawer.classList.toggle('hidden'); });
     }
 
-    function quickSearchTopic(query) {
-      const input = document.getElementById('news-search-input');
-      if (input) input.value = query;
-      // Reset category to all so the topic search searches across everything
-      filterNews('all', false);
-      handleNewsSearch(query);
-      if (typeof window.playGameSfx === 'function') window.playGameSfx('click');
+    function openNewsletterModal() {
+      const m = document.getElementById('newsletter-modal');
+      if (m) { m.classList.remove('hidden'); m.classList.add('flex'); }
     }
-
-    function filterNews(filter, resetSearch = false) {
-      currentNewsFilter = filter;
-      document.querySelectorAll('.news-filter-pill').forEach(btn => {
-        if (btn.getAttribute('data-news-filter') === filter) {
-          btn.className = 'news-filter-pill nav-game-tab active-tab cursor-pointer shrink-0';
-        } else {
-          btn.className = 'news-filter-pill nav-game-tab cursor-pointer text-slate-300 shrink-0';
-        }
-      });
-      if (resetSearch) {
-        clearNewsSearch();
-      } else {
-        renderNews();
-      }
+    function closeNewsletterModal() {
+      const m = document.getElementById('newsletter-modal');
+      if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
     }
+    window.openNewsletterModal = openNewsletterModal;
+    window.closeNewsletterModal = closeNewsletterModal;
 
-    function formatNewsRelativeDate(dateStr) {
-      if (!dateStr) return 'Recent';
-      try {
-        const now = new Date('2026-11-20T14:00:00Z');
-        const d = new Date(dateStr);
-        const diffHours = Math.round((now - d) / (1000 * 60 * 60));
-        if (diffHours >= 0 && diffHours < 24) return `${Math.max(1, diffHours)} hrs ago`;
-        if (diffHours >= 24 && diffHours < 48) return 'Yesterday';
-        if (diffHours >= 48 && diffHours < 168) return `${Math.round(diffHours / 24)} days ago`;
-        const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-        return `${d.getDate()} ${months[d.getMonth()]}`;
-      } catch (e) {
-        return dateStr;
-      }
-    }
+    let activeCategory = 'all';
+    let searchQuery = '';
 
-    function renderNews() {
+    function renderNewsList() {
       const container = document.getElementById('news-grid');
-      if (!container) return;
+      const noResults = document.getElementById('no-results');
+      if (!container || !window.NEWS_DATA) return;
 
-      const data = window.NEWS_DATA || [];
-      let items = currentNewsFilter === 'all' 
-        ? data 
-        : data.filter(a => a.category === currentNewsFilter);
+      const q = searchQuery.toLowerCase().trim();
+      const filtered = window.NEWS_DATA.filter(item => {
+        const matchesCat = (activeCategory === 'all') || 
+                           (item.category && item.category.toLowerCase().includes(activeCategory.toLowerCase())) ||
+                           (item.badge && item.badge.toLowerCase().includes(activeCategory.toLowerCase()));
+        
+        const matchesSearch = !q || 
+                              item.title.toLowerCase().includes(q) || 
+                              (item.summary && item.summary.toLowerCase().includes(q)) ||
+                              (item.tags && item.tags.some(t => t.toLowerCase().includes(q)));
+        return matchesCat && matchesSearch;
+      });
 
-      if (newsSearchQuery) {
-        const q = newsSearchQuery.toLowerCase();
-        items = items.filter(a => {
-          const title = (a.title || '').toLowerCase();
-          const summary = (a.summary || '').toLowerCase();
-          const cat = (a.category || '').toLowerCase();
-          const badge = (a.badge || '').toLowerCase();
-          const tags = (a.tags || []).join(' ').toLowerCase();
-          const content = (a.content || '').toLowerCase();
-          return title.includes(q) || summary.includes(q) || tags.includes(q) || cat.includes(q) || badge.includes(q) || content.includes(q);
-        });
-      }
-
-      const countEl = document.getElementById('news-result-count');
-      if (countEl) {
-        if (newsSearchQuery) {
-          countEl.textContent = `${items.length} OF ${data.length} MATCHING "${newsSearchQuery.toUpperCase()}"`;
-        } else if (currentNewsFilter !== 'all') {
-          countEl.textContent = `${items.length} IN ${currentNewsFilter}`;
-        } else {
-          countEl.textContent = `${items.length} DISPATCHES AVAILABLE`;
-        }
-      }
-
-      if (items.length === 0) {
-        container.innerHTML = `
-          <div class="py-16 text-center border border-dashed border-borderwire p-8 font-mono text-xs text-slate-400 space-y-4 rounded-2xl bg-surface/50">
-            <p class="text-sm">NO DISPATCHES FOUND MATCHING YOUR CURRENT SEARCH OR CATEGORY FILTER.</p>
-            <button type="button" onclick="filterNews('all'); clearNewsSearch();" class="game-btn game-btn-ochre px-4 py-2 rounded-lg text-void font-extrabold uppercase text-xs">
-              CLEAR FILTERS &amp; VIEW ALL
-            </button>
-          </div>
-        `;
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        noResults.classList.remove('hidden');
         return;
       }
 
-      // If we have at least 6 items, build the multi-tiered editorial news portal layout
-      if (items.length >= 6) {
-        const lead = items[0];
-        const secondary = items[1];
-        const cardFour = items.slice(2, 6);
-        const wireItems = items.slice(6, 10);
-        const remaining = items.slice(10);
-
-        container.innerHTML = `
-          <!-- SECTION 1: TOP EDITORIAL SPREAD -->
-          <section class="space-y-4">
-            <div class="flex items-center justify-between pb-2 border-b border-borderwire/60">
-              <span class="font-syne font-black text-white text-xs sm:text-sm tracking-wider uppercase flex items-center gap-1.5 cursor-default">
-                <span>TOP STORIES</span>
-                <span class="text-ochre">›</span>
-              </span>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 pb-8 border-b border-borderwire/60">
-              <!-- Lead Story Text (Left) -->
-              <div class="lg:col-span-4 flex flex-col justify-between order-2 lg:order-1">
-                <div class="space-y-3">
-                  <div class="flex items-center gap-2">
-                    <span class="game-sticker sticker-lime text-[10px] uppercase font-bold">${lead.badge || 'COVER STORY'}</span>
-                    <span class="text-slate-400 font-mono text-[11px]">${lead.category}</span>
-                  </div>
-                  <h2 
-                    onclick="openNewsModalById('${lead.id}')"
-                    class="font-syne font-black text-2xl sm:text-3xl text-white hover:text-ochre hover:underline leading-tight cursor-pointer transition-colors"
-                  >
-                    ${lead.title}
-                  </h2>
-                  <p class="font-sans text-sm text-slate-300 leading-relaxed line-clamp-4">
-                    ${lead.summary}
-                  </p>
-                </div>
-                <div class="mt-4 pt-3 border-t border-borderwire/40 text-xs font-mono text-slate-400 flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <span class="text-slate-200 font-semibold">${formatNewsRelativeDate(lead.date)}</span>
-                    <span>|</span>
-                    <span class="text-ochre font-bold">${lead.readTime}</span>
-                  </div>
-                  <button type="button" onclick="openNewsModalById('${lead.id}')" class="text-ochre hover:text-white font-bold text-xs uppercase flex items-center gap-1">
-                    <span>READ DOSSIER</span>
-                    <span>→</span>
-                  </button>
-                </div>
-              </div>
-
-              <!-- Lead Story Panoramic Photo (Center) -->
-              <div 
-                onclick="openNewsModalById('${lead.id}')" 
-                class="lg:col-span-5 order-1 lg:order-2 aspect-[16/10] sm:aspect-[16/9] w-full bg-void rounded-xl overflow-hidden relative cursor-pointer group shadow-2xl border border-borderwire hover:border-ochre/60 transition-all"
-              >
-                <img src="${lead.image}" alt="${lead.title}" width="640" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-void/70 via-transparent to-transparent pointer-events-none"></div>
-                <span class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-void/90 backdrop-blur-md border border-borderwire text-[10px] font-mono text-slate-300">
-                  CLICK TO EXPAND ARTICLE ⤢
+      noResults.classList.add('hidden');
+      container.innerHTML = filtered.map(item => `
+        <article class="mithila-double-border bg-ivory p-5 flex flex-col justify-between group hover:border-mithila-indigo transition-all">
+          <div class="relative z-10 space-y-4">
+            
+            <!-- Image Link -->
+            <a href="news/${item.id}.html" class="block relative aspect-[16/10] w-full overflow-hidden border border-mithila-indigo/25 bg-mithila-indigo">
+              <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='public/assets/images/wings_paper_hero.jpg'" />
+              <div class="absolute top-2.5 left-2.5">
+                <span class="px-2 py-0.5 bg-mithila-indigo text-ivory font-mono text-[10px] uppercase font-bold tracking-wider">
+                  ${item.badge || 'REPORT'}
                 </span>
               </div>
+            </a>
 
-              <!-- Secondary Featured Story with Badge (Right) -->
-              <div 
-                onclick="openNewsModalById('${secondary.id}')" 
-                class="lg:col-span-3 order-3 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-borderwire/60 lg:pl-6 pt-4 lg:pt-0 group cursor-pointer"
-              >
-                <div>
-                  <div class="aspect-video w-full bg-void rounded-lg overflow-hidden relative mb-3 border border-borderwire group-hover:border-ochre/60 transition-all shadow-md">
-                    <img src="${secondary.image}" alt="${secondary.title}" width="640" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded bg-red-600/90 text-white font-mono text-[9px] font-black uppercase tracking-wider flex items-center gap-1 shadow-md">
-                      <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
-                      <span>${secondary.badge && secondary.badge.includes('GTA') ? 'GTA 6' : 'HOT INTEL'}</span>
-                    </span>
-                  </div>
-                  <h3 class="font-syne font-black text-lg text-white group-hover:text-ochre group-hover:underline leading-snug transition-colors line-clamp-3">
-                    ${secondary.title}
-                  </h3>
-                  <p class="font-sans text-xs text-slate-300 leading-relaxed mt-2 line-clamp-3">
-                    ${secondary.summary}
-                  </p>
-                </div>
-                <div class="mt-4 pt-2 border-t border-borderwire/40 text-[11px] font-mono text-slate-400 flex items-center justify-between">
-                  <span>${formatNewsRelativeDate(secondary.date)} | ${secondary.category.split('&')[0]}</span>
-                  <span class="text-ochre group-hover:translate-x-0.5 transition-transform">→</span>
-                </div>
+            <!-- Metadata -->
+            <div>
+              <div class="flex items-center gap-2 font-mono text-xs text-mithila-slate mb-1">
+                <span>${item.date}</span>
+                <span>·</span>
+                <span class="text-mithila-magenta font-semibold">${item.readTime || '5 MIN'}</span>
               </div>
-            </div>
-          </section>
-
-          <!-- SECTION 2: 4-COLUMN EDITORIAL DISPATCHES + STUDIO WIRE SIDEBAR -->
-          <section class="space-y-4">
-            <div class="flex items-center justify-between pb-2 border-b border-borderwire/60">
-              <span class="font-syne font-black text-white text-xs sm:text-sm tracking-wider uppercase flex items-center gap-1.5">
-                <span>MORE DISPATCHES</span>
-                <span class="text-ochre">›</span>
-              </span>
+              <h2 class="font-display font-bold text-xl text-mithila-indigo group-hover:text-mithila-magenta transition-colors">
+                <a href="news/${item.id}.html">${item.title}</a>
+              </h2>
+              <p class="mt-2 text-xs sm:text-sm text-mithila-slate leading-relaxed line-clamp-3">
+                ${item.summary || ''}
+              </p>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
-              <!-- 4-Column News Cards (Left 9 cols) - Clean Editorial Layout matching Reference -->
-              <div class="lg:col-span-9 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                ${cardFour.map(a => `
-                  <article 
-                    onclick="openNewsModalById('${a.id}')" 
-                    class="group cursor-pointer flex flex-col justify-between"
-                  >
-                    <div>
-                      <!-- Clean 16:9 Thumbnail (Prominent & High-Impact) -->
-                      <div class="aspect-video w-full bg-void rounded-lg overflow-hidden relative mb-3 border border-borderwire/70 group-hover:border-ochre transition-all shadow-md">
-                        <img src="${a.image}" alt="${a.title}" width="640" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                      </div>
-                      
-                      <!-- Category Badge Tag -->
-                      <span class="text-xs font-mono font-bold text-ochre uppercase tracking-wider block mb-1">
-                        ${a.badge || a.category.split('&')[0].trim()}
-                      </span>
-
-                      <!-- Bold, Fully Visible Headline (Wraps Naturally, No Ugly 2-Word Truncation) -->
-                      <h4 class="font-syne font-bold text-base text-white group-hover:text-ochre group-hover:underline leading-snug line-clamp-3 transition-colors">
-                        ${a.title}
-                      </h4>
-
-                      <!-- Clear, Legible 2-Line Summary Preview -->
-                      <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed mt-2 line-clamp-2">
-                        ${a.summary}
-                      </p>
-                    </div>
-
-                    <!-- Clean Metadata Footer -->
-                    <div class="mt-3 pt-2 border-t border-borderwire/40 text-[11px] font-mono text-slate-400 flex items-center justify-between">
-                      <span>${formatNewsRelativeDate(a.date)} | ${a.category.split('&')[0].trim()}</span>
-                      <span class="text-ochre text-xs group-hover:translate-x-0.5 transition-transform font-bold">→</span>
-                    </div>
-                  </article>
-                `).join('')}
-              </div>
-
-              <!-- Editorial Wire / Ticker (Right 3 cols) -->
-              <div class="lg:col-span-3 flex flex-col divide-y divide-borderwire/60 border-t lg:border-t-0 lg:border-l border-borderwire/60 lg:pl-6 pt-4 lg:pt-0">
-                <div class="pb-3 mb-1 flex items-center justify-between">
-                  <span class="text-xs font-mono font-bold uppercase tracking-wider text-ochre flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-ochre animate-pulse"></span>
-                    <span>STUDIO WIRE</span>
-                  </span>
-                  <span class="text-[10px] font-mono text-slate-500">LIVE FEED</span>
-                </div>
-                ${wireItems.map(a => `
-                  <article onclick="openNewsModalById('${a.id}')" class="py-3.5 group cursor-pointer">
-                    <h4 class="font-syne font-bold text-sm text-white group-hover:text-ochre group-hover:underline leading-snug transition-colors line-clamp-2">
-                      ${a.title}
-                    </h4>
-                    <p class="font-sans text-xs text-slate-400 leading-relaxed mt-1.5 line-clamp-2">
-                      ${a.summary}
-                    </p>
-                    <div class="mt-2 text-[10px] font-mono text-slate-500 flex items-center justify-between">
-                      <span>${formatNewsRelativeDate(a.date)} | ${a.category.split('&')[0].trim()}</span>
-                      <span class="text-ochre opacity-0 group-hover:opacity-100 transition-opacity font-bold">READ →</span>
-                    </div>
-                  </article>
-                `).join('')}
-              </div>
-            </div>
-          </section>
-
-          <!-- SECTION 3: FEATURED SPOTLIGHT + SPACIOUS 3-COLUMN MAGAZINE ARCHIVE -->
-          ${remaining.length > 0 ? (() => {
-            const spotlight = remaining.slice(0, 2);
-            const gridCards = remaining.slice(2);
-            return `
-            <section class="pt-8 border-t border-borderwire/60 space-y-8">
-              <div class="flex items-center justify-between">
-                <span class="font-syne font-black text-white text-xs sm:text-sm tracking-wider uppercase flex items-center gap-1.5">
-                  <span>INVESTIGATIVE REPORTS &amp; TECH GUIDES</span>
-                  <span class="text-ochre">›</span>
-                </span>
-              </div>
-
-              <!-- Two Featured Horizontal/Large Spotlight Cards -->
-              ${spotlight.length === 2 ? `
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 pb-8 border-b border-borderwire/60">
-                  ${spotlight.map(a => `
-                    <article 
-                      onclick="openNewsModalById('${a.id}')"
-                      class="group cursor-pointer flex flex-col sm:flex-row gap-5 p-4 rounded-xl bg-surface/40 border border-borderwire/70 hover:border-ochre/80 transition-all duration-300 shadow-lg hover:bg-surface/70"
-                    >
-                      <div class="aspect-video sm:aspect-square sm:w-48 flex-shrink-0 bg-void rounded-lg overflow-hidden border border-borderwire/60 group-hover:border-ochre/80 transition-colors">
-                        <img src="${a.image}" alt="${a.title}" width="640" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                      </div>
-                      <div class="flex flex-col justify-between flex-1">
-                        <div>
-                          <div class="flex items-center gap-2 mb-1.5">
-                            <span class="game-sticker sticker-gold text-[9px] uppercase font-bold">${a.badge || 'SPOTLIGHT'}</span>
-                            <span class="text-[11px] font-mono text-slate-400">${a.category.split('&')[0]}</span>
-                          </div>
-                          <h3 class="font-syne font-black text-lg text-white group-hover:text-ochre group-hover:underline leading-snug line-clamp-2 transition-colors">
-                            ${a.title}
-                          </h3>
-                          <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed mt-2 line-clamp-3">
-                            ${a.summary}
-                          </p>
-                        </div>
-                        <div class="mt-4 pt-2.5 border-t border-borderwire/40 text-xs font-mono text-slate-400 flex items-center justify-between">
-                          <span>${formatNewsRelativeDate(a.date)} | ${a.readTime}</span>
-                          <span class="text-ochre font-bold flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
-                            <span>READ INTEL</span>
-                            <span>→</span>
-                          </span>
-                        </div>
-                      </div>
-                    </article>
-                  `).join('')}
-                </div>
-              ` : ''}
-
-              <!-- Spacious 3-Column Magazine Grid (High Width & Full Legibility) -->
-              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                ${(spotlight.length === 2 ? gridCards : remaining).map(a => `
-                  <article 
-                    onclick="openNewsModalById('${a.id}')" 
-                    class="group cursor-pointer flex flex-col justify-between p-4 rounded-xl bg-surface/30 border border-borderwire/60 hover:border-ochre/80 transition-all duration-300 hover:bg-surface/60 shadow-md"
-                  >
-                    <div>
-                      <!-- Large 16:9 Thumbnail -->
-                      <div class="aspect-video w-full bg-void rounded-lg overflow-hidden relative mb-3.5 border border-borderwire/60 group-hover:border-ochre transition-all shadow-md">
-                        <img src="${a.image}" alt="${a.title}" width="640" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                      </div>
-
-                      <!-- Category Tag & Read Time -->
-                      <div class="flex items-center justify-between mb-1.5">
-                        <span class="text-xs font-mono font-bold text-ochre uppercase tracking-wider">
-                          ${a.badge || a.category.split('&')[0].trim()}
-                        </span>
-                        <span class="text-[11px] font-mono text-slate-400">
-                          ${a.readTime}
-                        </span>
-                      </div>
-
-                      <!-- Large Bold Title (Clear, Legible, High-Contrast) -->
-                      <h4 class="font-syne font-bold text-base sm:text-lg text-white group-hover:text-ochre group-hover:underline leading-snug line-clamp-2 transition-colors">
-                        ${a.title}
-                      </h4>
-
-                      <!-- Clean Summary Excerpt -->
-                      <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed mt-2 line-clamp-2">
-                        ${a.summary}
-                      </p>
-                    </div>
-
-                    <!-- Card Footer -->
-                    <div class="mt-4 pt-3 border-t border-borderwire/40 text-xs font-mono text-slate-400 flex items-center justify-between">
-                      <span>${formatNewsRelativeDate(a.date)}</span>
-                      <span class="text-ochre font-bold group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
-                        <span>READ INTEL</span>
-                        <span>→</span>
-                      </span>
-                    </div>
-                  </article>
-                `).join('')}
-              </div>
-            </section>
-            `;
-          })() : ''}
-        `;
-      } else {
-        // Fallback for filtered results with fewer than 6 items
-        container.innerHTML = `
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            ${items.map(a => `
-              <article 
-                onclick="openNewsModalById('${a.id}')" 
-                class="group cursor-pointer flex flex-col justify-between p-4 rounded-xl bg-surface/40 border border-borderwire/70 hover:border-ochre/80 transition-all duration-300 shadow-md hover:bg-surface/70"
-              >
-                <div>
-                  <div class="aspect-video w-full bg-void rounded-lg overflow-hidden relative mb-3.5 border border-borderwire/60 group-hover:border-ochre transition-all shadow-md">
-                    <img src="${a.image}" alt="${a.title}" width="640" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                  </div>
-                  <div class="flex items-center justify-between mb-1.5">
-                    <span class="text-xs font-mono font-bold text-ochre uppercase tracking-wider">
-                      ${a.badge || a.category.split('&')[0]}
-                    </span>
-                    <span class="text-[11px] font-mono text-slate-400">
-                      ${a.readTime}
-                    </span>
-                  </div>
-                  <h4 class="font-syne font-bold text-base sm:text-lg text-white group-hover:text-ochre group-hover:underline leading-snug line-clamp-2 transition-colors">
-                    ${a.title}
-                  </h4>
-                  <p class="font-sans text-xs sm:text-sm text-slate-300 leading-relaxed mt-2 line-clamp-3">
-                    ${a.summary}
-                  </p>
-                </div>
-                <div class="mt-4 pt-3 border-t border-borderwire/40 text-xs font-mono text-slate-400 flex items-center justify-between">
-                  <span>${formatNewsRelativeDate(a.date)}</span>
-                  <span class="text-ochre group-hover:translate-x-0.5 transition-transform font-bold flex items-center gap-1">
-                    <span>READ INTEL</span>
-                    <span>→</span>
-                  </span>
-                </div>
-              </article>
-            `).join('')}
           </div>
-        `;
-      }
+
+          <!-- Card Footer -->
+          <div class="relative z-10 pt-4 mt-4 border-t border-mithila-indigo/15 flex items-center justify-between text-xs font-mono">
+            <span class="text-mithila-slate font-medium">${item.author || 'Mithila Games'}</span>
+            <a href="news/${item.id}.html" class="btn-editorial px-3 py-1.5 bg-mithila-indigo text-ivory font-semibold text-xs hover:opacity-90">
+              Read Article &rarr;
+            </a>
+          </div>
+        </article>
+      `).join('');
     }
 
-    function openNewsModalById(id, updateUrl = true) {
-      if (!window.NEWS_DATA) return;
-      const article = window.NEWS_DATA.find(a => a.id === id);
-      if (article) {
-        openNewsModal(article, updateUrl);
-      }
-    }
-
-    // --- ACTIVE NEWS MODAL GALLERY CONTROLLER ---
-    window.activeNewsGallery = {
-      images: [],
-      currentIndex: 0,
-      title: ''
-    };
-
-    function setModalNewsImageIndex(index) {
-      const gallery = window.activeNewsGallery;
-      if (!gallery || !gallery.images || gallery.images.length === 0) return;
-
-      gallery.currentIndex = ((index % gallery.images.length) + gallery.images.length) % gallery.images.length;
-      const imgEl = document.getElementById('modal-news-img');
-      const counterEl = document.getElementById('modal-news-img-counter');
-      const galleryContainer = document.getElementById('modal-news-gallery');
-
-      if (imgEl) {
-        if (typeof window.playGameSfx === 'function') window.playGameSfx('hover');
-        imgEl.classList.add('modal-image-swap');
-        setTimeout(() => {
-          imgEl.src = gallery.images[gallery.currentIndex];
-          imgEl.classList.remove('modal-image-swap');
-          imgEl.classList.add('modal-image-ready');
-          setTimeout(() => imgEl.classList.remove('modal-image-ready'), 220);
-        }, 90);
-      }
-      if (counterEl) {
-        counterEl.textContent = `${gallery.currentIndex + 1} / ${gallery.images.length}`;
-      }
-
-      if (galleryContainer) {
-        const thumbs = galleryContainer.querySelectorAll('[data-news-thumb-idx]');
-        thumbs.forEach((th, idx) => {
-          if (idx === gallery.currentIndex) {
-            th.className = 'w-20 h-14 sm:w-24 sm:h-16 shrink-0 rounded-lg overflow-hidden border-2 border-ochre scale-105 opacity-100 transition-all shadow-md';
-          } else {
-            th.className = 'w-20 h-14 sm:w-24 sm:h-16 shrink-0 rounded-lg overflow-hidden border-2 border-borderwire opacity-60 hover:opacity-100 transition-all';
-          }
-        });
-      }
-    }
-
-    function stepModalNewsImage(step) {
-      setModalNewsImageIndex(window.activeNewsGallery.currentIndex + step);
-    }
-
-    function openActiveNewsImageViewer() {
-      const gallery = window.activeNewsGallery;
-      if (!gallery || !gallery.images || gallery.images.length === 0) return;
-      if (typeof window.openImageViewer === 'function') {
-        window.openImageViewer(gallery.images, gallery.currentIndex, gallery.title);
-      }
-    }
-
-    function openNewsModal(article, updateUrl = true) {
-      const modal = document.getElementById('news-modal');
-      if (!modal) return;
-
-      // Extract images array with fallback to single image
-      let images = [];
-      if (article.images && Array.isArray(article.images) && article.images.length > 0) {
-        images = article.images.filter(Boolean);
-      } else if (article.image) {
-        images = [article.image];
-      }
-
-      window.activeNewsGallery = {
-        images: images,
-        currentIndex: 0,
-        title: article.title || 'Studio Dispatch'
-      };
-
-      document.getElementById('modal-news-title').textContent = article.title;
-      document.getElementById('modal-news-category').textContent = article.category;
-      document.getElementById('modal-news-date').textContent = article.date;
-      document.getElementById('modal-news-badge').textContent = article.badge || 'DISPATCH';
-      
-      const img = document.getElementById('modal-news-img');
-      if (img) {
-        img.src = images[0] || '';
-        img.alt = article.title;
-      }
-
-      const counterEl = document.getElementById('modal-news-img-counter');
-      const prevBtn = document.getElementById('modal-news-prev-btn');
-      const nextBtn = document.getElementById('modal-news-next-btn');
-      const galleryContainer = document.getElementById('modal-news-gallery');
-
-      if (counterEl) {
-        if (images.length > 1) {
-          counterEl.classList.remove('hidden');
-          counterEl.textContent = `1 / ${images.length}`;
-        } else {
-          counterEl.classList.add('hidden');
-        }
-      }
-
-      if (prevBtn && nextBtn) {
-        if (images.length > 1) {
-          prevBtn.classList.remove('hidden');
-          prevBtn.classList.add('flex');
-          nextBtn.classList.remove('hidden');
-          nextBtn.classList.add('flex');
-        } else {
-          prevBtn.classList.add('hidden');
-          prevBtn.classList.remove('flex');
-          nextBtn.classList.add('hidden');
-          nextBtn.classList.remove('flex');
-        }
-      }
-
-      if (galleryContainer) {
-        if (images.length > 1) {
-          galleryContainer.classList.remove('hidden');
-          galleryContainer.innerHTML = images.map((src, idx) => `
-            <button 
-              type="button" 
-              data-news-thumb-idx="${idx}"
-              onclick="setModalNewsImageIndex(${idx})"
-              class="w-20 h-14 sm:w-24 sm:h-16 shrink-0 rounded-lg overflow-hidden border-2 transition-all ${idx === 0 ? 'border-ochre scale-105 opacity-100 shadow-md' : 'border-borderwire opacity-60 hover:opacity-100'}"
-              aria-label="Dispatch thumbnail ${idx + 1}"
-            >
-              <img src="${src}" alt="Gallery ${idx + 1}" width="96" height="64" class="w-full h-full object-cover">
-            </button>
-          `).join('');
-        } else {
-          galleryContainer.classList.add('hidden');
-          galleryContainer.innerHTML = '';
-        }
-      }
-
-      const summaryEl = document.getElementById('modal-news-summary');
-      if (summaryEl) {
-        if (article.summary) {
-          summaryEl.textContent = article.summary;
-          summaryEl.classList.remove('hidden');
-        } else {
-          summaryEl.classList.add('hidden');
-        }
-      }
-
-      document.getElementById('modal-news-author').textContent = article.author;
-      document.getElementById('modal-news-readtime').textContent = article.readTime;
-      document.getElementById('modal-news-content').innerHTML = article.content;
-
-      if (updateUrl && article.id) {
-        const url = new URL(window.location);
-        url.searchParams.set('article', article.id);
-        window.history.pushState({ articleOpen: true, articleId: article.id }, '', url);
-      }
-
-      const newsImgContainer = document.getElementById('modal-news-img-container');
-      if (newsImgContainer && !newsImgContainer._hasSwipe && typeof window.addSwipeListener === 'function') {
-        newsImgContainer._hasSwipe = true;
-        window.addSwipeListener(newsImgContainer, () => stepModalNewsImage(1), () => stepModalNewsImage(-1));
-      }
-
-      window.showGameModal('news-modal');
-    }
-
-    function closeNewsModal(updateUrl = true) {
-      window.hideGameModal('news-modal');
-
-      if (updateUrl) {
-        const url = new URL(window.location);
-        if (url.searchParams.has('article')) {
-          url.searchParams.delete('article');
-          window.history.pushState({}, '', url.pathname + (url.search ? url.search : ''));
-        }
-      }
-    }
-
-    function copyNewsUrl() {
-      const currentUrl = window.location.href;
-      navigator.clipboard.writeText(currentUrl).then(() => {
-        const btn = document.getElementById('modal-news-share-btn');
-        if (btn) {
-          const orig = btn.textContent;
-          btn.textContent = 'COPIED!';
-          setTimeout(() => { btn.textContent = orig; }, 1500);
-        }
+    function filterNews(cat, btn) {
+      activeCategory = cat;
+      document.querySelectorAll('.news-cat-pill').forEach(b => {
+        b.className = 'news-cat-pill px-3 py-1.5 bg-ivory-warm text-mithila-slate border border-mithila-indigo/25 hover:border-mithila-indigo hover:text-mithila-indigo rounded-[2px] transition-colors';
       });
+      if (btn) {
+        btn.className = 'news-cat-pill px-3 py-1.5 bg-mithila-indigo text-ivory font-semibold rounded-[2px] transition-colors';
+      }
+      renderNewsList();
     }
 
-    function checkNewsDeepLink() {
+    function handleNewsSearch(val) {
+      searchQuery = val;
+      renderNewsList();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
       const params = new URLSearchParams(window.location.search);
-      const query = params.get('q');
-      if (query) {
+      const q = params.get('q');
+      if (q) {
+        searchQuery = q;
         const input = document.getElementById('news-search-input');
-        if (input) input.value = query;
-        handleNewsSearch(query);
+        if (input) input.value = q;
       }
-      const category = params.get('category');
-      if (category) {
-        filterNews(category);
-      }
-      const articleId = params.get('article');
-      if (articleId && window.NEWS_DATA) {
-        const item = window.NEWS_DATA.find(a => a.id === articleId);
-        if (item) {
-          setTimeout(() => openNewsModal(item, false), 150);
-        }
-      }
-    }
-
-    window.addEventListener('popstate', () => {
-      const params = new URLSearchParams(window.location.search);
-      if (params.has('article')) {
-        checkNewsDeepLink();
-      } else {
-        closeNewsModal(false);
-      }
+      renderNewsList();
     });
-
-    // --- EMAIL SUBSCRIPTION POPUP & GOOGLE FORM DISPATCH ---
-    function openNewsletterModal() {
-      if (typeof window.openNewsletterModal === 'function') {
-        window.openNewsletterModal();
-      }
-    }
-
-    function closeNewsletterModal() {
-      if (typeof window.closeNewsletterModal === 'function') {
-        window.closeNewsletterModal();
-      }
-    }
-
-    function submitGoogleNewsletter(e) {
-      e.preventDefault();
-      const emailInput = document.getElementById('subscriber-email');
-      const email = emailInput ? emailInput.value.trim() : '';
-      const status = document.getElementById('subscriber-status');
-      const btn = document.getElementById('subscriber-submit-btn');
-
-      if (!email) return;
-
-      btn.disabled = true;
-      btn.textContent = 'SUBMITTING...';
-      if (status) {
-        status.classList.remove('hidden');
-        status.textContent = 'Subscribing to News & Update Letter...';
-      }
-
-      const formUrl = 'https://docs.google.com/forms/d/e/1FAIpQLScxfDsAnnoPtq8w5GdNVhzHdrxUqe1Py5c-AyfqCFbnNlOrlA/formResponse';
-      
-      const payload = new URLSearchParams();
-      payload.append('entry.1884408784', 'News & Updates Subscriber');
-      payload.append('entry.1819151916', email);
-      payload.append('entry.195861844', '[NEWSLETTER] Subscribed to Studio News & Update Letter.');
-
-      let completed = false;
-      const finalizeSuccess = () => {
-        if (completed) return;
-        completed = true;
-        if (status) {
-          status.classList.remove('hidden');
-          status.innerHTML = `<span class="text-emerald-400 font-bold">[SUCCESS]</span> ${email} is now subscribed to News & Updates!`;
-        }
-        btn.textContent = 'SUBSCRIBED';
-        if (emailInput) emailInput.value = '';
-        setTimeout(() => {
-          btn.disabled = false;
-          btn.textContent = 'SUBSCRIBE TO UPDATE LETTER';
-          closeNewsletterModal();
-        }, 1000);
-      };
-
-      try {
-        fetch(formUrl, {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: payload
-        }).then(finalizeSuccess).catch(finalizeSuccess);
-      } catch (err) {
-        finalizeSuccess();
-      }
-
-      setTimeout(finalizeSuccess, 1200);
-    }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', () => {
-        renderNews();
-        checkNewsDeepLink();
-      });
-    } else {
-      renderNews();
-      checkNewsDeepLink();
-    }
   </script>
 </body>
 </html>

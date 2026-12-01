@@ -274,6 +274,36 @@ window.GAMES_DATA = [
     ],
     downloadText: "PLAY ON ITCH.IO ↗",
     downloadUrl: "https://mithilagames.itch.io/post-bounce"
+  },
+
+  {
+    id: "game-block-roll",
+    title: "Block Roll",
+    category: "CASUAL PUZZLE • PLAYABLE BUILD",
+    price: "FREE",
+    image: "content/block_roll/cover.webp",
+    images: [
+      "content/block_roll/cover.webp",
+      "content/block_roll/header.png",
+      "content/block_roll/screen1.png",
+      "content/block_roll/screen2.png"
+    ],
+    badge: "PLAY IN BROWSER",
+    platform: "HTML5, Browser",
+    engine: "GODOT",
+    genre: "Casual, Puzzle",
+    statusText: "RELEASED",
+    shortDesc: "Just a casual puzzle game. Roll the block across spatial grid challenges directly in your browser.",
+    fullDesc: "Block Roll is a casual puzzle game built in Godot by Mithila Games. Navigate and roll your block through spatial puzzle challenges directly in your web browser with zero installation needed.",
+    specs: [
+      { label: "PLATFORMS", value: "HTML5 (Browser)" },
+      { label: "ENGINE", value: "Godot" },
+      { label: "GENRE", value: "Casual Puzzle" },
+      { label: "STATUS", value: "Released" },
+      { label: "PUBLISHER", value: "Mithila Games" }
+    ],
+    downloadText: "PLAY ON ITCH.IO ↗",
+    downloadUrl: "https://mithilagames.itch.io/block-roll"
   }
 
 ];
