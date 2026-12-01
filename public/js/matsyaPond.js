@@ -38,10 +38,14 @@
   };
 
   let width = 0;
+  let viewHeight = 0;
   let height = 0;
   let dpr = 1;
   const BORDER_MARGIN = 0;
   let paperGrainPattern = null;
+  let laharPattern = null;
+  let laharPatternStepX = 0;
+  let fishSprites = [];
   let lastFrameTime = 0;
   let rafId = null;
   const reducedMotionQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
@@ -114,18 +118,50 @@
     paperGrainPattern = ctx.createPattern(off, 'repeat');
   }
 
+  function buildLaharPattern(stepX, stepY) {
+    const off = document.createElement('canvas');
+    off.width = stepX;
+    off.height = stepY * 2;
+    const o = off.getContext('2d');
+    o.lineWidth = 1.15;
+    for (let row = 0; row < 2; row++) {
+      const offset = (row % 2) * (stepX * 0.5);
+      for (let col = -1; col <= 2; col++) {
+        const cx = col * stepX + offset;
+        const cy = row * stepY;
+        o.beginPath();
+        o.arc(cx, cy, 36, 0.1 * Math.PI, 0.9 * Math.PI);
+        o.strokeStyle = PALETTE.laharStroke;
+        o.stroke();
+
+        o.beginPath();
+        o.arc(cx, cy, 29, 0.16 * Math.PI, 0.84 * Math.PI);
+        o.strokeStyle = PALETTE.laharInner;
+        o.stroke();
+      }
+    }
+    laharPattern = ctx.createPattern(off, 'repeat');
+    laharPatternStepX = stepX;
+  }
+
   function resize() {
     const newW = document.documentElement.clientWidth || window.innerWidth;
-    const newH = Math.max(document.documentElement.scrollHeight, window.innerHeight);
-    if (newW === width && Math.abs(newH - height) < 4) return;
+    const newVH = window.innerHeight || 800;
+    const newH = Math.max(document.documentElement.scrollHeight, newVH);
+    if (newW === width && newVH === viewHeight && Math.abs(newH - height) < 4) return;
     width = newW;
+    viewHeight = newVH;
     height = newH;
     const lowPower = isLowEndOrMobile();
-    dpr = lowPower ? 1 : (height > 2400 ? Math.min(window.devicePixelRatio || 1, 1.25) : Math.min(window.devicePixelRatio || 1, 1.5));
+    dpr = lowPower ? 1 : Math.min(window.devicePixelRatio || 1, 1.5);
     canvas.width = Math.floor(width * dpr);
-    canvas.height = Math.floor(height * dpr);
+    canvas.height = Math.floor(viewHeight * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     if (!paperGrainPattern && !lowPower) buildPaperGrain();
+    const desiredStepX = width < 640 ? 112 : 84;
+    if (!laharPattern || laharPatternStepX !== desiredStepX) {
+      buildLaharPattern(desiredStepX, width < 640 ? 68 : 52);
+    }
   }
 
   let resizeTimer = null;
@@ -346,6 +382,252 @@
     }
   }
 
+  const SPRITE_SCALE = 1.25;
+  const SPRITE_W = 160;
+  const SPRITE_H = 110;
+  const SPRITE_OX = 72;
+  const SPRITE_OY = 58;
+
+  function buildFishSprite(colorIdx) {
+    const off = document.createElement('canvas');
+    off.width = SPRITE_W;
+    off.height = SPRITE_H;
+    const c = off.getContext('2d');
+    const s = SPRITE_SCALE;
+    const base = getScaleBandColors();
+    const colors = [
+      base[colorIdx % 4],
+      base[(colorIdx + 1) % 4],
+      base[(colorIdx + 2) % 4],
+      base[(colorIdx + 3) % 4]
+    ];
+
+    c.save();
+    c.translate(SPRITE_OX, SPRITE_OY);
+
+    const snoutX = 56 * s;
+    const snoutY = 2 * s;
+    const tailBaseX = -46 * s;
+    const tailBaseY = 2 * s;
+
+    // Dorsal Fin
+    c.save();
+    c.beginPath();
+    c.moveTo(-4 * s, -22 * s);
+    c.quadraticCurveTo(-16 * s, -39 * s, -32 * s, -33 * s);
+    c.quadraticCurveTo(-27 * s, -23 * s, -24 * s, -17 * s);
+    c.closePath();
+    c.fillStyle = colors[1];
+    c.fill();
+    c.lineWidth = 2.0;
+    c.strokeStyle = PALETTE.ink;
+    c.stroke();
+
+    c.beginPath();
+    for (let r = 0; r < 5; r++) {
+      const t = r / 4;
+      c.moveTo((-8 - t * 14) * s, -20 * s);
+      c.lineTo((-14 - t * 16) * s, (-34 + t * 3) * s);
+    }
+    c.lineWidth = 1.0;
+    c.stroke();
+    c.restore();
+
+    const traceSideTorso = () => {
+      c.beginPath();
+      c.moveTo(snoutX, snoutY);
+      c.bezierCurveTo(32 * s, -26 * s, -14 * s, -28 * s, tailBaseX, tailBaseY - 9 * s);
+      c.lineTo(tailBaseX, tailBaseY + 9 * s);
+      c.bezierCurveTo(-16 * s, 24 * s, 24 * s, 24 * s, snoutX, snoutY);
+      c.closePath();
+    };
+
+    traceSideTorso();
+    c.fillStyle = PALETTE.headCream;
+    c.fill();
+
+    c.save();
+    traceSideTorso();
+    c.clip();
+
+    const scaleCols = 9;
+    const scaleRows = 5;
+    const scaleR = 6.2 * s;
+
+    for (let col = scaleCols - 1; col >= 0; col--) {
+      const tCol = col / (scaleCols - 1);
+      const baseX = (18 - tCol * 60) * s;
+      const archTopY = (-22 + Math.pow(tCol - 0.35, 2) * 26) * s;
+      const bandColor = colors[col % 4];
+
+      for (let row = 0; row < scaleRows; row++) {
+        const sy = archTopY + row * (scaleR * 1.12);
+        const sx = baseX + (row % 2) * (scaleR * 0.45);
+
+        c.beginPath();
+        c.arc(sx, sy, scaleR, -Math.PI * 0.65, Math.PI * 0.65);
+        c.closePath();
+        c.fillStyle = bandColor;
+        c.fill();
+        c.lineWidth = 1.6;
+        c.strokeStyle = PALETTE.ink;
+        c.stroke();
+
+        c.beginPath();
+        c.arc(sx - 1.4 * s, sy, scaleR * 0.55, -Math.PI * 0.5, Math.PI * 0.5);
+        c.lineWidth = 0.85;
+        c.stroke();
+      }
+    }
+
+    const ribbonBands = 11;
+    const ribStartX = 18 * s;
+    const ribEndX = -45 * s;
+    const ribStep = (ribEndX - ribStartX) / ribbonBands;
+
+    for (let b = 0; b < ribbonBands; b++) {
+      const x0 = ribStartX + b * ribStep;
+      const x1 = x0 + ribStep;
+      const midX = (x0 + x1) * 0.5;
+      const norm = b / ribbonBands;
+
+      const wave0 = Math.sin(norm * Math.PI * 1.35) * 4.5 * s;
+      const wave1 = Math.sin(((b + 1) / ribbonBands) * Math.PI * 1.35) * 4.5 * s;
+
+      const topY0 = (4 - norm * 6) * s + wave0;
+      const topY1 = (4 - ((b + 1) / ribbonBands) * 6) * s + wave1;
+      const botY0 = (21 - norm * 11) * s + wave0 * 0.6;
+      const botY1 = (21 - ((b + 1) / ribbonBands) * 11) * s + wave1 * 0.6;
+
+      c.beginPath();
+      c.moveTo(x0, topY0);
+      c.lineTo(x1, topY1);
+      c.quadraticCurveTo(x1 + 3.5 * s, (topY1 + botY1) * 0.5, x1, botY1);
+      c.lineTo(x0, botY0);
+      c.quadraticCurveTo(x0 + 3.5 * s, (topY0 + botY0) * 0.5, x0, topY0);
+      c.closePath();
+
+      c.fillStyle = colors[b % 4];
+      c.fill();
+      c.lineWidth = 1.65;
+      c.strokeStyle = PALETTE.ink;
+      c.stroke();
+
+      const innerTop0 = topY0 + 3.2 * s;
+      const innerTop1 = topY1 + 3.2 * s;
+      const innerBot0 = botY0 - 3.2 * s;
+      const innerBot1 = botY1 - 3.2 * s;
+
+      if (innerBot0 - innerTop0 > 2.5 * s) {
+        c.beginPath();
+        c.moveTo(x0, innerTop0);
+        c.lineTo(x1, innerTop1);
+        c.lineTo(x1, innerBot1);
+        c.lineTo(x0, innerBot0);
+        c.closePath();
+        c.fillStyle = PALETTE.headCream;
+        c.fill();
+        c.lineWidth = 1.2;
+        c.strokeStyle = PALETTE.ink;
+        c.stroke();
+
+        c.beginPath();
+        c.moveTo(midX - 2.2 * s, innerTop0);
+        c.lineTo(midX + 1.8 * s, innerBot0);
+        c.moveTo(x0 - 1.2 * s, innerTop0);
+        c.lineTo(midX - 1.0 * s, innerBot0);
+        c.lineWidth = 1.05;
+        c.strokeStyle = PALETTE.ink;
+        c.stroke();
+      }
+    }
+
+    c.beginPath();
+    c.moveTo(snoutX, snoutY);
+    c.lineTo(20 * s, -26 * s);
+    c.lineTo(20 * s, 26 * s);
+    c.closePath();
+    c.fillStyle = PALETTE.headCream;
+    c.fill();
+
+    c.beginPath();
+    c.arc(40.5 * s, 0, 24 * s, Math.PI * 0.64, Math.PI * 1.36);
+    c.lineWidth = 2.0;
+    c.strokeStyle = PALETTE.ink;
+    c.stroke();
+
+    for (let d = 0; d < 12; d++) {
+      const t = d / 11;
+      const rad = Math.PI * (0.68 + t * 0.64);
+      const gx = 40.5 * s + Math.cos(rad) * 24 * s;
+      const gy = Math.sin(rad) * 24 * s;
+      c.beginPath();
+      c.arc(gx, gy, 1.3 * s, 0, Math.PI * 2);
+      c.fillStyle = PALETTE.ink;
+      c.fill();
+    }
+
+    c.restore();
+
+    traceSideTorso();
+    c.lineWidth = 2.5;
+    c.strokeStyle = PALETTE.ink;
+    c.stroke();
+
+    c.beginPath();
+    c.moveTo(snoutX - 1 * s, snoutY);
+    c.quadraticCurveTo(47 * s, 6.5 * s, 40 * s, 5.5 * s);
+    c.quadraticCurveTo(47 * s, 3.0 * s, snoutX - 1 * s, snoutY);
+    c.fillStyle = PALETTE.vermilion;
+    c.fill();
+    c.lineWidth = 1.35;
+    c.strokeStyle = PALETTE.ink;
+    c.stroke();
+
+    const eyeX = 33 * s;
+    const eyeY = -3.2 * s;
+    const eyeR = 6.2 * s;
+
+    c.beginPath();
+    c.arc(eyeX, eyeY, eyeR, 0, Math.PI * 2);
+    c.fillStyle = PALETTE.headCream;
+    c.fill();
+    c.lineWidth = 2.1;
+    c.strokeStyle = PALETTE.ink;
+    c.stroke();
+
+    c.beginPath();
+    c.arc(eyeX, eyeY, eyeR * 0.74, 0, Math.PI * 2);
+    c.lineWidth = 0.95;
+    c.strokeStyle = PALETTE.ink;
+    c.stroke();
+
+    c.beginPath();
+    c.arc(eyeX + 0.5 * s, eyeY, eyeR * 0.5, 0, Math.PI * 2);
+    c.fillStyle = PALETTE.ink;
+    c.fill();
+
+    // Pectoral Fin
+    c.beginPath();
+    c.moveTo(15 * s, 14 * s);
+    c.quadraticCurveTo(7 * s, 30 * s, -7 * s, 28 * s);
+    c.quadraticCurveTo(0, 19 * s, 4 * s, 14 * s);
+    c.closePath();
+    c.fillStyle = PALETTE.ochre;
+    c.fill();
+    c.lineWidth = 1.8;
+    c.strokeStyle = PALETTE.ink;
+    c.stroke();
+
+    c.restore();
+    return off;
+  }
+
+  function ensureFishSprites() {
+    if (fishSprites.length === 4) return;
+    fishSprites = [0, 1, 2, 3].map(buildFishSprite);
+  }
+
   class MithilaFish {
     constructor(x, y, scale = 1, colorOffset = 0) {
       this.scale = scale;
@@ -442,10 +724,9 @@
     }
 
     draw(ctx) {
+      ensureFishSprites();
       const s = this.scale * 1.14 * getFishSizeScale();
-      const colors = this.getPaletteSequence();
       const tailWag = Math.sin(this.swimPhase) * 4.6 * s;
-      const finFlutter = Math.sin(this.swimPhase - 0.8) * 0.14;
       const pitch = Math.max(-0.22, Math.min(0.22, this.sideVy * 0.08)) * this.facingScale;
 
       ctx.save();
@@ -453,35 +734,10 @@
       ctx.scale(this.facingScale, 1);
       ctx.rotate(pitch);
 
-      const snoutX = 56 * s;
-      const snoutY = 2 * s;
       const tailBaseX = -46 * s;
       const tailBaseY = 2 * s + tailWag * 0.35;
 
-      // Dorsal Fin
-      ctx.save();
-      ctx.beginPath();
-      ctx.moveTo(-4 * s, -22 * s);
-      ctx.quadraticCurveTo(-16 * s, -39 * s, -32 * s, -33 * s);
-      ctx.quadraticCurveTo(-27 * s, -23 * s, -24 * s, -17 * s);
-      ctx.closePath();
-      ctx.fillStyle = colors[1];
-      ctx.fill();
-      ctx.lineWidth = 2.0;
-      ctx.strokeStyle = PALETTE.ink;
-      ctx.stroke();
-
-      ctx.beginPath();
-      for (let r = 0; r < 5; r++) {
-        const t = r / 4;
-        ctx.moveTo((-8 - t * 14) * s, -20 * s);
-        ctx.lineTo((-14 - t * 16) * s, (-34 + t * 3) * s);
-      }
-      ctx.lineWidth = 1.0;
-      ctx.stroke();
-      ctx.restore();
-
-      // Tail Lobes
+      // Tail Lobes (animated)
       ctx.save();
       ctx.translate(tailBaseX, tailBaseY);
       ctx.rotate(Math.sin(this.swimPhase - 1.5) * 0.15);
@@ -502,14 +758,8 @@
 
         ctx.fillStyle = PALETTE.ochre;
         ctx.fill();
-        ctx.lineWidth = 2.0;
+        ctx.lineWidth = 1.8;
         ctx.strokeStyle = PALETTE.ink;
-        ctx.stroke();
-
-        ctx.beginPath();
-        ctx.moveTo(-4 * s, l.y0 * s);
-        ctx.bezierCurveTo(l.cp1x * s, l.cp1y * s, l.cp2x * s, l.cp2y * s, l.endX * 0.92 * s, l.endY * s);
-        ctx.lineWidth = 1.0;
         ctx.stroke();
       });
 
@@ -517,229 +767,20 @@
       ctx.roundRect(-6 * s, -10.5 * s, 9 * s, 21 * s, 3.5 * s);
       ctx.fillStyle = PALETTE.headCream;
       ctx.fill();
-      ctx.lineWidth = 2.0;
-      ctx.strokeStyle = PALETTE.ink;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.moveTo(-1.5 * s, -10 * s);
-      ctx.lineTo(-1.5 * s, 10 * s);
-      ctx.lineWidth = 1.2;
-      ctx.stroke();
-
-      for (let dy = -6.5; dy <= 6.6; dy += 4.3) {
-        ctx.beginPath();
-        ctx.arc(-3.6 * s, dy * s, 1.15 * s, 0, Math.PI * 2);
-        ctx.arc(0.8 * s, dy * s, 1.15 * s, 0, Math.PI * 2);
-        ctx.fillStyle = PALETTE.ink;
-        ctx.fill();
-      }
-      ctx.restore();
-
-      const traceSideTorso = () => {
-        ctx.beginPath();
-        ctx.moveTo(snoutX, snoutY);
-        ctx.bezierCurveTo(32 * s, -26 * s, -14 * s, -28 * s, tailBaseX, tailBaseY - 9 * s);
-        ctx.lineTo(tailBaseX, tailBaseY + 9 * s);
-        ctx.bezierCurveTo(-16 * s, 24 * s, 24 * s, 24 * s, snoutX, snoutY);
-        ctx.closePath();
-      };
-
-      traceSideTorso();
-      ctx.fillStyle = PALETTE.headCream;
-      ctx.fill();
-
-      ctx.save();
-      traceSideTorso();
-      ctx.clip();
-
-      const scaleCols = 9;
-      const scaleRows = 5;
-      const scaleR = 6.2 * s;
-
-      for (let col = scaleCols - 1; col >= 0; col--) {
-        const tCol = col / (scaleCols - 1);
-        const baseX = (18 - tCol * 60) * s;
-        const archTopY = (-22 + Math.pow(tCol - 0.35, 2) * 26) * s;
-        const bandColor = colors[col % 4];
-
-        for (let row = 0; row < scaleRows; row++) {
-          const sy = archTopY + row * (scaleR * 1.12);
-          const sx = baseX + (row % 2) * (scaleR * 0.45);
-
-          ctx.beginPath();
-          ctx.arc(sx, sy, scaleR, -Math.PI * 0.65, Math.PI * 0.65);
-          ctx.closePath();
-          ctx.fillStyle = bandColor;
-          ctx.fill();
-          ctx.lineWidth = 1.6;
-          ctx.strokeStyle = PALETTE.ink;
-          ctx.stroke();
-
-          ctx.beginPath();
-          ctx.arc(sx - 1.4 * s, sy, scaleR * 0.55, -Math.PI * 0.5, Math.PI * 0.5);
-          ctx.lineWidth = 0.85;
-          ctx.stroke();
-        }
-      }
-
-      const ribbonBands = 11;
-      const ribStartX = 18 * s;
-      const ribEndX = -45 * s;
-      const ribStep = (ribEndX - ribStartX) / ribbonBands;
-
-      for (let b = 0; b < ribbonBands; b++) {
-        const x0 = ribStartX + b * ribStep;
-        const x1 = x0 + ribStep;
-        const midX = (x0 + x1) * 0.5;
-        const norm = b / ribbonBands;
-
-        const wave0 = Math.sin(norm * Math.PI * 1.35) * 4.5 * s;
-        const wave1 = Math.sin(((b + 1) / ribbonBands) * Math.PI * 1.35) * 4.5 * s;
-
-        const topY0 = (4 - norm * 6) * s + wave0;
-        const topY1 = (4 - ((b + 1) / ribbonBands) * 6) * s + wave1;
-        const botY0 = (21 - norm * 11) * s + wave0 * 0.6;
-        const botY1 = (21 - ((b + 1) / ribbonBands) * 11) * s + wave1 * 0.6;
-
-        ctx.beginPath();
-        ctx.moveTo(x0, topY0);
-        ctx.lineTo(x1, topY1);
-        ctx.quadraticCurveTo(x1 + 3.5 * s, (topY1 + botY1) * 0.5, x1, botY1);
-        ctx.lineTo(x0, botY0);
-        ctx.quadraticCurveTo(x0 + 3.5 * s, (topY0 + botY0) * 0.5, x0, topY0);
-        ctx.closePath();
-
-        ctx.fillStyle = colors[b % 4];
-        ctx.fill();
-        ctx.lineWidth = 1.65;
-        ctx.strokeStyle = PALETTE.ink;
-        ctx.stroke();
-
-        const innerTop0 = topY0 + 3.2 * s;
-        const innerTop1 = topY1 + 3.2 * s;
-        const innerBot0 = botY0 - 3.2 * s;
-        const innerBot1 = botY1 - 3.2 * s;
-
-        if (innerBot0 - innerTop0 > 2.5 * s) {
-          ctx.beginPath();
-          ctx.moveTo(x0, innerTop0);
-          ctx.lineTo(x1, innerTop1);
-          ctx.lineTo(x1, innerBot1);
-          ctx.lineTo(x0, innerBot0);
-          ctx.closePath();
-          ctx.fillStyle = PALETTE.headCream;
-          ctx.fill();
-          ctx.lineWidth = 1.2;
-          ctx.strokeStyle = PALETTE.ink;
-          ctx.stroke();
-
-          ctx.beginPath();
-          ctx.moveTo(midX - 2.2 * s, innerTop0);
-          ctx.lineTo(midX + 1.8 * s, innerBot0);
-          ctx.moveTo(x0 - 1.2 * s, innerTop0);
-          ctx.lineTo(midX - 1.0 * s, innerBot0);
-          ctx.lineWidth = 1.05;
-          ctx.strokeStyle = PALETTE.ink;
-          ctx.stroke();
-        }
-      }
-
-      ctx.beginPath();
-      ctx.moveTo(snoutX, snoutY);
-      ctx.lineTo(20 * s, -26 * s);
-      ctx.quadraticCurveTo(10 * s, 0, 20 * s, 26 * s);
-      ctx.closePath();
-      ctx.fillStyle = PALETTE.headCream;
-      ctx.fill();
-
-      ctx.beginPath();
-      ctx.arc(38 * s, 0, 24 * s, Math.PI * 0.68, Math.PI * 1.32);
-      ctx.lineWidth = 2.0;
-      ctx.strokeStyle = PALETTE.ink;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.arc(43 * s, 0, 24 * s, Math.PI * 0.68, Math.PI * 1.32);
       ctx.lineWidth = 1.8;
       ctx.strokeStyle = PALETTE.ink;
       ctx.stroke();
-
-      for (let a = 0.74; a <= 1.27; a += 0.085) {
-        const rad = a * Math.PI;
-        const gx = 40.5 * s + Math.cos(rad) * 24 * s;
-        const gy = Math.sin(rad) * 24 * s;
-
-        ctx.beginPath();
-        ctx.arc(gx, gy, 1.3 * s, 0, Math.PI * 2);
-        ctx.fillStyle = PALETTE.ink;
-        ctx.fill();
-      }
-
       ctx.restore();
 
-      traceSideTorso();
-      ctx.lineWidth = 2.5;
-      ctx.strokeStyle = PALETTE.ink;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.moveTo(snoutX - 1 * s, snoutY);
-      ctx.quadraticCurveTo(47 * s, 6.5 * s, 40 * s, 5.5 * s);
-      ctx.quadraticCurveTo(47 * s, 3.0 * s, snoutX - 1 * s, snoutY);
-      ctx.fillStyle = PALETTE.vermilion;
-      ctx.fill();
-      ctx.lineWidth = 1.35;
-      ctx.strokeStyle = PALETTE.ink;
-      ctx.stroke();
-
-      const eyeX = 33 * s;
-      const eyeY = -3.2 * s;
-      const eyeR = 6.2 * s;
-
-      ctx.beginPath();
-      ctx.arc(eyeX, eyeY, eyeR, 0, Math.PI * 2);
-      ctx.fillStyle = PALETTE.headCream;
-      ctx.fill();
-      ctx.lineWidth = 2.1;
-      ctx.strokeStyle = PALETTE.ink;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.arc(eyeX, eyeY, eyeR * 0.74, 0, Math.PI * 2);
-      ctx.lineWidth = 0.95;
-      ctx.strokeStyle = PALETTE.ink;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.arc(eyeX + 0.5 * s, eyeY, eyeR * 0.5, 0, Math.PI * 2);
-      ctx.fillStyle = PALETTE.ink;
-      ctx.fill();
-
-      ctx.save();
-      ctx.translate(15 * s, 14 * s);
-      ctx.rotate(finFlutter);
-
-      ctx.beginPath();
-      ctx.moveTo(0, 0);
-      ctx.quadraticCurveTo(-8 * s, 16 * s, -22 * s, 14 * s);
-      ctx.quadraticCurveTo(-15 * s, 5 * s, -11 * s, 0);
-      ctx.closePath();
-      ctx.fillStyle = PALETTE.ochre;
-      ctx.fill();
-      ctx.lineWidth = 1.8;
-      ctx.strokeStyle = PALETTE.ink;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.moveTo(-3 * s, 2 * s);
-      ctx.lineTo(-17 * s, 11 * s);
-      ctx.moveTo(-6 * s, 1 * s);
-      ctx.lineTo(-13 * s, 6 * s);
-      ctx.lineWidth = 0.95;
-      ctx.strokeStyle = PALETTE.ink;
-      ctx.stroke();
-      ctx.restore();
+      const sprite = fishSprites[(this.colorOffset || 0) % 4];
+      const drawScale = s / SPRITE_SCALE;
+      ctx.drawImage(
+        sprite,
+        -SPRITE_OX * drawScale,
+        -SPRITE_OY * drawScale,
+        SPRITE_W * drawScale,
+        SPRITE_H * drawScale
+      );
 
       ctx.restore();
     }
@@ -980,28 +1021,17 @@
       ctx.fill();
     });
 
-    const stepX = width < 640 ? 112 : 84;
-    const stepY = width < 640 ? 68 : 52;
-    const driftX = Math.sin(time * 0.0005) * 12;
-    const viewTop = Math.max(surfaceY, window.scrollY - 120);
-    const viewBot = Math.min(floorY, window.scrollY + window.innerHeight + 120);
-    const startRow = Math.max(0, Math.floor((viewTop - surfaceY) / stepY) - 1);
-    const endRow = Math.min(Math.ceil((floorY - surfaceY) / stepY) + 1, Math.ceil((viewBot - surfaceY) / stepY) + 1);
-    ctx.lineWidth = 1.15;
-    for (let row = startRow; row <= endRow; row++) {
-      const offset = (row % 2) * (stepX * 0.5);
-      for (let col = -1; col < width / stepX + 2; col++) {
-        const cx = col * stepX + offset + driftX;
-        const cy = surfaceY + row * stepY;
-        ctx.beginPath();
-        ctx.arc(cx, cy, 36, 0.1 * Math.PI, 0.9 * Math.PI);
-        ctx.strokeStyle = PALETTE.laharStroke;
-        ctx.stroke();
-
-        ctx.beginPath();
-        ctx.arc(cx, cy, 29, 0.16 * Math.PI, 0.84 * Math.PI);
-        ctx.strokeStyle = PALETTE.laharInner;
-        ctx.stroke();
+    if (laharPattern) {
+      const driftX = Math.sin(time * 0.0005) * 12;
+      const sy = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+      const viewTop = Math.max(surfaceY, sy - 40);
+      const viewBot = Math.min(floorY, sy + viewHeight + 40);
+      if (viewBot > viewTop) {
+        ctx.save();
+        ctx.translate(driftX, surfaceY);
+        ctx.fillStyle = laharPattern;
+        ctx.fillRect(-20, viewTop - surfaceY, width + 40, viewBot - viewTop);
+        ctx.restore();
       }
     }
     ctx.restore();
@@ -1380,19 +1410,20 @@
     }
 
     const lowPower = isLowEndOrMobile();
-    if (lowPower && time - lastFrameTime < 32) {
+    if (lowPower && time - lastFrameTime < 34) {
       rafId = requestAnimationFrame(animate);
       return;
     }
     lastFrameTime = time;
 
-    const viewTop = Math.max(0, window.scrollY - 140);
-    const viewBot = Math.min(height, window.scrollY + window.innerHeight + 140);
+    const scrollY = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+    const viewTop = Math.max(0, scrollY - 80);
+    const viewBot = Math.min(height, scrollY + viewHeight + 80);
 
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, width, viewHeight);
     ctx.save();
-    ctx.beginPath();
-    ctx.rect(0, viewTop, width, Math.max(1, viewBot - viewTop));
-    ctx.clip();
+    ctx.translate(0, -scrollY);
 
     drawDaylightPondEnvironment(ctx, time);
 
