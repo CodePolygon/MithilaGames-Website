@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Mithila Games — Building Interactive Experiences | Independent Game Studio</title>
   <meta name="description" content="Mithila Games is an independent game studio crafting distinctive worlds, tight mechanics, stylized 3D games, and open Blender creator tools." />
   <meta name="keywords" content="Mithila Games, indie game studio, T R L, Wings of Paper, aam chor, DepthDrive, Bullet Balast, WhaDark, Haircards, VertShade, Low Poly Environment Pack, 3D parkour games, Godot games, Blender addons, game development" />
@@ -159,11 +159,15 @@
       box-sizing: border-box;
     }
 
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+      touch-action: pan-y;
+    }
     body {
       background-color: var(--bg-ivory);
       color: var(--indigo);
       font-family: 'Plus Jakarta Sans', sans-serif;
-      overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -447,7 +451,7 @@
   <!-- ========================================================================
        3. TOOLS & 3D ASSETS (DEEP INDIGO BAND #0E182B · ASYMMETRIC GRID)
        ======================================================================== -->
-  <section id="tools-assets" class="relative z-10 min-h-[calc(100vh-69px)] flex flex-col justify-center bg-transparent text-[#FAF6EE] scroll-mt-[69px] scroll-fx">
+  <section id="tools-assets" class="relative z-10 min-h-[calc(100vh-69px)] flex flex-col justify-center bg-transparent text-[#FAF6EE] scroll-mt-[69px] overflow-x-hidden scroll-fx">
 
   <div class="relative z-10 max-w-[1200px] mx-auto px-5 sm:px-8 py-2" aria-hidden="true">
     <div class="flex items-center gap-4">
@@ -457,7 +461,7 @@
     </div>
   </div>
 
-    <div class="max-w-[1200px] mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-8">
+    <div class="w-full max-w-[1200px] mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-8 min-w-0">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b border-[#FAF6EE]/20">
         <div>
           <h2 class="font-display font-extrabold text-3xl sm:text-5xl tracking-tight text-[#FAF6EE] mt-1">
@@ -467,7 +471,7 @@
         <a href="store.html" class="font-mono text-xs underline underline-offset-4 text-[#FDBE11] hover:text-[#FAF6EE] shrink-0">SEE ALL</a>
       </div>
 
-      <div id="tools-scroll-track"></div>
+      <div id="tools-scroll-track" class="w-full max-w-full overflow-hidden"></div>
     </div>
   </section>
 

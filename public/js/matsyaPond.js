@@ -746,12 +746,15 @@
   }
 
   function setupEnvironmentDetails() {
+    const isTiny = width < 420;
     const isMobile = width < 640;
     const isCompact = width < 960;
 
     skyClouds = [];
 
-    skyBirds = isMobile
+    skyBirds = isTiny
+      ? [{ x: width * 0.65, yRatio: 0.38, scale: 0.72, speed: 0.20, phase: 0.4 }]
+      : isMobile
       ? [
           { x: width * 0.28, yRatio: 0.44, scale: 0.78, speed: 0.22, phase: 0.4 },
           { x: width * 0.68, yRatio: 0.34, scale: 0.7, speed: 0.19, phase: 2.2 }
@@ -762,20 +765,21 @@
           { x: width * 0.62, yRatio: 0.32, scale: 0.82, speed: 0.20, phase: 2.6 }
         ];
 
-    if (isMobile) {
+    if (isTiny) {
       sideFlora = [
-        { nx: 0.11, type: 'lotus', heightRatio: 1.0, phase: 0.4, scale: 0.82 },
-        { nx: 0.24, type: 'reed', heightRatio: 0.56, phase: 1.5, scale: 0.85 },
-        { nx: 0.78, type: 'reed', heightRatio: 0.58, phase: 3.1, scale: 0.85 },
-        { nx: 0.89, type: 'lotus', heightRatio: 1.0, phase: 3.8, scale: 0.84 }
+        { nx: 0.14, type: 'lotus', heightRatio: 1.0, phase: 0.4, scale: 0.78 }
+      ];
+    } else if (isMobile) {
+      sideFlora = [
+        { nx: 0.13, type: 'lotus', heightRatio: 1.0, phase: 0.4, scale: 0.82 },
+        { nx: 0.87, type: 'reed', heightRatio: 0.58, phase: 2.8, scale: 0.84 }
       ];
     } else if (isCompact) {
       sideFlora = [
         { nx: 0.10, type: 'lotus', heightRatio: 1.0, phase: 0.4, scale: 0.95 },
-        { nx: 0.19, type: 'reed', heightRatio: 0.62, phase: 1.5, scale: 0.92 },
-        { nx: 0.34, type: 'pad', heightRatio: 1.0, phase: 2.3, scale: 0.9 },
-        { nx: 0.68, type: 'pad', heightRatio: 1.0, phase: 3.6, scale: 0.9 },
-        { nx: 0.81, type: 'lotus', heightRatio: 1.0, phase: 3.1, scale: 0.96 },
+        { nx: 0.22, type: 'reed', heightRatio: 0.62, phase: 1.5, scale: 0.92 },
+        { nx: 0.50, type: 'pad', heightRatio: 1.0, phase: 2.3, scale: 0.9 },
+        { nx: 0.80, type: 'lotus', heightRatio: 1.0, phase: 3.1, scale: 0.96 },
         { nx: 0.90, type: 'reed', heightRatio: 0.64, phase: 4.2, scale: 0.95 }
       ];
     } else {
@@ -793,18 +797,20 @@
       ];
     }
 
-    const pebbleCount = isMobile ? 12 : isCompact ? 20 : 32;
+    const pebbleCount = Math.max(6, Math.min(32, Math.round(width / 42)));
     pondPebbles = [];
     for (let i = 0; i < pebbleCount; i++) {
       pondPebbles.push({
         nx: (i + 0.5) / pebbleCount + rand(-0.008, 0.008),
-        rx: rand(10, 20) * (isMobile ? 0.78 : 1),
-        ry: rand(5, 10) * (isMobile ? 0.8 : 1),
+        rx: rand(10, 20) * (isMobile ? 0.75 : 1),
+        ry: rand(5, 10) * (isMobile ? 0.78 : 1),
         colorIdx: i % 5
       });
     }
 
-    riverShells = isMobile
+    riverShells = isTiny
+      ? [{ nx: 0.76, scale: 0.78, flip: -1 }]
+      : isMobile
       ? [
           { nx: 0.22, scale: 0.82, flip: 1 },
           { nx: 0.78, scale: 0.8, flip: -1 }
@@ -947,11 +953,17 @@
     ctx.clip();
 
     const sunOriginX = width * 0.86;
-    const beamTargets = [0.18, 0.36, 0.54, 0.72];
+    const beamTargets = width < 480
+      ? [0.54]
+      : width < 768
+      ? [0.34, 0.68]
+      : width < 1100
+      ? [0.24, 0.50, 0.74]
+      : [0.18, 0.36, 0.54, 0.72];
     beamTargets.forEach((ratio, idx) => {
       const topX = sunOriginX - (1 - ratio) * width * 0.45 + Math.sin(time * 0.0007 + idx) * 14;
-      const botX = ratio * width - 40;
-      const beamW = 46 + idx * 10;
+      const botX = ratio * width - (width < 480 ? 12 : 40);
+      const beamW = (width < 480 ? 32 : width < 768 ? 38 : 46) + idx * 10;
 
       const rayGrad = ctx.createLinearGradient(topX, surfaceY, botX, floorY);
       rayGrad.addColorStop(0, PALETTE.ray0);
