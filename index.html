@@ -819,7 +819,7 @@
 
   <!-- Scripts -->
   <script src="public/js/core.js"></script>
-  <script src="public/js/data/gamesData.js"></script>
+  <script src="public/js/data/gamesData.js?v=2"></script>
   <script src="public/js/data/shopData.js"></script>
   <script src="public/js/data/newsData.js"></script>
   <script src="public/js/matsyaPond.js" defer></script>
@@ -990,11 +990,13 @@
       let visibleGames = [];
       let reserveGames = [];
 
+      const RECENT_GAME_IDS = ['game-post-bounce', 'game-block-roll', 'game-off-goal', 'game-t-r-l'];
+
       function renderGamesGrid() {
         if (!gridEl) return;
-        const filtered = games.filter(matchesCategory);
-        visibleGames = filtered.slice(0, 4);
-        reserveGames = filtered.slice(4);
+        const recent = RECENT_GAME_IDS.map((id) => games.find((g) => g.id === id)).filter(Boolean);
+        visibleGames = recent.slice(0, 4);
+        reserveGames = [];
         gridEl.innerHTML = renderAsymmetricBlock(visibleGames);
       }
 
@@ -1030,8 +1032,8 @@
           visibleGames[smallSlot] = oldBig;
         }
 
-        flipSlotTo(bigEl, visibleGames[0], 'flex-1 min-h-[340px] sm:min-h-[520px]');
-        const smallImgClass = smallSlot === 3 ? 'flex-1 min-h-[250px]' : 'flex-1 min-h-[230px]';
+        flipSlotTo(bigEl, visibleGames[0], 'flex-1 min-h-[340px] sm:min-h-[500px]');
+        const smallImgClass = smallSlot === 3 ? 'flex-1 min-h-[235px]' : 'flex-1 min-h-[220px]';
         flipSlotTo(smallEl, visibleGames[smallSlot], smallImgClass);
       }
 
