@@ -44,6 +44,11 @@
       <image:loc>https://mithilagames.com/content/Haircards/banner.png</image:loc>
       <image:title>Haircards Addon for Blender</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://mithilagames.com/content/modular_voxel_biomes/cover.webp</image:loc>
+      <image:title>Modular Voxel Biomes — 3D Island Kit</image:title>
+      <image:caption>Grid-snapped modular voxel 3D asset pack spanning 5 distinct biomes</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://mithilagames.com/news.html</loc>

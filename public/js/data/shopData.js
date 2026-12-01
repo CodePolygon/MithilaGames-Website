@@ -98,5 +98,41 @@ window.SHOP_DATA = [
     ],
     downloadText: "Download [Free]",
     downloadUrl: "https://3dsdiv.itch.io/low-poly-environment-pack"
+  },
+
+  {
+    id: "modular-voxel-biomes-3d-island-kit",
+    title: "Modular Voxel Biomes — 3D Island Kit",
+    category: "3d",
+    categoryLabel: "3D Kits & Assets",
+    price: "FREE / $2.50",
+    image: "content/modular_voxel_biomes/cover.webp",
+    images: [
+      "content/modular_voxel_biomes/cover.webp",
+      "content/modular_voxel_biomes/header.png",
+      "content/modular_voxel_biomes/screen1.png",
+      "content/modular_voxel_biomes/screen2.png",
+      "content/modular_voxel_biomes/screen3.png",
+      "content/modular_voxel_biomes/screen4.png",
+      "content/modular_voxel_biomes/screen5.png"
+    ],
+    badge: "3D Kit",
+    shortDesc: "Build, stack, and destroy stylized 3D worlds with a grid-snapped modular voxel asset pack spanning 5 distinct biomes.",
+    fullDesc: `<p>Build vibrant isometric dioramas, tactical strategy maps, or fully destructible sandbox worlds with <strong>Modular Voxel Biomes — 3D Island Kit</strong>. Every terrain block, liquid tile, building, and prop is engineered on a unified grid—making it effortless to snap together custom islands or drive runtime build-and-destroy terrain systems.</p>
+<div class="mt-4 p-4 rounded-xl bg-void/60 border border-borderwire space-y-2 text-xs">
+  <div class="font-mono text-lime font-bold tracking-wider uppercase">EDITIONS &amp; 5 BIOMES</div>
+  <p class="text-slate-300"><strong>Free Starter Pack (2 Biomes):</strong> Complete <em>Lush Grassland</em> and <em>Sunlit Desert</em> modular sets plus 2 pre-assembled diorama islands.</p>
+  <p class="text-slate-300"><strong>Full Pack ($2.50 — All 5 Biomes):</strong> Unlocks <em>Frozen Alpine</em>, <em>Golden Autumn</em>, and <em>Volcanic Obsidian</em>, all 5 pre-assembled islands, and the complete library of buildings, foliage, crystals, and terrain blocks.</p>
+</div>`,
+    specs: [
+      { label: "FORMATS", value: ".GLB, .FBX, .OBJ, .BLEND" },
+      { label: "ENGINE COMPATIBILITY", value: "Godot 4, Unity, Unreal Engine, Blender" },
+      { label: "STYLE", value: "Grid-Snapped Modular Voxel 3D" },
+      { label: "EDITIONS", value: "Free Starter (2 Biomes) / Full ($2.50, 5 Biomes)" },
+      { label: "LICENSE", value: "Personal & Commercial Projects" },
+      { label: "PUBLISHER", value: "Mithila Games" }
+    ],
+    downloadText: "Get on itch.io ↗",
+    downloadUrl: "https://mithilagames.itch.io/modular-voxel-biomes-3d-island-kit"
   }
 ];

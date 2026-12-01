@@ -1066,43 +1066,107 @@
         swapGameCard3D(sSlot);
       }, 3400);
 
-      // Distinct 4-Column Product Shelf Layout for Tools & 3D Assets
+      // Slow Smooth Infinite Horizontal Shelf for Tools & 3D Assets (synced with SHOP_DATA)
       const toolsTrack = document.getElementById('tools-scroll-track');
-      const SHOP_SHELF_ITEMS = [
-        { id: 'haircards', img: 'content/Haircards/banner.webp', badge: 'BLENDER ADDON', tag: 'PYTHON', title: 'Haircards', desc: 'Fast procedural hair card generator converting Blender particle systems into game-ready card meshes.' },
-        { id: 'lowpoly-character', img: 'content/3D_models/lowpoly-characters/thumbnail.webp', badge: '3D MODEL', tag: 'RIGGED', title: 'Lowpoly Character', desc: 'Versatile pack of rigged, game-ready low-poly casual characters for prototyping and mobile engines.' },
-        { id: 'VertShade', img: 'content/Vertex-Shadow-Painter-for-Blender/banner.webp', badge: 'BLENDER ADDON', tag: 'AO BAKE', title: 'VertShade', desc: 'Bakes contact shadows and ambient occlusion directly into 3D mesh vertex colors for fast mobile rendering.' },
-        { id: 'low-poly-environment-pack', img: 'content/lowpoly_environment/cover.webp', badge: '3D ASSET KIT', tag: 'MODULAR', title: 'Environment Pack', desc: 'Stylized 3D low-poly outdoor terrain, nature assets, clean meshes, and prefabs for Godot, Unity, and Unreal.' }
-      ];
+      const shopSource = (window.SHOP_DATA && window.SHOP_DATA.length) ? [...window.SHOP_DATA] : [];
+      // Feature newest 3D kit first while keeping all shop items in the shelf
+      const voxelIdx = shopSource.findIndex(item => item.id === 'modular-voxel-biomes-3d-island-kit');
+      if (voxelIdx > 0) {
+        const [voxelItem] = shopSource.splice(voxelIdx, 1);
+        shopSource.unshift(voxelItem);
+      }
 
-      if (toolsTrack) {
+      if (toolsTrack && shopSource.length) {
+        const renderShopCard = (item) => {
+          const badge = (item.badge || item.categoryLabel || 'ASSET').toUpperCase();
+          const tag = item.category === 'tools' ? 'BLENDER' : '3D KIT';
+          const priceLabel = item.price || 'FREE';
+          return `
+            <article onclick="openProductModal('${item.id}')" class="w-[270px] sm:w-[300px] lg:w-[310px] shrink-0 border border-[#FAF6EE]/20 bg-[#14223B]/65 p-4 sm:p-5 flex flex-col justify-between group cursor-pointer hover:border-[#FDBE11] hover:-translate-y-1.5 transition-all duration-300 shadow-lg select-none">
+              <div class="space-y-4">
+                <div class="relative aspect-[16/10] w-full overflow-hidden border border-[#FAF6EE]/20 bg-[#0B111E]">
+                  <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
+                  <div class="absolute top-2.5 left-2.5">
+                    <span class="px-2 py-0.5 bg-[#0E182B]/90 border border-[#FAF6EE]/25 text-[#FAF6EE] font-mono text-[10px] uppercase font-bold tracking-wider">${badge}</span>
+                  </div>
+                  <div class="absolute bottom-2.5 right-2.5">
+                    <span class="px-2 py-0.5 bg-[#0E182B]/90 border border-[#FDBE11]/50 text-[#FDBE11] font-mono text-[10px] font-bold">${tag}</span>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-lg sm:text-xl text-[#FAF6EE] group-hover:text-[#FDBE11] transition-colors line-clamp-1">${item.title}</h3>
+                  <p class="mt-2 text-xs text-[#C8D2E3] leading-relaxed line-clamp-3">${item.shortDesc || ''}</p>
+                </div>
+              </div>
+              <div class="pt-4 mt-5 border-t border-[#FAF6EE]/15 flex items-center justify-between text-xs font-mono">
+                <span class="font-bold text-[#7FB079]">${priceLabel}</span>
+                <span class="text-[#FDBE11] font-medium group-hover:translate-x-0.5 transition-transform">Inspect Tool ↗</span>
+              </div>
+            </article>
+          `;
+        };
+
+        const cardsMarkup = shopSource.map(renderShopCard).join('');
         toolsTrack.innerHTML = `
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            ${SHOP_SHELF_ITEMS.map(item => `
-              <article onclick="openProductModal('${item.id}')" class="border border-[#FAF6EE]/20 bg-[#14223B]/65 p-4 sm:p-5 flex flex-col justify-between group cursor-pointer hover:border-[#FDBE11] hover:-translate-y-1.5 transition-all duration-300 shadow-lg">
-                <div class="space-y-4">
-                  <div class="relative aspect-[16/10] w-full overflow-hidden border border-[#FAF6EE]/20 bg-[#0B111E]">
-                    <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" />
-                    <div class="absolute top-2.5 left-2.5">
-                      <span class="px-2 py-0.5 bg-[#0E182B]/90 border border-[#FAF6EE]/25 text-[#FAF6EE] font-mono text-[10px] uppercase font-bold tracking-wider">${item.badge}</span>
-                    </div>
-                    <div class="absolute bottom-2.5 right-2.5">
-                      <span class="px-2 py-0.5 bg-[#0E182B]/90 border border-[#FDBE11]/50 text-[#FDBE11] font-mono text-[10px] font-bold">${item.tag}</span>
-                    </div>
-                  </div>
-                  <div>
-                    <h3 class="font-display font-bold text-xl text-[#FAF6EE] group-hover:text-[#FDBE11] transition-colors">${item.title}</h3>
-                    <p class="mt-2 text-xs text-[#C8D2E3] leading-relaxed line-clamp-3">${item.desc}</p>
-                  </div>
-                </div>
-                <div class="pt-4 mt-5 border-t border-[#FAF6EE]/15 flex items-center justify-between text-xs font-mono">
-                  <span class="font-bold text-[#7FB079]">FREE</span>
-                  <span class="text-[#FDBE11] font-medium group-hover:translate-x-0.5 transition-transform">Inspect Tool ↗</span>
-                </div>
-              </article>
-            `).join('')}
+          <div id="tools-scroller" class="relative overflow-x-auto no-scrollbar py-2" style="-webkit-mask-image: linear-gradient(to right, transparent, black 3%, black 97%, transparent); mask-image: linear-gradient(to right, transparent, black 3%, black 97%, transparent);">
+            <div id="tools-marquee-inner" class="flex gap-6 w-max">
+              ${cardsMarkup}
+              ${cardsMarkup}
+            </div>
           </div>
         `;
+
+        const scroller = document.getElementById('tools-scroller');
+        const inner = document.getElementById('tools-marquee-inner');
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        if (scroller && inner && !prefersReduced) {
+          let isPaused = false;
+          let resumeTimer = null;
+          let scrollPos = 0;
+          let lastTime = performance.now();
+          const speedPxPerSec = 28; // Slow, smooth ambient drift
+
+          const pauseScroll = () => {
+            isPaused = true;
+            if (resumeTimer) clearTimeout(resumeTimer);
+          };
+          const resumeScroll = (delay = 350) => {
+            if (resumeTimer) clearTimeout(resumeTimer);
+            resumeTimer = setTimeout(() => {
+              scrollPos = scroller.scrollLeft;
+              lastTime = performance.now();
+              isPaused = false;
+            }, delay);
+          };
+
+          scroller.addEventListener('mouseenter', pauseScroll);
+          scroller.addEventListener('mouseleave', () => resumeScroll(300));
+          scroller.addEventListener('touchstart', pauseScroll, { passive: true });
+          scroller.addEventListener('touchend', () => resumeScroll(1800));
+          scroller.addEventListener('focusin', pauseScroll);
+          scroller.addEventListener('focusout', () => resumeScroll(600));
+
+          const step = (now) => {
+            const dt = Math.min((now - lastTime) / 1000, 0.1);
+            lastTime = now;
+            const modal = document.getElementById('product-modal');
+            const modalOpen = modal && !modal.classList.contains('hidden');
+
+            if (!isPaused && !modalOpen && !document.hidden) {
+              const halfWidth = inner.scrollWidth / 2;
+              if (halfWidth > 0) {
+                scrollPos += speedPxPerSec * dt;
+                if (scrollPos >= halfWidth) {
+                  scrollPos -= halfWidth;
+                }
+                scroller.scrollLeft = scrollPos;
+              }
+            }
+            requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+        }
       }
 
       // Real Positive Reviews (itch.io & Google Play) — No links, just quote & attribution
